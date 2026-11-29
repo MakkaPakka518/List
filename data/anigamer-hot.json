@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "AniGamer",
   "sourceUrl": "https://ani.gamer.com.tw/animeList.php",
-  "updatedAt": "2026-11-28T05:41:13+00:00",
+  "updatedAt": "2026-11-29T04:47:39+00:00",
   "lists": {
     "monthly": {
       "1": [
@@ -1273,31 +1273,15 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114212",
-          "sourceTitle": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 283692,
-          "mediaType": "tv"
-        }
-      ],
-      "2": [
-        {
-          "sn": "114211",
-          "sourceTitle": "大叔喜歡可愛小玩意",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 330505,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114208",
           "sourceTitle": "魔法★探險家",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 335194,
           "mediaType": "tv"
-        },
+        }
+      ],
+      "2": [
         {
           "sn": "114210",
           "sourceTitle": "用【循環利息】強制收回借出的魔力",
@@ -1313,11 +1297,35 @@
           "mediaHint": ""
         },
         {
+          "sn": "114211",
+          "sourceTitle": "大叔喜歡可愛小玩意",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 330505,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114212",
+          "sourceTitle": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 283692,
+          "mediaType": "tv"
+        },
+        {
           "sn": "114201",
           "sourceTitle": "KERORO 軍曹☆",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 308977,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114204",
+          "sourceTitle": "The Anime「幻想水滸傳」",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 285710,
           "mediaType": "tv"
         },
         {
@@ -1334,14 +1342,6 @@
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 73223,
-          "mediaType": "tv"
-        },
-        {
-          "sn": "114204",
-          "sourceTitle": "The Anime「幻想水滸傳」",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 285710,
           "mediaType": "tv"
         },
         {
