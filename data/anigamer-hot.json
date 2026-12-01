@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "AniGamer",
   "sourceUrl": "https://ani.gamer.com.tw/animeList.php",
-  "updatedAt": "2026-11-30T05:21:27+00:00",
+  "updatedAt": "2026-12-01T13:16:18+00:00",
   "lists": {
     "monthly": {
       "1": [
@@ -39,14 +39,6 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114118",
-          "sourceTitle": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 270603,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114210",
           "sourceTitle": "用【循環利息】強制收回借出的魔力",
           "year": "2026",
@@ -55,11 +47,11 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114196",
-          "sourceTitle": "FX 戰士久留美",
+          "sn": "114118",
+          "sourceTitle": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
           "year": "2026",
           "mediaHint": "",
-          "tmdbId": 311842,
+          "tmdbId": 270603,
           "mediaType": "tv"
         },
         {
@@ -71,11 +63,11 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114190",
-          "sourceTitle": "世界最強的魔女，就此開始",
+          "sn": "114196",
+          "sourceTitle": "FX 戰士久留美",
           "year": "2026",
           "mediaHint": "",
-          "tmdbId": 321518,
+          "tmdbId": 311842,
           "mediaType": "tv"
         },
         {
@@ -87,19 +79,19 @@
           "mediaType": "tv"
         },
         {
+          "sn": "114190",
+          "sourceTitle": "世界最強的魔女，就此開始",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 321518,
+          "mediaType": "tv"
+        },
+        {
           "sn": "114195",
           "sourceTitle": "轉生就是劍 第二季",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 134667,
-          "mediaType": "tv"
-        },
-        {
-          "sn": "114205",
-          "sourceTitle": "轉生後的大聖女，極力隱瞞聖女的身分",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 285899,
           "mediaType": "tv"
         },
         {
@@ -111,6 +103,14 @@
           "mediaType": "tv"
         },
         {
+          "sn": "114205",
+          "sourceTitle": "轉生後的大聖女，極力隱瞞聖女的身分",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 285899,
+          "mediaType": "tv"
+        },
+        {
           "sn": "114212",
           "sourceTitle": "一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活",
           "year": "2026",
@@ -119,19 +119,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "113895",
-          "sourceTitle": "野生的大魔王出現了！",
-          "year": "2025",
-          "mediaHint": "",
-          "tmdbId": 280042,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114217",
           "sourceTitle": "和沒有信徒的女神大人一起攻略異世界",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 288588,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "113895",
+          "sourceTitle": "野生的大魔王出現了！",
+          "year": "2025",
+          "mediaHint": "",
+          "tmdbId": 280042,
           "mediaType": "tv"
         },
         {
@@ -173,11 +173,11 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114202",
-          "sourceTitle": "暗部共生少女",
+          "sn": "114180",
+          "sourceTitle": "你好，身為魔女的我，被心上人委託製作迷情藥",
           "year": "2026",
           "mediaHint": "",
-          "tmdbId": 284580,
+          "tmdbId": 313068,
           "mediaType": "tv"
         },
         {
@@ -187,11 +187,11 @@
           "mediaHint": ""
         },
         {
-          "sn": "114180",
-          "sourceTitle": "你好，身為魔女的我，被心上人委託製作迷情藥",
+          "sn": "114202",
+          "sourceTitle": "暗部共生少女",
           "year": "2026",
           "mediaHint": "",
-          "tmdbId": 313068,
+          "tmdbId": 284580,
           "mediaType": "tv"
         },
         {
@@ -237,24 +237,16 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114038",
-          "sourceTitle": "黃泉雙使",
-          "year": "2026",
-          "mediaHint": ""
-        },
-        {
           "sn": "113834",
           "sourceTitle": "青春豬頭少年不會夢到聖誕服女郎",
           "year": "2025",
           "mediaHint": ""
         },
         {
-          "sn": "114107",
-          "sourceTitle": "BLEACH 死神 千年血戰篇-禍進譚-",
+          "sn": "114038",
+          "sourceTitle": "黃泉雙使",
           "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 30984,
-          "mediaType": "tv"
+          "mediaHint": ""
         },
         {
           "sn": "94844",
@@ -270,6 +262,14 @@
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 200777,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114107",
+          "sourceTitle": "BLEACH 死神 千年血戰篇-禍進譚-",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 30984,
           "mediaType": "tv"
         },
         {
@@ -305,6 +305,14 @@
           "mediaHint": ""
         },
         {
+          "sn": "114214",
+          "sourceTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 303060,
+          "mediaType": "tv"
+        },
+        {
           "sn": "112522",
           "sourceTitle": "進擊的巨人 The Final Season",
           "year": "2020",
@@ -329,14 +337,6 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114214",
-          "sourceTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 303060,
-          "mediaType": "tv"
-        },
-        {
           "sn": "113275",
           "sourceTitle": "無職轉生～到了異世界就拿出真本事～第二季",
           "year": "2023",
@@ -348,6 +348,14 @@
           "year": "2013",
           "mediaHint": "",
           "tmdbId": 1429,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "52206",
+          "sourceTitle": "刀劍神域 Sword Art Online",
+          "year": "2012",
+          "mediaHint": "",
+          "tmdbId": 45782,
           "mediaType": "tv"
         },
         {
@@ -371,14 +379,6 @@
           "mediaHint": ""
         },
         {
-          "sn": "52206",
-          "sourceTitle": "刀劍神域 Sword Art Online",
-          "year": "2012",
-          "mediaHint": "",
-          "tmdbId": 45782,
-          "mediaType": "tv"
-        },
-        {
           "sn": "16040",
           "sourceTitle": "家庭教師 HITMAN REBORN！",
           "year": "2006",
@@ -395,19 +395,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "113130",
-          "sourceTitle": "轉生就是劍",
-          "year": "2022",
-          "mediaHint": "",
-          "tmdbId": 134667,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114182",
           "sourceTitle": "超巡！超條前輩",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 327765,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "113130",
+          "sourceTitle": "轉生就是劍",
+          "year": "2022",
+          "mediaHint": "",
+          "tmdbId": 134667,
           "mediaType": "tv"
         },
         {
@@ -427,22 +427,28 @@
           "mediaType": "tv"
         },
         {
-          "sn": "112499",
-          "sourceTitle": "KERORO 軍曹",
-          "year": "2004",
-          "mediaHint": "",
-          "tmdbId": 63164,
-          "mediaType": "tv"
-        }
-      ],
-      "3": [
-        {
           "sn": "114189",
           "sourceTitle": "偵探已經，死了。Season 2",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 117061,
           "mediaType": "tv"
+        }
+      ],
+      "3": [
+        {
+          "sn": "112499",
+          "sourceTitle": "KERORO 軍曹",
+          "year": "2004",
+          "mediaHint": "",
+          "tmdbId": 63164,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "89557",
+          "sourceTitle": "進擊的巨人 第三季",
+          "year": "2018",
+          "mediaHint": ""
         },
         {
           "sn": "112447",
@@ -453,9 +459,9 @@
           "mediaType": "tv"
         },
         {
-          "sn": "89557",
-          "sourceTitle": "進擊的巨人 第三季",
-          "year": "2018",
+          "sn": "113489",
+          "sourceTitle": "關於我轉生變成史萊姆這檔事 第三季",
+          "year": "2024",
           "mediaHint": ""
         },
         {
@@ -467,25 +473,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "113489",
-          "sourceTitle": "關於我轉生變成史萊姆這檔事 第三季",
-          "year": "2024",
-          "mediaHint": ""
-        },
-        {
-          "sn": "114203",
-          "sourceTitle": "朱色假面",
-          "year": "2026",
+          "sn": "86687",
+          "sourceTitle": "來自深淵",
+          "year": "2017",
           "mediaHint": "",
-          "tmdbId": 295420,
+          "tmdbId": 72636,
           "mediaType": "tv"
         },
         {
-          "sn": "114201",
-          "sourceTitle": "KERORO 軍曹☆",
+          "sn": "114179",
+          "sourceTitle": "青之蘆葦 第二季",
           "year": "2026",
           "mediaHint": "",
-          "tmdbId": 308977,
+          "tmdbId": 126437,
           "mediaType": "tv"
         },
         {
@@ -497,11 +497,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "86687",
-          "sourceTitle": "來自深淵",
-          "year": "2017",
+          "sn": "114203",
+          "sourceTitle": "朱色假面",
+          "year": "2026",
           "mediaHint": "",
-          "tmdbId": 72636,
+          "tmdbId": 295420,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "113530",
+          "sourceTitle": "遊戲王 怪獸之決鬥",
+          "year": "2000",
+          "mediaHint": "",
+          "tmdbId": 902,
           "mediaType": "tv"
         },
         {
@@ -513,11 +521,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "113530",
-          "sourceTitle": "遊戲王 怪獸之決鬥",
-          "year": "2000",
+          "sn": "114201",
+          "sourceTitle": "KERORO 軍曹☆",
+          "year": "2026",
           "mediaHint": "",
-          "tmdbId": 902,
+          "tmdbId": 308977,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114211",
+          "sourceTitle": "大叔喜歡可愛小玩意",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 330505,
           "mediaType": "tv"
         },
         {
@@ -537,26 +553,12 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114179",
-          "sourceTitle": "青之蘆葦 第二季",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 126437,
-          "mediaType": "tv"
-        },
-        {
           "sn": "113964",
           "sourceTitle": "咒術迴戰 死滅迴游 前篇",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 95479,
           "mediaType": "tv"
-        },
-        {
-          "sn": "114220",
-          "sourceTitle": "新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰",
-          "year": "2026",
-          "mediaHint": ""
         },
         {
           "sn": "112457",
@@ -581,19 +583,23 @@
           "mediaHint": ""
         },
         {
-          "sn": "114211",
-          "sourceTitle": "大叔喜歡可愛小玩意",
+          "sn": "114220",
+          "sourceTitle": "新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰",
           "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 330505,
-          "mediaType": "tv"
+          "mediaHint": ""
         },
         {
-          "sn": "114058",
-          "sourceTitle": "小書痴的下剋上  為了成為圖書管理員不擇手段！領主的養女",
+          "sn": "113073",
+          "sourceTitle": "來自深淵 烈日的黃金鄉",
+          "year": "2022",
+          "mediaHint": ""
+        },
+        {
+          "sn": "114191",
+          "sourceTitle": "魔法騎士雷阿斯",
           "year": "2026",
           "mediaHint": "",
-          "tmdbId": 91768,
+          "tmdbId": 303272,
           "mediaType": "tv"
         },
         {
@@ -605,11 +611,11 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114191",
-          "sourceTitle": "魔法騎士雷阿斯",
+          "sn": "114058",
+          "sourceTitle": "小書痴的下剋上  為了成為圖書管理員不擇手段！領主的養女",
           "year": "2026",
           "mediaHint": "",
-          "tmdbId": 303272,
+          "tmdbId": 91768,
           "mediaType": "tv"
         },
         {
@@ -627,17 +633,21 @@
           "mediaType": "tv"
         },
         {
-          "sn": "113073",
-          "sourceTitle": "來自深淵 烈日的黃金鄉",
-          "year": "2022",
-          "mediaHint": ""
-        },
-        {
           "sn": "113701",
           "sourceTitle": "Dr.STONE 新石紀 第四季",
           "year": "2025",
           "mediaHint": ""
         },
+        {
+          "sn": "113492",
+          "sourceTitle": "夜櫻家大作戰",
+          "year": "2024",
+          "mediaHint": "",
+          "tmdbId": 216467,
+          "mediaType": "tv"
+        }
+      ],
+      "4": [
         {
           "sn": "113382",
           "sourceTitle": "超超超超超喜歡你的 100 個女朋友",
@@ -645,9 +655,15 @@
           "mediaHint": "",
           "tmdbId": 223564,
           "mediaType": "tv"
-        }
-      ],
-      "4": [
+        },
+        {
+          "sn": "114245",
+          "sourceTitle": "小林家的龍女僕 S",
+          "year": "2021",
+          "mediaHint": "",
+          "tmdbId": 69291,
+          "mediaType": "tv"
+        },
         {
           "sn": "112541",
           "sourceTitle": "無職轉生～到了異世界就拿出真本事～",
@@ -671,30 +687,6 @@
           "mediaHint": ""
         },
         {
-          "sn": "113439",
-          "sourceTitle": "佐佐木與文鳥小嗶",
-          "year": "2024",
-          "mediaHint": "",
-          "tmdbId": 206630,
-          "mediaType": "tv"
-        },
-        {
-          "sn": "113492",
-          "sourceTitle": "夜櫻家大作戰",
-          "year": "2024",
-          "mediaHint": "",
-          "tmdbId": 216467,
-          "mediaType": "tv"
-        },
-        {
-          "sn": "114245",
-          "sourceTitle": "小林家的龍女僕 S",
-          "year": "2021",
-          "mediaHint": "",
-          "tmdbId": 69291,
-          "mediaType": "tv"
-        },
-        {
           "sn": "30960",
           "sourceTitle": "FAIRY TAIL 魔導少年",
           "year": "2009",
@@ -703,11 +695,11 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114227",
-          "sourceTitle": "鐵旅！meet with 鐵道少女",
-          "year": "2026",
+          "sn": "113439",
+          "sourceTitle": "佐佐木與文鳥小嗶",
+          "year": "2024",
           "mediaHint": "",
-          "tmdbId": 302020,
+          "tmdbId": 206630,
           "mediaType": "tv"
         },
         {
@@ -727,11 +719,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "113458",
-          "sourceTitle": "我獨自升級",
-          "year": "2024",
+          "sn": "114227",
+          "sourceTitle": "鐵旅！meet with 鐵道少女",
+          "year": "2026",
           "mediaHint": "",
-          "tmdbId": 127532,
+          "tmdbId": 302020,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "113845",
+          "sourceTitle": "殺手旅店",
+          "year": "2025",
+          "mediaHint": "",
+          "tmdbId": 276288,
           "mediaType": "tv"
         },
         {
@@ -741,10 +741,12 @@
           "mediaHint": ""
         },
         {
-          "sn": "114117",
-          "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
-          "year": "2026",
-          "mediaHint": ""
+          "sn": "113458",
+          "sourceTitle": "我獨自升級",
+          "year": "2024",
+          "mediaHint": "",
+          "tmdbId": 127532,
+          "mediaType": "tv"
         },
         {
           "sn": "113946",
@@ -753,11 +755,11 @@
           "mediaHint": ""
         },
         {
-          "sn": "113845",
-          "sourceTitle": "殺手旅店",
-          "year": "2025",
+          "sn": "114207",
+          "sourceTitle": "至高之力",
+          "year": "2026",
           "mediaHint": "",
-          "tmdbId": 276288,
+          "tmdbId": 317259,
           "mediaType": "tv"
         },
         {
@@ -769,19 +771,23 @@
           "mediaType": "tv"
         },
         {
+          "sn": "66635",
+          "sourceTitle": "刀劍神域 Sword Art Online 第二季",
+          "year": "2014",
+          "mediaHint": ""
+        },
+        {
+          "sn": "114117",
+          "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
+          "year": "2026",
+          "mediaHint": ""
+        },
+        {
           "sn": "114218",
           "sourceTitle": "魔法少女育成計畫 restart",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 337277,
-          "mediaType": "tv"
-        },
-        {
-          "sn": "114207",
-          "sourceTitle": "至高之力",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 317259,
           "mediaType": "tv"
         },
         {
@@ -793,18 +799,6 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114097",
-          "sourceTitle": "Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－",
-          "year": "2026",
-          "mediaHint": ""
-        },
-        {
-          "sn": "66635",
-          "sourceTitle": "刀劍神域 Sword Art Online 第二季",
-          "year": "2014",
-          "mediaHint": ""
-        },
-        {
           "sn": "18542",
           "sourceTitle": "網球王子",
           "year": "2001",
@@ -813,12 +807,10 @@
           "mediaType": "tv"
         },
         {
-          "sn": "16535",
-          "sourceTitle": "死亡筆記本",
-          "year": "2006",
-          "mediaHint": "",
-          "tmdbId": 13916,
-          "mediaType": "tv"
+          "sn": "114097",
+          "sourceTitle": "Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－",
+          "year": "2026",
+          "mediaHint": ""
         },
         {
           "sn": "113134",
@@ -827,19 +819,19 @@
           "mediaHint": ""
         },
         {
-          "sn": "113216",
-          "sourceTitle": "冰劍的魔術師將要統一世界",
-          "year": "2023",
-          "mediaHint": "",
-          "tmdbId": 200777,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114092",
           "sourceTitle": "與奔馳於透明之夜的你，談一場看不見的戀愛。",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 309974,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "16535",
+          "sourceTitle": "死亡筆記本",
+          "year": "2006",
+          "mediaHint": "",
+          "tmdbId": 13916,
           "mediaType": "tv"
         },
         {
@@ -855,9 +847,7 @@
           "mediaHint": "",
           "tmdbId": 123249,
           "mediaType": "tv"
-        }
-      ],
-      "5": [
+        },
         {
           "sn": "113886",
           "sourceTitle": "我的英雄學院 FINAL SEASON",
@@ -865,6 +855,14 @@
           "mediaHint": "",
           "tmdbId": 65930,
           "mediaType": "tv"
+        }
+      ],
+      "5": [
+        {
+          "sn": "113900",
+          "sourceTitle": "一拳超人(第三季)",
+          "year": "2025",
+          "mediaHint": ""
         },
         {
           "sn": "113528",
@@ -879,23 +877,17 @@
           "mediaHint": ""
         },
         {
-          "sn": "91866",
-          "sourceTitle": "我的英雄學院 第三季",
-          "year": "2018",
-          "mediaHint": ""
-        },
-        {
-          "sn": "114124",
-          "sourceTitle": "從 0 位居民開始的邊境領主大人",
-          "year": "2026",
+          "sn": "113216",
+          "sourceTitle": "冰劍的魔術師將要統一世界",
+          "year": "2023",
           "mediaHint": "",
-          "tmdbId": 296437,
+          "tmdbId": 200777,
           "mediaType": "tv"
         },
         {
-          "sn": "113900",
-          "sourceTitle": "一拳超人(第三季)",
-          "year": "2025",
+          "sn": "91866",
+          "sourceTitle": "我的英雄學院 第三季",
+          "year": "2018",
           "mediaHint": ""
         },
         {
@@ -907,22 +899,28 @@
           "mediaType": "tv"
         },
         {
+          "sn": "114124",
+          "sourceTitle": "從 0 位居民開始的邊境領主大人",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 296437,
+          "mediaType": "tv"
+        },
+        {
           "sn": "101709",
           "sourceTitle": "我的英雄學院 第四季",
           "year": "2019",
           "mediaHint": ""
         },
         {
-          "sn": "114134",
-          "sourceTitle": "鬼的新娘",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 293489,
-          "mediaType": "tv"
-        },
-        {
           "sn": "112463",
           "sourceTitle": "排球少年！！第四季 Part 2",
+          "year": "2020",
+          "mediaHint": ""
+        },
+        {
+          "sn": "103114",
+          "sourceTitle": "排球少年！！第四季",
           "year": "2020",
           "mediaHint": ""
         },
@@ -933,10 +931,12 @@
           "mediaHint": ""
         },
         {
-          "sn": "103114",
-          "sourceTitle": "排球少年！！第四季",
-          "year": "2020",
-          "mediaHint": ""
+          "sn": "114134",
+          "sourceTitle": "鬼的新娘",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 293489,
+          "mediaType": "tv"
         },
         {
           "sn": "41319",
@@ -967,6 +967,12 @@
           "mediaHint": ""
         },
         {
+          "sn": "72755",
+          "sourceTitle": "進擊的巨人 第二季",
+          "year": "2017",
+          "mediaHint": ""
+        },
+        {
           "sn": "114029",
           "sourceTitle": "黑貓與魔女的教室",
           "year": "2026",
@@ -983,17 +989,33 @@
           "mediaType": "tv"
         },
         {
+          "sn": "112953",
+          "sourceTitle": "戀上換裝娃娃",
+          "year": "2022",
+          "mediaHint": "",
+          "tmdbId": 123249,
+          "mediaType": "tv"
+        },
+        {
           "sn": "114098",
           "sourceTitle": "女性向遊戲世界對路人角色很不友好 第二季",
           "year": "2026",
           "mediaHint": ""
         },
         {
-          "sn": "112953",
-          "sourceTitle": "戀上換裝娃娃",
-          "year": "2022",
+          "sn": "91867",
+          "sourceTitle": "刀劍神域 Alicization",
+          "year": "2018",
           "mediaHint": "",
-          "tmdbId": 123249,
+          "tmdbId": 45782,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114106",
+          "sourceTitle": "貓與龍",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 284029,
           "mediaType": "tv"
         },
         {
@@ -1005,20 +1027,6 @@
           "mediaType": "tv"
         },
         {
-          "sn": "72755",
-          "sourceTitle": "進擊的巨人 第二季",
-          "year": "2017",
-          "mediaHint": ""
-        },
-        {
-          "sn": "114106",
-          "sourceTitle": "貓與龍",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 284029,
-          "mediaType": "tv"
-        },
-        {
           "sn": "98172",
           "sourceTitle": "強風吹拂",
           "year": "2018",
@@ -1027,19 +1035,11 @@
           "mediaType": "tv"
         },
         {
-          "sn": "91867",
-          "sourceTitle": "刀劍神域 Alicization",
-          "year": "2018",
+          "sn": "102701",
+          "sourceTitle": "鑽石王牌 act2",
+          "year": "2019",
           "mediaHint": "",
-          "tmdbId": 45782,
-          "mediaType": "tv"
-        },
-        {
-          "sn": "114198",
-          "sourceTitle": "黑化吧！聖女大人 第二季",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 293124,
+          "tmdbId": 60761,
           "mediaType": "tv"
         },
         {
@@ -1051,10 +1051,12 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114150",
-          "sourceTitle": "KERORO 軍曹 第二季",
-          "year": "2005",
-          "mediaHint": ""
+          "sn": "114198",
+          "sourceTitle": "黑化吧！聖女大人 第二季",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 293124,
+          "mediaType": "tv"
         }
       ]
     },
@@ -1101,19 +1103,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114197",
-          "sourceTitle": "冰劍的魔術師將要統一世界 2",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 200777,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114202",
           "sourceTitle": "暗部共生少女",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 284580,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114197",
+          "sourceTitle": "冰劍的魔術師將要統一世界 2",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 200777,
           "mediaType": "tv"
         },
         {
@@ -1169,14 +1171,6 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114184",
-          "sourceTitle": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 313346,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114183",
           "sourceTitle": "Battle Spirits [Re] 絕界之空",
           "year": "2026",
@@ -1190,6 +1184,14 @@
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 316891,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114184",
+          "sourceTitle": "被放逐的作弊賦予魔術師享受隨心所欲的第二人生。",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 313346,
           "mediaType": "tv"
         },
         {
@@ -1817,6 +1819,14 @@
           "mediaType": "tv"
         },
         {
+          "sn": "114058",
+          "sourceTitle": "小書痴的下剋上  為了成為圖書管理員不擇手段！領主的養女",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 91768,
+          "mediaType": "tv"
+        },
+        {
           "sn": "114021",
           "sourceTitle": "殺手青春",
           "year": "2026",
@@ -1830,14 +1840,6 @@
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 284447,
-          "mediaType": "tv"
-        },
-        {
-          "sn": "114058",
-          "sourceTitle": "小書痴的下剋上  為了成為圖書管理員不擇手段！領主的養女",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 91768,
           "mediaType": "tv"
         },
         {
@@ -1967,14 +1969,6 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114005",
-          "sourceTitle": "木頭風紀委員和迷你裙 JK 的故事",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 288551,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114035",
           "sourceTitle": "淫獄團地",
           "year": "2026",
@@ -1988,6 +1982,14 @@
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 295999,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114005",
+          "sourceTitle": "木頭風紀委員和迷你裙 JK 的故事",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 288551,
           "mediaType": "tv"
         },
         {
@@ -2007,19 +2009,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114036",
-          "sourceTitle": "杖與劍的魔劍譚 Season 2",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 245842,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114030",
           "sourceTitle": "GHOST CONCERT : 失落之歌",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 303796,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114036",
+          "sourceTitle": "杖與劍的魔劍譚 Season 2",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 245842,
           "mediaType": "tv"
         },
         {
@@ -2345,35 +2347,35 @@
               "mediaHint": ""
             },
             {
+              "sn": "113489",
+              "sourceTitle": "關於我轉生變成史萊姆這檔事 第三季",
+              "year": "2024",
+              "mediaHint": ""
+            },
+            {
               "sn": "112671",
               "sourceTitle": "86－不存在的戰區－",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 100565,
               "mediaType": "tv"
-            },
-            {
-              "sn": "113489",
-              "sourceTitle": "關於我轉生變成史萊姆這檔事 第三季",
-              "year": "2024",
-              "mediaHint": ""
             }
           ],
           "2": [
-            {
-              "sn": "114203",
-              "sourceTitle": "朱色假面",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 295420,
-              "mediaType": "tv"
-            },
             {
               "sn": "94601",
               "sourceTitle": "關於我轉生變成史萊姆這檔事",
               "year": "2018",
               "mediaHint": "",
               "tmdbId": 82684,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114203",
+              "sourceTitle": "朱色假面",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 295420,
               "mediaType": "tv"
             },
             {
@@ -2435,6 +2437,22 @@
               "mediaHint": ""
             },
             {
+              "sn": "113492",
+              "sourceTitle": "夜櫻家大作戰",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 216467,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114245",
+              "sourceTitle": "小林家的龍女僕 S",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 69291,
+              "mediaType": "tv"
+            },
+            {
               "sn": "112541",
               "sourceTitle": "無職轉生～到了異世界就拿出真本事～",
               "year": "2021",
@@ -2457,22 +2475,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "113492",
-              "sourceTitle": "夜櫻家大作戰",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 216467,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114245",
-              "sourceTitle": "小林家的龍女僕 S",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 69291,
-              "mediaType": "tv"
-            },
-            {
               "sn": "30960",
               "sourceTitle": "FAIRY TAIL 魔導少年",
               "year": "2009",
@@ -2489,20 +2491,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113458",
-              "sourceTitle": "我獨自升級",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 127532,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114117",
-              "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "113845",
               "sourceTitle": "殺手旅店",
               "year": "2025",
@@ -2511,11 +2499,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114218",
-              "sourceTitle": "魔法少女育成計畫 restart",
-              "year": "2026",
+              "sn": "113458",
+              "sourceTitle": "我獨自升級",
+              "year": "2024",
               "mediaHint": "",
-              "tmdbId": 337277,
+              "tmdbId": 127532,
               "mediaType": "tv"
             },
             {
@@ -2527,15 +2515,29 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114097",
-              "sourceTitle": "Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－",
+              "sn": "66635",
+              "sourceTitle": "刀劍神域 Sword Art Online 第二季",
+              "year": "2014",
+              "mediaHint": ""
+            },
+            {
+              "sn": "114117",
+              "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
               "year": "2026",
               "mediaHint": ""
             },
             {
-              "sn": "66635",
-              "sourceTitle": "刀劍神域 Sword Art Online 第二季",
-              "year": "2014",
+              "sn": "114218",
+              "sourceTitle": "魔法少女育成計畫 restart",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 337277,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114097",
+              "sourceTitle": "Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－",
+              "year": "2026",
               "mediaHint": ""
             },
             {
@@ -2559,13 +2561,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113528",
-              "sourceTitle": "我的英雄學院 第七季",
-              "year": "2024",
+              "sn": "113900",
+              "sourceTitle": "一拳超人(第三季)",
+              "year": "2025",
               "mediaHint": ""
             }
           ],
           "3": [
+            {
+              "sn": "113528",
+              "sourceTitle": "我的英雄學院 第七季",
+              "year": "2024",
+              "mediaHint": ""
+            },
             {
               "sn": "112643",
               "sourceTitle": "我的英雄學院 第五季",
@@ -2576,12 +2584,6 @@
               "sn": "91866",
               "sourceTitle": "我的英雄學院 第三季",
               "year": "2018",
-              "mediaHint": ""
-            },
-            {
-              "sn": "113900",
-              "sourceTitle": "一拳超人(第三季)",
-              "year": "2025",
               "mediaHint": ""
             },
             {
@@ -2613,14 +2615,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "113661",
-              "sourceTitle": "BLEACH 死神 千年血戰篇-相剋譚-",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 30984,
-              "mediaType": "tv"
-            },
-            {
               "sn": "72755",
               "sourceTitle": "進擊的巨人 第二季",
               "year": "2017",
@@ -2635,11 +2629,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "76284",
-              "sourceTitle": "流浪神差 ARAGOTO",
-              "year": "2015",
+              "sn": "113661",
+              "sourceTitle": "BLEACH 死神 千年血戰篇-相剋譚-",
+              "year": "2024",
               "mediaHint": "",
-              "tmdbId": 64710,
+              "tmdbId": 30984,
               "mediaType": "tv"
             },
             {
@@ -2647,6 +2641,14 @@
               "sourceTitle": "慕留人 - 火影新世代 -",
               "year": "2017",
               "mediaHint": ""
+            },
+            {
+              "sn": "76284",
+              "sourceTitle": "流浪神差 ARAGOTO",
+              "year": "2015",
+              "mediaHint": "",
+              "tmdbId": 64710,
+              "mediaType": "tv"
             },
             {
               "sn": "114142",
@@ -2657,19 +2659,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113899",
-              "sourceTitle": "SPY×FAMILY 間諜家家酒 Season 3",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 120089,
-              "mediaType": "tv"
-            },
-            {
               "sn": "75930",
               "sourceTitle": "一拳超人",
               "year": "2015",
               "mediaHint": "",
               "tmdbId": 63926,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113899",
+              "sourceTitle": "SPY×FAMILY 間諜家家酒 Season 3",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 120089,
               "mediaType": "tv"
             },
             {
@@ -2703,12 +2705,34 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113844",
+              "sourceTitle": "Gachiakuta",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 256721,
+              "mediaType": "tv"
+            },
+            {
               "sn": "112747",
               "sourceTitle": "偵探已經，死了。",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 117061,
               "mediaType": "tv"
+            },
+            {
+              "sn": "113380",
+              "sourceTitle": "香格里拉・開拓異境～糞作獵手挑戰神作～",
+              "year": "2023",
+              "mediaHint": "",
+              "tmdbId": 205050,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "93384",
+              "sourceTitle": "JOJO 的奇妙冒險 黃金之風",
+              "year": "2018",
+              "mediaHint": ""
             },
             {
               "sn": "113305",
@@ -2725,28 +2749,6 @@
               "mediaHint": "",
               "tmdbId": 30984,
               "mediaType": "tv"
-            },
-            {
-              "sn": "113844",
-              "sourceTitle": "Gachiakuta",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 256721,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113380",
-              "sourceTitle": "香格里拉・開拓異境～糞作獵手挑戰神作～",
-              "year": "2023",
-              "mediaHint": "",
-              "tmdbId": 205050,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "93384",
-              "sourceTitle": "JOJO 的奇妙冒險 黃金之風",
-              "year": "2018",
-              "mediaHint": ""
             },
             {
               "sn": "114099",
@@ -2799,14 +2801,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114118",
-              "sourceTitle": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 270603,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114210",
               "sourceTitle": "用【循環利息】強制收回借出的魔力",
               "year": "2026",
@@ -2815,11 +2809,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114196",
-              "sourceTitle": "FX 戰士久留美",
+              "sn": "114118",
+              "sourceTitle": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
               "year": "2026",
               "mediaHint": "",
-              "tmdbId": 311842,
+              "tmdbId": 270603,
               "mediaType": "tv"
             },
             {
@@ -2831,11 +2825,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114190",
-              "sourceTitle": "世界最強的魔女，就此開始",
+              "sn": "114196",
+              "sourceTitle": "FX 戰士久留美",
               "year": "2026",
               "mediaHint": "",
-              "tmdbId": 321518,
+              "tmdbId": 311842,
               "mediaType": "tv"
             },
             {
@@ -2844,6 +2838,14 @@
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 335194,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114190",
+              "sourceTitle": "世界最強的魔女，就此開始",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 321518,
               "mediaType": "tv"
             },
             {
@@ -2871,19 +2873,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113895",
-              "sourceTitle": "野生的大魔王出現了！",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 280042,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114217",
               "sourceTitle": "和沒有信徒的女神大人一起攻略異世界",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 288588,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113895",
+              "sourceTitle": "野生的大魔王出現了！",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 280042,
               "mediaType": "tv"
             },
             {
@@ -2937,19 +2939,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "114107",
-              "sourceTitle": "BLEACH 死神 千年血戰篇-禍進譚-",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 30984,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114197",
               "sourceTitle": "冰劍的魔術師將要統一世界 2",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 200777,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114107",
+              "sourceTitle": "BLEACH 死神 千年血戰篇-禍進譚-",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 30984,
               "mediaType": "tv"
             },
             {
@@ -3011,18 +3013,18 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114041",
-              "sourceTitle": "入間同學入魔了！第四季",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "52206",
               "sourceTitle": "刀劍神域 Sword Art Online",
               "year": "2012",
               "mediaHint": "",
               "tmdbId": 45782,
               "mediaType": "tv"
+            },
+            {
+              "sn": "114041",
+              "sourceTitle": "入間同學入魔了！第四季",
+              "year": "2026",
+              "mediaHint": ""
             },
             {
               "sn": "16040",
@@ -3061,11 +3063,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "114203",
-              "sourceTitle": "朱色假面",
-              "year": "2026",
+              "sn": "86687",
+              "sourceTitle": "來自深淵",
+              "year": "2017",
               "mediaHint": "",
-              "tmdbId": 295420,
+              "tmdbId": 72636,
               "mediaType": "tv"
             },
             {
@@ -3077,11 +3079,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "86687",
-              "sourceTitle": "來自深淵",
-              "year": "2017",
+              "sn": "114203",
+              "sourceTitle": "朱色假面",
+              "year": "2026",
               "mediaHint": "",
-              "tmdbId": 72636,
+              "tmdbId": 295420,
               "mediaType": "tv"
             },
             {
@@ -3099,12 +3101,10 @@
               "mediaHint": ""
             },
             {
-              "sn": "114135",
-              "sourceTitle": "地獄模式 ～喜歡挑戰特殊成就的玩家在廢設定的異世界成為無雙～ 2nd Season",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 280049,
-              "mediaType": "tv"
+              "sn": "113073",
+              "sourceTitle": "來自深淵 烈日的黃金鄉",
+              "year": "2022",
+              "mediaHint": ""
             },
             {
               "sn": "114191",
@@ -3115,15 +3115,17 @@
               "mediaType": "tv"
             },
             {
+              "sn": "114135",
+              "sourceTitle": "地獄模式 ～喜歡挑戰特殊成就的玩家在廢設定的異世界成為無雙～ 2nd Season",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 280049,
+              "mediaType": "tv"
+            },
+            {
               "sn": "104687",
               "sourceTitle": "Re：從零開始的異世界生活 第二季",
               "year": "2020",
-              "mediaHint": ""
-            },
-            {
-              "sn": "113073",
-              "sourceTitle": "來自深淵 烈日的黃金鄉",
-              "year": "2022",
               "mediaHint": ""
             },
             {
@@ -3155,19 +3157,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "113439",
-              "sourceTitle": "佐佐木與文鳥小嗶",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 206630,
-              "mediaType": "tv"
-            },
-            {
               "sn": "30960",
               "sourceTitle": "FAIRY TAIL 魔導少年",
               "year": "2009",
               "mediaHint": "",
               "tmdbId": 46261,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113439",
+              "sourceTitle": "佐佐木與文鳥小嗶",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 206630,
               "mediaType": "tv"
             },
             {
@@ -3179,19 +3181,25 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113946",
+              "sourceTitle": "葬送的芙莉蓮 第二季",
+              "year": "2026",
+              "mediaHint": ""
+            },
+            {
+              "sn": "66635",
+              "sourceTitle": "刀劍神域 Sword Art Online 第二季",
+              "year": "2014",
+              "mediaHint": ""
+            }
+          ],
+          "3": [
+            {
               "sn": "114117",
               "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
               "year": "2026",
               "mediaHint": ""
             },
-            {
-              "sn": "113946",
-              "sourceTitle": "葬送的芙莉蓮 第二季",
-              "year": "2026",
-              "mediaHint": ""
-            }
-          ],
-          "3": [
             {
               "sn": "114218",
               "sourceTitle": "魔法少女育成計畫 restart",
@@ -3215,12 +3223,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "66635",
-              "sourceTitle": "刀劍神域 Sword Art Online 第二季",
-              "year": "2014",
-              "mediaHint": ""
-            },
-            {
               "sn": "113216",
               "sourceTitle": "冰劍的魔術師將要統一世界",
               "year": "2023",
@@ -3229,19 +3231,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114124",
-              "sourceTitle": "從 0 位居民開始的邊境領主大人",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 296437,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113693",
               "sourceTitle": "Fate/strange Fake",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 229858,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114124",
+              "sourceTitle": "從 0 位居民開始的邊境領主大人",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 296437,
               "mediaType": "tv"
             },
             {
@@ -3259,26 +3261,10 @@
               "mediaHint": ""
             },
             {
-              "sn": "113661",
-              "sourceTitle": "BLEACH 死神 千年血戰篇-相剋譚-",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 30984,
-              "mediaType": "tv"
-            },
-            {
               "sn": "72755",
               "sourceTitle": "進擊的巨人 第二季",
               "year": "2017",
               "mediaHint": ""
-            },
-            {
-              "sn": "114106",
-              "sourceTitle": "貓與龍",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 284029,
-              "mediaType": "tv"
             },
             {
               "sn": "91867",
@@ -3289,11 +3275,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "76284",
-              "sourceTitle": "流浪神差 ARAGOTO",
-              "year": "2015",
+              "sn": "114106",
+              "sourceTitle": "貓與龍",
+              "year": "2026",
               "mediaHint": "",
-              "tmdbId": 64710,
+              "tmdbId": 284029,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113661",
+              "sourceTitle": "BLEACH 死神 千年血戰篇-相剋譚-",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 30984,
               "mediaType": "tv"
             },
             {
@@ -3301,6 +3295,14 @@
               "sourceTitle": "慕留人 - 火影新世代 -",
               "year": "2017",
               "mediaHint": ""
+            },
+            {
+              "sn": "76284",
+              "sourceTitle": "流浪神差 ARAGOTO",
+              "year": "2015",
+              "mediaHint": "",
+              "tmdbId": 64710,
+              "mediaType": "tv"
             },
             {
               "sn": "718",
@@ -3341,12 +3343,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "112675",
-              "sourceTitle": "入間同學入魔了！第二季",
-              "year": "2021",
-              "mediaHint": ""
-            },
-            {
               "sn": "113954",
               "sourceTitle": "地獄模式 ～喜歡挑戰特殊成就的玩家在廢設定的異世界成為無雙～",
               "year": "2026",
@@ -3355,9 +3351,21 @@
               "mediaType": "tv"
             },
             {
+              "sn": "112675",
+              "sourceTitle": "入間同學入魔了！第二季",
+              "year": "2021",
+              "mediaHint": ""
+            },
+            {
               "sn": "113135",
               "sourceTitle": "入間同學入魔了！第三季",
               "year": "2022",
+              "mediaHint": ""
+            },
+            {
+              "sn": "58442",
+              "sourceTitle": "魔法禁書目錄外傳 科學超電磁砲 第二季",
+              "year": "2013",
               "mediaHint": ""
             },
             {
@@ -3377,12 +3385,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "58442",
-              "sourceTitle": "魔法禁書目錄外傳 科學超電磁砲 第二季",
-              "year": "2013",
-              "mediaHint": ""
-            },
-            {
               "sn": "114036",
               "sourceTitle": "杖與劍的魔劍譚 Season 2",
               "year": "2026",
@@ -3391,11 +3393,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113305",
-              "sourceTitle": "BLEACH 死神 千年血戰篇-訣別譚-",
-              "year": "2023",
+              "sn": "113844",
+              "sourceTitle": "Gachiakuta",
+              "year": "2025",
               "mediaHint": "",
-              "tmdbId": 30984,
+              "tmdbId": 256721,
               "mediaType": "tv"
             }
           ]
@@ -3427,19 +3429,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114118",
-              "sourceTitle": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 270603,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114210",
               "sourceTitle": "用【循環利息】強制收回借出的魔力",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 333622,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114118",
+              "sourceTitle": "遭到流放的轉生重騎士憑藉遊戲知識大開無雙",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 270603,
               "mediaType": "tv"
             },
             {
@@ -3467,19 +3469,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114205",
-              "sourceTitle": "轉生後的大聖女，極力隱瞞聖女的身分",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 285899,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114215",
               "sourceTitle": "轉生貴族憑鑑定技能扭轉人生 第三季",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 237150,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114205",
+              "sourceTitle": "轉生後的大聖女，極力隱瞞聖女的身分",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 285899,
               "mediaType": "tv"
             },
             {
@@ -3513,18 +3515,18 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114193",
-              "sourceTitle": "重生者的魔法一定要特別 第二季",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "114180",
               "sourceTitle": "你好，身為魔女的我，被心上人委託製作迷情藥",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 313068,
               "mediaType": "tv"
+            },
+            {
+              "sn": "114193",
+              "sourceTitle": "重生者的魔法一定要特別 第二季",
+              "year": "2026",
+              "mediaHint": ""
             },
             {
               "sn": "22140",
@@ -3541,19 +3543,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "114107",
-              "sourceTitle": "BLEACH 死神 千年血戰篇-禍進譚-",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 30984,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114197",
               "sourceTitle": "冰劍的魔術師將要統一世界 2",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 200777,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114107",
+              "sourceTitle": "BLEACH 死神 千年血戰篇-禍進譚-",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 30984,
               "mediaType": "tv"
             },
             {
@@ -3599,18 +3601,18 @@
               "mediaHint": ""
             },
             {
-              "sn": "114041",
-              "sourceTitle": "入間同學入魔了！第四季",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "52206",
               "sourceTitle": "刀劍神域 Sword Art Online",
               "year": "2012",
               "mediaHint": "",
               "tmdbId": 45782,
               "mediaType": "tv"
+            },
+            {
+              "sn": "114041",
+              "sourceTitle": "入間同學入魔了！第四季",
+              "year": "2026",
+              "mediaHint": ""
             }
           ],
           "2": [
@@ -3661,11 +3663,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "114203",
-              "sourceTitle": "朱色假面",
-              "year": "2026",
+              "sn": "86687",
+              "sourceTitle": "來自深淵",
+              "year": "2017",
               "mediaHint": "",
-              "tmdbId": 295420,
+              "tmdbId": 72636,
               "mediaType": "tv"
             },
             {
@@ -3677,11 +3679,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "86687",
-              "sourceTitle": "來自深淵",
-              "year": "2017",
+              "sn": "114203",
+              "sourceTitle": "朱色假面",
+              "year": "2026",
               "mediaHint": "",
-              "tmdbId": 72636,
+              "tmdbId": 295420,
               "mediaType": "tv"
             },
             {
@@ -3715,11 +3717,17 @@
               "mediaHint": ""
             },
             {
-              "sn": "114058",
-              "sourceTitle": "小書痴的下剋上  為了成為圖書管理員不擇手段！領主的養女",
+              "sn": "113073",
+              "sourceTitle": "來自深淵 烈日的黃金鄉",
+              "year": "2022",
+              "mediaHint": ""
+            },
+            {
+              "sn": "114191",
+              "sourceTitle": "魔法騎士雷阿斯",
               "year": "2026",
               "mediaHint": "",
-              "tmdbId": 91768,
+              "tmdbId": 303272,
               "mediaType": "tv"
             },
             {
@@ -3731,23 +3739,17 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114191",
-              "sourceTitle": "魔法騎士雷阿斯",
+              "sn": "114058",
+              "sourceTitle": "小書痴的下剋上  為了成為圖書管理員不擇手段！領主的養女",
               "year": "2026",
               "mediaHint": "",
-              "tmdbId": 303272,
+              "tmdbId": 91768,
               "mediaType": "tv"
             },
             {
               "sn": "104687",
               "sourceTitle": "Re：從零開始的異世界生活 第二季",
               "year": "2020",
-              "mediaHint": ""
-            },
-            {
-              "sn": "113073",
-              "sourceTitle": "來自深淵 烈日的黃金鄉",
-              "year": "2022",
               "mediaHint": ""
             },
             {
@@ -3773,19 +3775,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113439",
-              "sourceTitle": "佐佐木與文鳥小嗶",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 206630,
-              "mediaType": "tv"
-            },
-            {
               "sn": "30960",
               "sourceTitle": "FAIRY TAIL 魔導少年",
               "year": "2009",
               "mediaHint": "",
               "tmdbId": 46261,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113439",
+              "sourceTitle": "佐佐木與文鳥小嗶",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 206630,
               "mediaType": "tv"
             },
             {
@@ -3797,6 +3799,12 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113667",
+              "sourceTitle": "轉生貴族憑鑑定技能扭轉人生 第二季",
+              "year": "2024",
+              "mediaHint": ""
+            },
+            {
               "sn": "113458",
               "sourceTitle": "我獨自升級",
               "year": "2024",
@@ -3805,25 +3813,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113667",
-              "sourceTitle": "轉生貴族憑鑑定技能扭轉人生 第二季",
-              "year": "2024",
-              "mediaHint": ""
-            },
-            {
-              "sn": "114117",
-              "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "113946",
               "sourceTitle": "葬送的芙莉蓮 第二季",
               "year": "2026",
               "mediaHint": ""
-            }
-          ],
-          "3": [
+            },
             {
               "sn": "113521",
               "sourceTitle": "轉生貴族憑鑑定技能扭轉人生",
@@ -3831,6 +3825,20 @@
               "mediaHint": "",
               "tmdbId": 237150,
               "mediaType": "tv"
+            }
+          ],
+          "3": [
+            {
+              "sn": "66635",
+              "sourceTitle": "刀劍神域 Sword Art Online 第二季",
+              "year": "2014",
+              "mediaHint": ""
+            },
+            {
+              "sn": "114117",
+              "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
+              "year": "2026",
+              "mediaHint": ""
             },
             {
               "sn": "114218",
@@ -3855,12 +3863,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "66635",
-              "sourceTitle": "刀劍神域 Sword Art Online 第二季",
-              "year": "2014",
-              "mediaHint": ""
-            },
-            {
               "sn": "113216",
               "sourceTitle": "冰劍的魔術師將要統一世界",
               "year": "2023",
@@ -3869,19 +3871,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114124",
-              "sourceTitle": "從 0 位居民開始的邊境領主大人",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 296437,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113693",
               "sourceTitle": "Fate/strange Fake",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 229858,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114124",
+              "sourceTitle": "從 0 位居民開始的邊境領主大人",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 296437,
               "mediaType": "tv"
             },
             {
@@ -3913,11 +3915,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "113661",
-              "sourceTitle": "BLEACH 死神 千年血戰篇-相剋譚-",
-              "year": "2024",
+              "sn": "91867",
+              "sourceTitle": "刀劍神域 Alicization",
+              "year": "2018",
               "mediaHint": "",
-              "tmdbId": 30984,
+              "tmdbId": 45782,
               "mediaType": "tv"
             },
             {
@@ -3929,19 +3931,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "91867",
-              "sourceTitle": "刀劍神域 Alicization",
-              "year": "2018",
+              "sn": "113661",
+              "sourceTitle": "BLEACH 死神 千年血戰篇-相剋譚-",
+              "year": "2024",
               "mediaHint": "",
-              "tmdbId": 45782,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114198",
-              "sourceTitle": "黑化吧！聖女大人 第二季",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 293124,
+              "tmdbId": 30984,
               "mediaType": "tv"
             },
             {
@@ -3950,6 +3944,14 @@
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 312266,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114198",
+              "sourceTitle": "黑化吧！聖女大人 第二季",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 293124,
               "mediaType": "tv"
             },
             {
@@ -3991,9 +3993,9 @@
               "mediaType": "tv"
             },
             {
-              "sn": "112675",
-              "sourceTitle": "入間同學入魔了！第二季",
-              "year": "2021",
+              "sn": "113395",
+              "sourceTitle": "我想成為影之強者！第二季",
+              "year": "2023",
               "mediaHint": ""
             },
             {
@@ -4005,15 +4007,21 @@
               "mediaType": "tv"
             },
             {
+              "sn": "112675",
+              "sourceTitle": "入間同學入魔了！第二季",
+              "year": "2021",
+              "mediaHint": ""
+            },
+            {
               "sn": "113135",
               "sourceTitle": "入間同學入魔了！第三季",
               "year": "2022",
               "mediaHint": ""
             },
             {
-              "sn": "113395",
-              "sourceTitle": "我想成為影之強者！第二季",
-              "year": "2023",
+              "sn": "58442",
+              "sourceTitle": "魔法禁書目錄外傳 科學超電磁砲 第二季",
+              "year": "2013",
               "mediaHint": ""
             },
             {
@@ -4022,14 +4030,6 @@
               "year": "2019",
               "mediaHint": "",
               "tmdbId": 91801,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114119",
-              "sourceTitle": "世界最強後衛 ～迷宮國的新人探索者～",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 300267,
               "mediaType": "tv"
             }
           ]
@@ -4053,19 +4053,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114190",
-              "sourceTitle": "世界最強的魔女，就此開始",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 321518,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114208",
               "sourceTitle": "魔法★探險家",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 335194,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114190",
+              "sourceTitle": "世界最強的魔女，就此開始",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 321518,
               "mediaType": "tv"
             },
             {
@@ -4093,19 +4093,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113895",
-              "sourceTitle": "野生的大魔王出現了！",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 280042,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114217",
               "sourceTitle": "和沒有信徒的女神大人一起攻略異世界",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 288588,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113895",
+              "sourceTitle": "野生的大魔王出現了！",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 280042,
               "mediaType": "tv"
             },
             {
@@ -4207,11 +4207,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "114058",
-              "sourceTitle": "小書痴的下剋上  為了成為圖書管理員不擇手段！領主的養女",
+              "sn": "114191",
+              "sourceTitle": "魔法騎士雷阿斯",
               "year": "2026",
               "mediaHint": "",
-              "tmdbId": 91768,
+              "tmdbId": 303272,
               "mediaType": "tv"
             },
             {
@@ -4223,11 +4223,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114191",
-              "sourceTitle": "魔法騎士雷阿斯",
+              "sn": "114058",
+              "sourceTitle": "小書痴的下剋上  為了成為圖書管理員不擇手段！領主的養女",
               "year": "2026",
               "mediaHint": "",
-              "tmdbId": 303272,
+              "tmdbId": 91768,
               "mediaType": "tv"
             },
             {
@@ -4277,18 +4277,18 @@
               "mediaHint": ""
             },
             {
-              "sn": "114117",
-              "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "113521",
               "sourceTitle": "轉生貴族憑鑑定技能扭轉人生",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 237150,
               "mediaType": "tv"
+            },
+            {
+              "sn": "114117",
+              "sourceTitle": "骸骨騎士大人異世界冒險中 第二季",
+              "year": "2026",
+              "mediaHint": ""
             },
             {
               "sn": "113642",
@@ -4305,18 +4305,18 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113395",
+              "sourceTitle": "我想成為影之強者！第二季",
+              "year": "2023",
+              "mediaHint": ""
+            },
+            {
               "sn": "113954",
               "sourceTitle": "地獄模式 ～喜歡挑戰特殊成就的玩家在廢設定的異世界成為無雙～",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 280049,
               "mediaType": "tv"
-            },
-            {
-              "sn": "113395",
-              "sourceTitle": "我想成為影之強者！第二季",
-              "year": "2023",
-              "mediaHint": ""
             },
             {
               "sn": "114119",
@@ -4327,17 +4327,25 @@
               "mediaType": "tv"
             },
             {
+              "sn": "114216",
+              "sourceTitle": "來自遠方",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 329096,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113901",
               "sourceTitle": "擁有超常技能的異世界流浪美食家 S2",
               "year": "2025",
               "mediaHint": ""
             },
             {
-              "sn": "114216",
-              "sourceTitle": "來自遠方",
-              "year": "2026",
+              "sn": "113467",
+              "sourceTitle": "反派千金等級 99～我是隱藏頭目但不是魔王～",
+              "year": "2024",
               "mediaHint": "",
-              "tmdbId": 329096,
+              "tmdbId": 222930,
               "mediaType": "tv"
             },
             {
@@ -4354,14 +4362,6 @@
               "year": "2017",
               "mediaHint": "",
               "tmdbId": 69346,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113467",
-              "sourceTitle": "反派千金等級 99～我是隱藏頭目但不是魔王～",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 222930,
               "mediaType": "tv"
             },
             {
@@ -4385,14 +4385,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "104329",
-              "sourceTitle": "小書痴的下剋上：為了成為圖書管理員不擇手段！",
-              "year": "2019",
-              "mediaHint": "",
-              "tmdbId": 91768,
-              "mediaType": "tv"
-            },
-            {
               "sn": "87902",
               "sourceTitle": "OVERLORD 第二季",
               "year": "2018",
@@ -4407,12 +4399,26 @@
               "mediaType": "tv"
             },
             {
+              "sn": "104329",
+              "sourceTitle": "小書痴的下剋上：為了成為圖書管理員不擇手段！",
+              "year": "2019",
+              "mediaHint": "",
+              "tmdbId": 91768,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113021",
               "sourceTitle": "小書痴的下剋上：為了成為圖書管理員不擇手段！第三季",
               "year": "2022",
               "mediaHint": "",
               "tmdbId": 91768,
               "mediaType": "tv"
+            },
+            {
+              "sn": "113072",
+              "sourceTitle": "OVERLORD 第四季",
+              "year": "2022",
+              "mediaHint": ""
             },
             {
               "sn": "76677",
@@ -4423,12 +4429,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113072",
-              "sourceTitle": "OVERLORD 第四季",
-              "year": "2022",
-              "mediaHint": ""
-            },
-            {
               "sn": "113009",
               "sourceTitle": "骸骨騎士大人異世界冒險中",
               "year": "2022",
@@ -4437,19 +4437,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113950",
-              "sourceTitle": "安逸領主的愉快領地防衛～用生產系魔術將無名村改造成最強要塞都市～",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 288589,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113047",
               "sourceTitle": "盾之勇者成名錄",
               "year": "2019",
               "mediaHint": "",
               "tmdbId": 83095,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113950",
+              "sourceTitle": "安逸領主的愉快領地防衛～用生產系魔術將無名村改造成最強要塞都市～",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 288589,
               "mediaType": "tv"
             }
           ],
@@ -4525,14 +4525,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "112731",
-              "sourceTitle": "月光下的異世界之旅",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 111819,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113704",
               "sourceTitle": "中年大叔轉生反派千金",
               "year": "2025",
@@ -4546,6 +4538,14 @@
               "year": "2020",
               "mediaHint": "",
               "tmdbId": 94904,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "112731",
+              "sourceTitle": "月光下的異世界之旅",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 111819,
               "mediaType": "tv"
             },
             {
@@ -4565,18 +4565,18 @@
               "mediaType": "tv"
             },
             {
+              "sn": "112659",
+              "sourceTitle": "轉生史萊姆日記 關於我轉生變成史萊姆這檔事",
+              "year": "2021",
+              "mediaHint": ""
+            },
+            {
               "sn": "113955",
               "sourceTitle": "貴族轉生～得天眷顧一出生就獲得最強力量～",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 281161,
               "mediaType": "tv"
-            },
-            {
-              "sn": "112659",
-              "sourceTitle": "轉生史萊姆日記 關於我轉生變成史萊姆這檔事",
-              "year": "2021",
-              "mediaHint": ""
             },
             {
               "sn": "112846",
@@ -4619,19 +4619,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113569",
-              "sourceTitle": "靠廢柴技能【狀態異常】成為最強的我將蹂躪一切",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 245285,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113960",
               "sourceTitle": "身為魔族的我 想向勇者小隊的可愛女孩告白",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 295366,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113569",
+              "sourceTitle": "靠廢柴技能【狀態異常】成為最強的我將蹂躪一切",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 245285,
               "mediaType": "tv"
             },
             {
@@ -4643,11 +4643,27 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113490",
+              "sourceTitle": "從 Lv2 開始開外掛的前勇者候補過著悠哉異世界生活",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 237233,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113698",
               "sourceTitle": "遲早是最強的鍊金術師？",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 261298,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113745",
+              "sourceTitle": "我是星際國家的惡德領主！",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 274737,
               "mediaType": "tv"
             },
             {
@@ -4657,20 +4673,6 @@
               "mediaHint": "",
               "tmdbId": 102088,
               "mediaType": "tv"
-            },
-            {
-              "sn": "113490",
-              "sourceTitle": "從 Lv2 開始開外掛的前勇者候補過著悠哉異世界生活",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 237233,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114091",
-              "sourceTitle": "劇場版 關於我轉生變成史萊姆這檔事 蒼海之淚篇",
-              "year": "2026",
-              "mediaHint": ""
             }
           ]
         },
@@ -4779,18 +4781,18 @@
               "mediaHint": ""
             },
             {
+              "sn": "113506",
+              "sourceTitle": "魔法科高中的劣等生 第三季",
+              "year": "2024",
+              "mediaHint": ""
+            },
+            {
               "sn": "114192",
               "sourceTitle": "獸王武神丹帝拜恩",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 323937,
               "mediaType": "tv"
-            },
-            {
-              "sn": "113506",
-              "sourceTitle": "魔法科高中的劣等生 第三季",
-              "year": "2024",
-              "mediaHint": ""
             },
             {
               "sn": "114188",
@@ -4855,19 +4857,17 @@
               "mediaType": "tv"
             },
             {
+              "sn": "110596",
+              "sourceTitle": "刀劍神域 Alicization War of Underworld -THE LAST SEASON-",
+              "year": "2020",
+              "mediaHint": ""
+            },
+            {
               "sn": "102494",
               "sourceTitle": "Dr.STONE 新石紀",
               "year": "2019",
               "mediaHint": "",
               "tmdbId": 86031,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "112657",
-              "sourceTitle": "Vivy -Fluorite Eye's Song-",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 116725,
               "mediaType": "tv"
             },
             {
@@ -4879,9 +4879,17 @@
           ],
           "2": [
             {
-              "sn": "110596",
-              "sourceTitle": "刀劍神域 Alicization War of Underworld -THE LAST SEASON-",
-              "year": "2020",
+              "sn": "112657",
+              "sourceTitle": "Vivy -Fluorite Eye's Song-",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 116725,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "106777",
+              "sourceTitle": "刀劍神域 Alicization War of Underworld",
+              "year": "2019",
               "mediaHint": ""
             },
             {
@@ -4891,12 +4899,6 @@
               "mediaHint": "",
               "tmdbId": 207468,
               "mediaType": "tv"
-            },
-            {
-              "sn": "106777",
-              "sourceTitle": "刀劍神域 Alicization War of Underworld",
-              "year": "2019",
-              "mediaHint": ""
             },
             {
               "sn": "112823",
@@ -4947,17 +4949,25 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113957",
+              "sourceTitle": "和機器人啪啪啪能算在經驗人數裡嗎？？",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 291414,
+              "mediaType": "tv"
+            },
+            {
               "sn": "112553",
               "sourceTitle": "Dr.STONE 新石紀 第二季",
               "year": "2021",
               "mediaHint": ""
             },
             {
-              "sn": "113957",
-              "sourceTitle": "和機器人啪啪啪能算在經驗人數裡嗎？？",
+              "sn": "114137",
+              "sourceTitle": "魔法少女奈葉 EXCEEDS Gun Blaze Vengeance",
               "year": "2026",
               "mediaHint": "",
-              "tmdbId": 291414,
+              "tmdbId": 287075,
               "mediaType": "tv"
             },
             {
@@ -4967,14 +4977,6 @@
               "mediaHint": "",
               "tmdbId": 1520936,
               "mediaType": "movie"
-            },
-            {
-              "sn": "114137",
-              "sourceTitle": "魔法少女奈葉 EXCEEDS Gun Blaze Vengeance",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 287075,
-              "mediaType": "tv"
             },
             {
               "sn": "113745",
@@ -4991,14 +4993,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "113772",
-              "sourceTitle": "章魚嗶的原罪",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 284445,
-              "mediaType": "tv"
-            },
-            {
               "sn": "91868",
               "sourceTitle": "刀劍神域外傳 Gun Gale Online",
               "year": "2018",
@@ -5007,11 +5001,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113656",
-              "sourceTitle": "刀劍神域外傳 Gun Gale Online II",
-              "year": "2024",
+              "sn": "113772",
+              "sourceTitle": "章魚嗶的原罪",
+              "year": "2025",
               "mediaHint": "",
-              "tmdbId": 78204,
+              "tmdbId": 284445,
               "mediaType": "tv"
             },
             {
@@ -5020,6 +5014,14 @@
               "year": "1990",
               "mediaHint": "",
               "tmdbId": 24710,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113656",
+              "sourceTitle": "刀劍神域外傳 Gun Gale Online II",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 78204,
               "mediaType": "tv"
             },
             {
@@ -5039,19 +5041,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "112862",
-              "sourceTitle": "終末的後宮",
-              "year": "2022",
-              "mediaHint": "",
-              "tmdbId": 103409,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113089",
               "sourceTitle": "契約之吻",
               "year": "2022",
               "mediaHint": "",
               "tmdbId": 196040,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "112862",
+              "sourceTitle": "終末的後宮",
+              "year": "2022",
+              "mediaHint": "",
+              "tmdbId": 103409,
               "mediaType": "tv"
             },
             {
@@ -5061,6 +5063,14 @@
               "mediaHint": "",
               "tmdbId": 74091,
               "mediaType": "tv"
+            },
+            {
+              "sn": "79961",
+              "sourceTitle": "刀劍神域 劇場版 序列爭戰",
+              "year": "2017",
+              "mediaHint": "",
+              "tmdbId": 413594,
+              "mediaType": "movie"
             },
             {
               "sn": "113247",
@@ -5077,14 +5087,6 @@
               "mediaHint": "",
               "tmdbId": 218833,
               "mediaType": "tv"
-            },
-            {
-              "sn": "79961",
-              "sourceTitle": "刀劍神域 劇場版 序列爭戰",
-              "year": "2017",
-              "mediaHint": "",
-              "tmdbId": 413594,
-              "mediaType": "movie"
             },
             {
               "sn": "113468",
@@ -5121,20 +5123,20 @@
               "mediaType": "tv"
             },
             {
-              "sn": "64621",
-              "sourceTitle": "黑色子彈",
-              "year": "2014",
-              "mediaHint": "",
-              "tmdbId": 60834,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113279",
               "sourceTitle": "刀劍神域劇場版－Progressive－陰沉薄暮的詼諧曲",
               "year": "2022",
               "mediaHint": "",
               "tmdbId": 893712,
               "mediaType": "movie"
+            },
+            {
+              "sn": "64621",
+              "sourceTitle": "黑色子彈",
+              "year": "2014",
+              "mediaHint": "",
+              "tmdbId": 60834,
+              "mediaType": "tv"
             },
             {
               "sn": "112721",
@@ -5153,6 +5155,20 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113118",
+              "sourceTitle": "刀劍神域劇場版－Progressive－無星夜的詠嘆調",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 761898,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "113453",
+              "sourceTitle": "她來自煩星 第二季",
+              "year": "2024",
+              "mediaHint": ""
+            },
+            {
               "sn": "113968",
               "sourceTitle": "TRIGUN STARGAZE",
               "year": "2026",
@@ -5164,22 +5180,6 @@
               "year": "2019",
               "mediaHint": "",
               "tmdbId": 88041,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113118",
-              "sourceTitle": "刀劍神域劇場版－Progressive－無星夜的詠嘆調",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 761898,
-              "mediaType": "movie"
-            },
-            {
-              "sn": "113091",
-              "sourceTitle": "Dr.STONE 新石紀 (龍水)",
-              "year": "2022",
-              "mediaHint": "",
-              "tmdbId": 86031,
               "mediaType": "tv"
             },
             {
@@ -5197,18 +5197,20 @@
               "mediaHint": ""
             },
             {
+              "sn": "113091",
+              "sourceTitle": "Dr.STONE 新石紀 (龍水)",
+              "year": "2022",
+              "mediaHint": "",
+              "tmdbId": 86031,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113894",
               "sourceTitle": "永遠的黃昏",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 294867,
               "mediaType": "tv"
-            },
-            {
-              "sn": "113453",
-              "sourceTitle": "她來自煩星 第二季",
-              "year": "2024",
-              "mediaHint": ""
             },
             {
               "sn": "113777",
@@ -5243,6 +5245,14 @@
               "mediaType": "tv"
             },
             {
+              "sn": "66639",
+              "sourceTitle": "刀劍神域 Extra Edition",
+              "year": "2013",
+              "mediaHint": "",
+              "tmdbId": 45782,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113764",
               "sourceTitle": "九龍大眾浪漫",
               "year": "2025",
@@ -5259,11 +5269,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "66639",
-              "sourceTitle": "刀劍神域 Extra Edition",
-              "year": "2013",
+              "sn": "113813",
+              "sourceTitle": "陰陽迴天 Re:Birth Verse",
+              "year": "2025",
               "mediaHint": "",
-              "tmdbId": 45782,
+              "tmdbId": 285828,
               "mediaType": "tv"
             },
             {
@@ -5272,14 +5282,6 @@
               "year": "2015",
               "mediaHint": "",
               "tmdbId": 64140,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113813",
-              "sourceTitle": "陰陽迴天 Re:Birth Verse",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 285828,
               "mediaType": "tv"
             },
             {
@@ -5307,11 +5309,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "79942",
-              "sourceTitle": "加速世界 INFINITE BURST",
-              "year": "2016",
+              "sn": "113488",
+              "sourceTitle": "銀魂 THE FINAL",
+              "year": "2021",
               "mediaHint": "",
-              "tmdbId": 381873,
+              "tmdbId": 732203,
               "mediaType": "movie"
             }
           ]
@@ -5335,18 +5337,18 @@
               "mediaType": "tv"
             },
             {
+              "sn": "114193",
+              "sourceTitle": "重生者的魔法一定要特別 第二季",
+              "year": "2026",
+              "mediaHint": ""
+            },
+            {
               "sn": "114202",
               "sourceTitle": "暗部共生少女",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 284580,
               "mediaType": "tv"
-            },
-            {
-              "sn": "114193",
-              "sourceTitle": "重生者的魔法一定要特別 第二季",
-              "year": "2026",
-              "mediaHint": ""
             },
             {
               "sn": "114047",
@@ -5437,6 +5439,14 @@
               "mediaType": "tv"
             },
             {
+              "sn": "114179",
+              "sourceTitle": "青之蘆葦 第二季",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 126437,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113281",
               "sourceTitle": "咒術迴戰 第二季",
               "year": "2023",
@@ -5453,17 +5463,17 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114179",
-              "sourceTitle": "青之蘆葦 第二季",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 126437,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113964",
               "sourceTitle": "咒術迴戰 死滅迴游 前篇",
               "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 95479,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "112457",
+              "sourceTitle": "咒術迴戰",
+              "year": "2020",
               "mediaHint": "",
               "tmdbId": 95479,
               "mediaType": "tv"
@@ -5475,27 +5485,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "112457",
-              "sourceTitle": "咒術迴戰",
-              "year": "2020",
-              "mediaHint": "",
-              "tmdbId": 95479,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114125",
               "sourceTitle": "GRAND BLUE 碧藍之海 3",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 79166,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113382",
-              "sourceTitle": "超超超超超喜歡你的 100 個女朋友",
-              "year": "2023",
-              "mediaHint": "",
-              "tmdbId": 223564,
               "mediaType": "tv"
             },
             {
@@ -5507,11 +5501,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114227",
-              "sourceTitle": "鐵旅！meet with 鐵道少女",
-              "year": "2026",
+              "sn": "113382",
+              "sourceTitle": "超超超超超喜歡你的 100 個女朋友",
+              "year": "2023",
               "mediaHint": "",
-              "tmdbId": 302020,
+              "tmdbId": 223564,
               "mediaType": "tv"
             },
             {
@@ -5528,6 +5522,14 @@
               "year": "2022",
               "mediaHint": "",
               "tmdbId": 119495,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114227",
+              "sourceTitle": "鐵旅！meet with 鐵道少女",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 302020,
               "mediaType": "tv"
             }
           ],
@@ -5621,17 +5623,25 @@
               "mediaType": "tv"
             },
             {
+              "sn": "112953",
+              "sourceTitle": "戀上換裝娃娃",
+              "year": "2022",
+              "mediaHint": "",
+              "tmdbId": 123249,
+              "mediaType": "tv"
+            },
+            {
               "sn": "114098",
               "sourceTitle": "女性向遊戲世界對路人角色很不友好 第二季",
               "year": "2026",
               "mediaHint": ""
             },
             {
-              "sn": "112953",
-              "sourceTitle": "戀上換裝娃娃",
-              "year": "2022",
+              "sn": "102701",
+              "sourceTitle": "鑽石王牌 act2",
+              "year": "2019",
               "mediaHint": "",
-              "tmdbId": 123249,
+              "tmdbId": 60761,
               "mediaType": "tv"
             },
             {
@@ -5643,12 +5653,10 @@
               "mediaType": "tv"
             },
             {
-              "sn": "102701",
-              "sourceTitle": "鑽石王牌 act2",
-              "year": "2019",
-              "mediaHint": "",
-              "tmdbId": 60761,
-              "mediaType": "tv"
+              "sn": "112938",
+              "sourceTitle": "排球少年！！第三季",
+              "year": "2016",
+              "mediaHint": ""
             },
             {
               "sn": "114142",
@@ -5657,12 +5665,6 @@
               "mediaHint": "",
               "tmdbId": 285574,
               "mediaType": "tv"
-            },
-            {
-              "sn": "112938",
-              "sourceTitle": "排球少年！！第三季",
-              "year": "2016",
-              "mediaHint": ""
             },
             {
               "sn": "114045",
@@ -5695,19 +5697,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "17962",
-              "sourceTitle": "TIGER×DRAGON！",
-              "year": "2008",
-              "mediaHint": "",
-              "tmdbId": 42916,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114007",
               "sourceTitle": "我和班上第二可愛的女生成為朋友",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 290019,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "17962",
+              "sourceTitle": "TIGER×DRAGON！",
+              "year": "2008",
+              "mediaHint": "",
+              "tmdbId": 42916,
               "mediaType": "tv"
             },
             {
@@ -5723,11 +5725,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "104400",
-              "sourceTitle": "入間同學入魔了！",
-              "year": "2019",
+              "sn": "112566",
+              "sourceTitle": "堀與宮村",
+              "year": "2021",
               "mediaHint": "",
-              "tmdbId": 91801,
+              "tmdbId": 110070,
               "mediaType": "tv"
             }
           ],
@@ -5739,11 +5741,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "112566",
-              "sourceTitle": "堀與宮村",
-              "year": "2021",
+              "sn": "104400",
+              "sourceTitle": "入間同學入魔了！",
+              "year": "2019",
               "mediaHint": "",
-              "tmdbId": 110070,
+              "tmdbId": 91801,
               "mediaType": "tv"
             },
             {
@@ -5771,6 +5773,12 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113506",
+              "sourceTitle": "魔法科高中的劣等生 第三季",
+              "year": "2024",
+              "mediaHint": ""
+            },
+            {
               "sn": "75775",
               "sourceTitle": "鑽石王牌 第二季",
               "year": "2015",
@@ -5779,17 +5787,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113506",
-              "sourceTitle": "魔法科高中的劣等生 第三季",
-              "year": "2024",
-              "mediaHint": ""
-            },
-            {
               "sn": "114055",
               "sourceTitle": "想結束這場「我愛你」的遊戲",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 293697,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113467",
+              "sourceTitle": "反派千金等級 99～我是隱藏頭目但不是魔王～",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 222930,
               "mediaType": "tv"
             },
             {
@@ -5809,25 +5819,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "91869",
-              "sourceTitle": "魔法禁書目錄 Ⅲ",
-              "year": "2018",
-              "mediaHint": ""
-            },
-            {
               "sn": "113805",
               "sourceTitle": "我們不可能成為戀人！絕對不行。（※似乎可行？）",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 277513,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114120",
-              "sourceTitle": "少女怪獸焦糖戀心",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 308874,
               "mediaType": "tv"
             },
             {
@@ -5843,11 +5839,17 @@
               "mediaHint": ""
             },
             {
-              "sn": "113467",
-              "sourceTitle": "反派千金等級 99～我是隱藏頭目但不是魔王～",
-              "year": "2024",
+              "sn": "91869",
+              "sourceTitle": "魔法禁書目錄 Ⅲ",
+              "year": "2018",
+              "mediaHint": ""
+            },
+            {
+              "sn": "114120",
+              "sourceTitle": "少女怪獸焦糖戀心",
+              "year": "2026",
               "mediaHint": "",
-              "tmdbId": 222930,
+              "tmdbId": 308874,
               "mediaType": "tv"
             },
             {
@@ -5859,11 +5861,27 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113577",
+              "sourceTitle": "敗北女角太多了！",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 241535,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113702",
               "sourceTitle": "BanG Dream! Ave Mujica",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 274580,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113457",
+              "sourceTitle": "肌肉魔法使-MASHLE- 神覺者候補選拔試驗篇",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 204832,
               "mediaType": "tv"
             },
             {
@@ -5880,22 +5898,6 @@
               "year": "2022",
               "mediaHint": "",
               "tmdbId": 139512,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113577",
-              "sourceTitle": "敗北女角太多了！",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 241535,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113457",
-              "sourceTitle": "肌肉魔法使-MASHLE- 神覺者候補選拔試驗篇",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 204832,
               "mediaType": "tv"
             },
             {
@@ -5921,19 +5923,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "38204",
-              "sourceTitle": "惡魔奶爸",
-              "year": "2011",
-              "mediaHint": "",
-              "tmdbId": 38603,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113246",
               "sourceTitle": "我內心的糟糕念頭",
               "year": "2023",
               "mediaHint": "",
               "tmdbId": 207250,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "38204",
+              "sourceTitle": "惡魔奶爸",
+              "year": "2011",
+              "mediaHint": "",
+              "tmdbId": 38603,
               "mediaType": "tv"
             },
             {
@@ -6023,19 +6025,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "113878",
-              "sourceTitle": "彈珠汽水瓶裡的千歲同學",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 261343,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114214",
               "sourceTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 303060,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113878",
+              "sourceTitle": "彈珠汽水瓶裡的千歲同學",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 261343,
               "mediaType": "tv"
             },
             {
@@ -6075,6 +6077,14 @@
               "mediaHint": ""
             },
             {
+              "sn": "94601",
+              "sourceTitle": "關於我轉生變成史萊姆這檔事",
+              "year": "2018",
+              "mediaHint": "",
+              "tmdbId": 82684,
+              "mediaType": "tv"
+            },
+            {
               "sn": "114201",
               "sourceTitle": "KERORO 軍曹☆",
               "year": "2026",
@@ -6083,11 +6093,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "94601",
-              "sourceTitle": "關於我轉生變成史萊姆這檔事",
-              "year": "2018",
+              "sn": "114211",
+              "sourceTitle": "大叔喜歡可愛小玩意",
+              "year": "2026",
               "mediaHint": "",
-              "tmdbId": 82684,
+              "tmdbId": 330505,
               "mediaType": "tv"
             },
             {
@@ -6105,14 +6115,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "114211",
-              "sourceTitle": "大叔喜歡可愛小玩意",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 330505,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114125",
               "sourceTitle": "GRAND BLUE 碧藍之海 3",
               "year": "2026",
@@ -6121,19 +6123,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113382",
-              "sourceTitle": "超超超超超喜歡你的 100 個女朋友",
-              "year": "2023",
-              "mediaHint": "",
-              "tmdbId": 223564,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113492",
               "sourceTitle": "夜櫻家大作戰",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 216467,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113382",
+              "sourceTitle": "超超超超超喜歡你的 100 個女朋友",
+              "year": "2023",
+              "mediaHint": "",
+              "tmdbId": 223564,
               "mediaType": "tv"
             },
             {
@@ -6215,12 +6217,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114150",
-              "sourceTitle": "KERORO 軍曹 第二季",
-              "year": "2005",
-              "mediaHint": ""
-            },
-            {
               "sn": "112520",
               "sourceTitle": "WORKING!!迷糊餐廳",
               "year": "2010",
@@ -6229,11 +6225,17 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114094",
-              "sourceTitle": "無用聖女的異世界美食之旅 憑藉隱藏技能召喚露營車",
-              "year": "2026",
+              "sn": "114150",
+              "sourceTitle": "KERORO 軍曹 第二季",
+              "year": "2005",
+              "mediaHint": ""
+            },
+            {
+              "sn": "75930",
+              "sourceTitle": "一拳超人",
+              "year": "2015",
               "mediaHint": "",
-              "tmdbId": 325158,
+              "tmdbId": 63926,
               "mediaType": "tv"
             },
             {
@@ -6245,19 +6247,27 @@
               "mediaType": "tv"
             },
             {
+              "sn": "114007",
+              "sourceTitle": "我和班上第二可愛的女生成為朋友",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 290019,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114094",
+              "sourceTitle": "無用聖女的異世界美食之旅 憑藉隱藏技能召喚露營車",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 325158,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113899",
               "sourceTitle": "SPY×FAMILY 間諜家家酒 Season 3",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 120089,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "75930",
-              "sourceTitle": "一拳超人",
-              "year": "2015",
-              "mediaHint": "",
-              "tmdbId": 63926,
               "mediaType": "tv"
             },
             {
@@ -6269,12 +6279,10 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114007",
-              "sourceTitle": "我和班上第二可愛的女生成為朋友",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 290019,
-              "mediaType": "tv"
+              "sn": "113395",
+              "sourceTitle": "我想成為影之強者！第二季",
+              "year": "2023",
+              "mediaHint": ""
             },
             {
               "sn": "112675",
@@ -6286,12 +6294,6 @@
               "sn": "113135",
               "sourceTitle": "入間同學入魔了！第三季",
               "year": "2022",
-              "mediaHint": ""
-            },
-            {
-              "sn": "113395",
-              "sourceTitle": "我想成為影之強者！第二季",
-              "year": "2023",
               "mediaHint": ""
             },
             {
@@ -6319,12 +6321,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114225",
-              "sourceTitle": "KERORO 軍曹 第三季",
-              "year": "2006",
-              "mediaHint": ""
-            },
-            {
               "sn": "113252",
               "sourceTitle": "肌肉魔法使-MASHLE-",
               "year": "2023",
@@ -6333,19 +6329,17 @@
               "mediaType": "tv"
             },
             {
+              "sn": "114225",
+              "sourceTitle": "KERORO 軍曹 第三季",
+              "year": "2006",
+              "mediaHint": ""
+            },
+            {
               "sn": "114055",
               "sourceTitle": "想結束這場「我愛你」的遊戲",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 293697,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114120",
-              "sourceTitle": "少女怪獸焦糖戀心",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 308874,
               "mediaType": "tv"
             },
             {
@@ -6361,6 +6355,14 @@
               "mediaHint": ""
             },
             {
+              "sn": "114120",
+              "sourceTitle": "少女怪獸焦糖戀心",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 308874,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113819",
               "sourceTitle": "膽大黨 第二季",
               "year": "2025",
@@ -6369,18 +6371,16 @@
           ],
           "3": [
             {
+              "sn": "85322",
+              "sourceTitle": "一拳超人 第二季",
+              "year": "2019",
+              "mediaHint": ""
+            },
+            {
               "sn": "113470",
               "sourceTitle": "月光下的異世界之旅 第二季",
               "year": "2024",
               "mediaHint": ""
-            },
-            {
-              "sn": "114128",
-              "sourceTitle": "從後面來的神威先生",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 325052,
-              "mediaType": "tv"
             },
             {
               "sn": "113806",
@@ -6391,10 +6391,12 @@
               "mediaType": "tv"
             },
             {
-              "sn": "85322",
-              "sourceTitle": "一拳超人 第二季",
-              "year": "2019",
-              "mediaHint": ""
+              "sn": "114128",
+              "sourceTitle": "從後面來的神威先生",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 325052,
+              "mediaType": "tv"
             },
             {
               "sn": "113951",
@@ -6411,19 +6413,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113647",
-              "sourceTitle": "膽大黨",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 240411,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113457",
               "sourceTitle": "肌肉魔法使-MASHLE- 神覺者候補選拔試驗篇",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 204832,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113647",
+              "sourceTitle": "膽大黨",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 240411,
               "mediaType": "tv"
             },
             {
@@ -6457,11 +6459,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "38204",
-              "sourceTitle": "惡魔奶爸",
-              "year": "2011",
+              "sn": "113246",
+              "sourceTitle": "我內心的糟糕念頭",
+              "year": "2023",
               "mediaHint": "",
-              "tmdbId": 38603,
+              "tmdbId": 207250,
               "mediaType": "tv"
             },
             {
@@ -6473,11 +6475,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113246",
-              "sourceTitle": "我內心的糟糕念頭",
-              "year": "2023",
+              "sn": "38204",
+              "sourceTitle": "惡魔奶爸",
+              "year": "2011",
               "mediaHint": "",
-              "tmdbId": 207250,
+              "tmdbId": 38603,
               "mediaType": "tv"
             },
             {
@@ -6503,6 +6505,12 @@
               "mediaType": "tv"
             },
             {
+              "sn": "112521",
+              "sourceTitle": "WORKING!!迷糊餐廳 第二季",
+              "year": "2011",
+              "mediaHint": ""
+            },
+            {
               "sn": "76677",
               "sourceTitle": "為美好的世界獻上祝福！",
               "year": "2016",
@@ -6525,25 +6533,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "113962",
-              "sourceTitle": "現在的是哪一個多聞！？",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 276393,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "112521",
-              "sourceTitle": "WORKING!!迷糊餐廳 第二季",
-              "year": "2011",
-              "mediaHint": ""
-            },
-            {
               "sn": "113905",
               "sourceTitle": "最後可以再拜託您一件事嗎？",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 271605,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113962",
+              "sourceTitle": "現在的是哪一個多聞！？",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 276393,
               "mediaType": "tv"
             },
             {
@@ -6553,6 +6555,12 @@
               "mediaHint": "",
               "tmdbId": 236338,
               "mediaType": "tv"
+            },
+            {
+              "sn": "112540",
+              "sourceTitle": "WORKING!!迷糊餐廳 第三季",
+              "year": "2015",
+              "mediaHint": ""
             },
             {
               "sn": "82626",
@@ -6568,14 +6576,6 @@
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 296870,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113768",
-              "sourceTitle": "WITCH WATCH 魔女守護者",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 261868,
               "mediaType": "tv"
             }
           ]
@@ -6643,19 +6643,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "113878",
-              "sourceTitle": "彈珠汽水瓶裡的千歲同學",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 261343,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114214",
               "sourceTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 303060,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113878",
+              "sourceTitle": "彈珠汽水瓶裡的千歲同學",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 261343,
               "mediaType": "tv"
             },
             {
@@ -6675,19 +6675,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113382",
-              "sourceTitle": "超超超超超喜歡你的 100 個女朋友",
-              "year": "2023",
-              "mediaHint": "",
-              "tmdbId": 223564,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113492",
               "sourceTitle": "夜櫻家大作戰",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 216467,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113382",
+              "sourceTitle": "超超超超超喜歡你的 100 個女朋友",
+              "year": "2023",
+              "mediaHint": "",
+              "tmdbId": 223564,
               "mediaType": "tv"
             },
             {
@@ -6723,12 +6723,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114098",
-              "sourceTitle": "女性向遊戲世界對路人角色很不友好 第二季",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "112953",
               "sourceTitle": "戀上換裝娃娃",
               "year": "2022",
@@ -6737,12 +6731,10 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114198",
-              "sourceTitle": "黑化吧！聖女大人 第二季",
+              "sn": "114098",
+              "sourceTitle": "女性向遊戲世界對路人角色很不友好 第二季",
               "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 293124,
-              "mediaType": "tv"
+              "mediaHint": ""
             },
             {
               "sn": "114108",
@@ -6750,6 +6742,14 @@
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 312266,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114198",
+              "sourceTitle": "黑化吧！聖女大人 第二季",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 293124,
               "mediaType": "tv"
             },
             {
@@ -6769,19 +6769,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "17962",
-              "sourceTitle": "TIGER×DRAGON！",
-              "year": "2008",
-              "mediaHint": "",
-              "tmdbId": 42916,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114007",
               "sourceTitle": "我和班上第二可愛的女生成為朋友",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 290019,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "17962",
+              "sourceTitle": "TIGER×DRAGON！",
+              "year": "2008",
+              "mediaHint": "",
+              "tmdbId": 42916,
               "mediaType": "tv"
             },
             {
@@ -6793,21 +6793,29 @@
               "mediaType": "tv"
             },
             {
-              "sn": "112747",
-              "sourceTitle": "偵探已經，死了。",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 117061,
-              "mediaType": "tv"
-            }
-          ],
-          "2": [
-            {
               "sn": "98176",
               "sourceTitle": "輝夜姬想讓人告白～天才們的戀愛頭腦戰～",
               "year": "2019",
               "mediaHint": "",
               "tmdbId": 83121,
+              "mediaType": "tv"
+            }
+          ],
+          "2": [
+            {
+              "sn": "114216",
+              "sourceTitle": "來自遠方",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 329096,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "112747",
+              "sourceTitle": "偵探已經，死了。",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 117061,
               "mediaType": "tv"
             },
             {
@@ -6827,14 +6835,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114216",
-              "sourceTitle": "來自遠方",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 329096,
-              "mediaType": "tv"
-            },
-            {
               "sn": "112644",
               "sourceTitle": "四月是你的謊言",
               "year": "2014",
@@ -6843,27 +6843,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114236",
-              "sourceTitle": "赤河戀影",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 314054,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113805",
               "sourceTitle": "我們不可能成為戀人！絕對不行。（※似乎可行？）",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 277513,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114120",
-              "sourceTitle": "少女怪獸焦糖戀心",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 308874,
               "mediaType": "tv"
             },
             {
@@ -6879,18 +6863,26 @@
               "mediaHint": ""
             },
             {
+              "sn": "114236",
+              "sourceTitle": "赤河戀影",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 314054,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114120",
+              "sourceTitle": "少女怪獸焦糖戀心",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 308874,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113819",
               "sourceTitle": "膽大黨 第二季",
               "year": "2025",
               "mediaHint": ""
-            },
-            {
-              "sn": "113051",
-              "sourceTitle": "女性向遊戲世界對路人角色很不友好",
-              "year": "2022",
-              "mediaHint": "",
-              "tmdbId": 139512,
-              "mediaType": "tv"
             },
             {
               "sn": "113577",
@@ -6906,6 +6898,14 @@
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 240411,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113051",
+              "sourceTitle": "女性向遊戲世界對路人角色很不友好",
+              "year": "2022",
+              "mediaHint": "",
+              "tmdbId": 139512,
               "mediaType": "tv"
             },
             {
@@ -6947,19 +6947,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113962",
-              "sourceTitle": "現在的是哪一個多聞！？",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 276393,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113905",
               "sourceTitle": "最後可以再拜託您一件事嗎？",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 271605,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113962",
+              "sourceTitle": "現在的是哪一個多聞！？",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 276393,
               "mediaType": "tv"
             },
             {
@@ -6995,18 +6995,18 @@
               "mediaType": "movie"
             },
             {
+              "sn": "113644",
+              "sourceTitle": "在地下城尋求邂逅是否搞錯了什麼 第五季",
+              "year": "2024",
+              "mediaHint": ""
+            },
+            {
               "sn": "113768",
               "sourceTitle": "WITCH WATCH 魔女守護者",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 261868,
               "mediaType": "tv"
-            },
-            {
-              "sn": "113644",
-              "sourceTitle": "在地下城尋求邂逅是否搞錯了什麼 第五季",
-              "year": "2024",
-              "mediaHint": ""
             },
             {
               "sn": "113564",
@@ -7035,14 +7035,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114026",
-              "sourceTitle": "容易對付的惡魔大人",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 285818,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114011",
               "sourceTitle": "女騎士成為蠻族新娘",
               "year": "2026",
@@ -7051,11 +7043,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "53316",
-              "sourceTitle": "冰菓",
-              "year": "2012",
+              "sn": "114026",
+              "sourceTitle": "容易對付的惡魔大人",
+              "year": "2026",
               "mediaHint": "",
-              "tmdbId": 65329,
+              "tmdbId": 285818,
               "mediaType": "tv"
             },
             {
@@ -7065,6 +7057,14 @@
               "mediaHint": "",
               "tmdbId": 1056803,
               "mediaType": "movie"
+            },
+            {
+              "sn": "53316",
+              "sourceTitle": "冰菓",
+              "year": "2012",
+              "mediaHint": "",
+              "tmdbId": 65329,
+              "mediaType": "tv"
             },
             {
               "sn": "114157",
@@ -7107,19 +7107,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114010",
-              "sourceTitle": "加油！中村同學！！",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 274622,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113441",
               "sourceTitle": "輪迴七次的惡役千金，在前敵國享受隨心所欲的新婚生活",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 232926,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114010",
+              "sourceTitle": "加油！中村同學！！",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 274622,
               "mediaType": "tv"
             },
             {
@@ -7131,19 +7131,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "52205",
-              "sourceTitle": "加速世界",
-              "year": "2012",
-              "mediaHint": "",
-              "tmdbId": 43167,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114095",
               "sourceTitle": "奇招百出的維多利亞",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 302519,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "52205",
+              "sourceTitle": "加速世界",
+              "year": "2012",
+              "mediaHint": "",
+              "tmdbId": 43167,
               "mediaType": "tv"
             },
             {
@@ -7163,11 +7163,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113853",
-              "sourceTitle": "黑化吧！聖女大人",
-              "year": "2025",
+              "sn": "112903",
+              "sourceTitle": "神薙",
+              "year": "2008",
               "mediaHint": "",
-              "tmdbId": 293124,
+              "tmdbId": 34714,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "102102",
+              "sourceTitle": "轉生成女性向遊戲只有毀滅 END 的壞人大小姐",
+              "year": "2020",
+              "mediaHint": "",
+              "tmdbId": 94904,
               "mediaType": "tv"
             },
             {
@@ -7179,11 +7187,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "102102",
-              "sourceTitle": "轉生成女性向遊戲只有毀滅 END 的壞人大小姐",
-              "year": "2020",
+              "sn": "113853",
+              "sourceTitle": "黑化吧！聖女大人",
+              "year": "2025",
               "mediaHint": "",
-              "tmdbId": 94904,
+              "tmdbId": 293124,
               "mediaType": "tv"
             },
             {
@@ -7203,14 +7211,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113640",
-              "sourceTitle": "結緣甘神神社",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 234910,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113187",
               "sourceTitle": "轉生公主與天才千金的魔法革命",
               "year": "2023",
@@ -7227,19 +7227,19 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113640",
+              "sourceTitle": "結緣甘神神社",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 234910,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113883",
               "sourceTitle": "惡食千金與狂血公爵～那個魔物我就美美地享用了！～",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 274814,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "112903",
-              "sourceTitle": "神薙",
-              "year": "2008",
-              "mediaHint": "",
-              "tmdbId": 34714,
               "mediaType": "tv"
             }
           ]
@@ -7341,6 +7341,14 @@
               "mediaType": "tv"
             },
             {
+              "sn": "112598",
+              "sourceTitle": "無頭騎士異聞錄 DuRaRaRa!!",
+              "year": "2010",
+              "mediaHint": "",
+              "tmdbId": 42410,
+              "mediaType": "tv"
+            },
+            {
               "sn": "88688",
               "sourceTitle": "歡迎來到實力至上主義的教室",
               "year": "2017",
@@ -7357,19 +7365,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "112598",
-              "sourceTitle": "無頭騎士異聞錄 DuRaRaRa!!",
-              "year": "2010",
-              "mediaHint": "",
-              "tmdbId": 42410,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113921",
               "sourceTitle": "GNOSIA",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 278604,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "77921",
+              "sourceTitle": "只有我不存在的城市",
+              "year": "2016",
+              "mediaHint": "",
+              "tmdbId": 65249,
               "mediaType": "tv"
             },
             {
@@ -7386,14 +7394,6 @@
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 275902,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "77921",
-              "sourceTitle": "只有我不存在的城市",
-              "year": "2016",
-              "mediaHint": "",
-              "tmdbId": 65249,
               "mediaType": "tv"
             },
             {
@@ -7453,18 +7453,18 @@
               "mediaType": "tv"
             },
             {
+              "sn": "67071",
+              "sourceTitle": "黑執事 馬戲團篇",
+              "year": "2014",
+              "mediaHint": ""
+            },
+            {
               "sn": "113389",
               "sourceTitle": "鴨乃橋論的禁忌推理",
               "year": "2023",
               "mediaHint": "",
               "tmdbId": 216523,
               "mediaType": "tv"
-            },
-            {
-              "sn": "67071",
-              "sourceTitle": "黑執事 馬戲團篇",
-              "year": "2014",
-              "mediaHint": ""
             }
           ],
           "2": [
@@ -7477,19 +7477,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113700",
-              "sourceTitle": "天久鷹央的推理病歷表",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 250994,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113825",
               "sourceTitle": "徹夜之歌 Season 2",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 138357,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113700",
+              "sourceTitle": "天久鷹央的推理病歷表",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 250994,
               "mediaType": "tv"
             },
             {
@@ -7499,6 +7499,20 @@
               "mediaHint": "",
               "tmdbId": 283891,
               "mediaType": "tv"
+            },
+            {
+              "sn": "68316",
+              "sourceTitle": "無頭騎士異聞錄 DuRaRaRa!!×2 承",
+              "year": "2015",
+              "mediaHint": "",
+              "tmdbId": 42410,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "95190",
+              "sourceTitle": "逆轉裁判 第二季",
+              "year": "2018",
+              "mediaHint": ""
             },
             {
               "sn": "113509",
@@ -7514,20 +7528,6 @@
               "year": "2023",
               "mediaHint": "",
               "tmdbId": 153450,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "95190",
-              "sourceTitle": "逆轉裁判 第二季",
-              "year": "2018",
-              "mediaHint": ""
-            },
-            {
-              "sn": "68316",
-              "sourceTitle": "無頭騎士異聞錄 DuRaRaRa!!×2 承",
-              "year": "2015",
-              "mediaHint": "",
-              "tmdbId": 42410,
               "mediaType": "tv"
             },
             {
@@ -7573,6 +7573,12 @@
               "mediaHint": ""
             },
             {
+              "sn": "113767",
+              "sourceTitle": "小市民系列 第二季",
+              "year": "2025",
+              "mediaHint": ""
+            },
+            {
               "sn": "113578",
               "sourceTitle": "小市民系列",
               "year": "2024",
@@ -7581,18 +7587,18 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113767",
-              "sourceTitle": "小市民系列 第二季",
-              "year": "2025",
-              "mediaHint": ""
-            },
-            {
               "sn": "83565",
               "sourceTitle": "ACCA13 區監察課",
               "year": "2017",
               "mediaHint": "",
               "tmdbId": 69225,
               "mediaType": "tv"
+            },
+            {
+              "sn": "73149",
+              "sourceTitle": "無頭騎士異聞錄 DuRaRaRa!!×2 轉",
+              "year": "2015",
+              "mediaHint": ""
             },
             {
               "sn": "112456",
@@ -7611,12 +7617,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "73149",
-              "sourceTitle": "無頭騎士異聞錄 DuRaRaRa!!×2 轉",
-              "year": "2015",
-              "mediaHint": ""
-            },
-            {
               "sn": "112471",
               "sourceTitle": "無能力者娜娜",
               "year": "2020",
@@ -7628,6 +7628,12 @@
               "sn": "73150",
               "sourceTitle": "無頭騎士異聞錄 DuRaRaRa!!×2 結",
               "year": "2016",
+              "mediaHint": ""
+            },
+            {
+              "sn": "112645",
+              "sourceTitle": "憂國的莫里亞蒂 第一季 後半",
+              "year": "2021",
               "mediaHint": ""
             },
             {
@@ -7643,12 +7649,6 @@
               "mediaHint": "",
               "tmdbId": 271609,
               "mediaType": "tv"
-            },
-            {
-              "sn": "112645",
-              "sourceTitle": "憂國的莫里亞蒂 第一季 後半",
-              "year": "2021",
-              "mediaHint": ""
             },
             {
               "sn": "114057",
@@ -7701,10 +7701,12 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113356",
-              "sourceTitle": "名偵探柯南 灰原哀物語～黑鐵的神祕列車～",
-              "year": "2023",
-              "mediaHint": ""
+              "sn": "113867",
+              "sourceTitle": "朋友遊戲",
+              "year": "2022",
+              "mediaHint": "",
+              "tmdbId": 137718,
+              "mediaType": "tv"
             },
             {
               "sn": "113764",
@@ -7715,11 +7717,17 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113867",
-              "sourceTitle": "朋友遊戲",
-              "year": "2022",
+              "sn": "113356",
+              "sourceTitle": "名偵探柯南 灰原哀物語～黑鐵的神祕列車～",
+              "year": "2023",
+              "mediaHint": ""
+            },
+            {
+              "sn": "112578",
+              "sourceTitle": "地獄少女 三鼎",
+              "year": "2008",
               "mediaHint": "",
-              "tmdbId": 137718,
+              "tmdbId": 8974,
               "mediaType": "tv"
             },
             {
@@ -7728,14 +7736,6 @@
               "year": "2016",
               "mediaHint": "",
               "tmdbId": 67043,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "112578",
-              "sourceTitle": "地獄少女 三鼎",
-              "year": "2008",
-              "mediaHint": "",
-              "tmdbId": 8974,
               "mediaType": "tv"
             },
             {
@@ -7769,14 +7769,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113884",
-              "sourceTitle": "娑婆氣",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 278059,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113938",
               "sourceTitle": "阿爾涅事件簿",
               "year": "2026",
@@ -7785,11 +7777,27 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113884",
+              "sourceTitle": "娑婆氣",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 278059,
+              "mediaType": "tv"
+            },
+            {
               "sn": "113910",
               "sourceTitle": "胖子與愛情以及過錯！",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 296287,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "112959",
+              "sourceTitle": "東京 24 區",
+              "year": "2022",
+              "mediaHint": "",
+              "tmdbId": 137045,
               "mediaType": "tv"
             },
             {
@@ -7807,11 +7815,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "113599",
-              "sourceTitle": "TRUMP 系列 Delico’s Nursery",
-              "year": "2024",
+              "sn": "76249",
+              "sourceTitle": "混沌之子",
+              "year": "2017",
               "mediaHint": "",
-              "tmdbId": 232252,
+              "tmdbId": 69239,
               "mediaType": "tv"
             },
             {
@@ -7821,19 +7829,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "112959",
-              "sourceTitle": "東京 24 區",
-              "year": "2022",
+              "sn": "113599",
+              "sourceTitle": "TRUMP 系列 Delico’s Nursery",
+              "year": "2024",
               "mediaHint": "",
-              "tmdbId": 137045,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "76249",
-              "sourceTitle": "混沌之子",
-              "year": "2017",
-              "mediaHint": "",
-              "tmdbId": 69239,
+              "tmdbId": 232252,
               "mediaType": "tv"
             },
             {
@@ -7913,19 +7913,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "113530",
-              "sourceTitle": "遊戲王 怪獸之決鬥",
-              "year": "2000",
-              "mediaHint": "",
-              "tmdbId": 902,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114179",
               "sourceTitle": "青之蘆葦 第二季",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 126437,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113530",
+              "sourceTitle": "遊戲王 怪獸之決鬥",
+              "year": "2000",
+              "mediaHint": "",
+              "tmdbId": 902,
               "mediaType": "tv"
             },
             {
@@ -8053,15 +8053,15 @@
               "mediaHint": ""
             },
             {
-              "sn": "70228",
-              "sourceTitle": "影子籃球員 第三季",
-              "year": "2015",
-              "mediaHint": ""
-            },
-            {
               "sn": "59487",
               "sourceTitle": "影子籃球員 第二季",
               "year": "2013",
+              "mediaHint": ""
+            },
+            {
+              "sn": "70228",
+              "sourceTitle": "影子籃球員 第三季",
+              "year": "2015",
               "mediaHint": ""
             },
             {
@@ -8113,12 +8113,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "114232",
-              "sourceTitle": "閃電霹靂車 SAGA",
-              "year": "1996",
-              "mediaHint": ""
-            },
-            {
               "sn": "112568",
               "sourceTitle": "SK8 the Infinity",
               "year": "2021",
@@ -8127,15 +8121,15 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114233",
-              "sourceTitle": "閃電霹靂車 SIN",
-              "year": "1998",
+              "sn": "114232",
+              "sourceTitle": "閃電霹靂車 SAGA",
+              "year": "1996",
               "mediaHint": ""
             },
             {
-              "sn": "114231",
-              "sourceTitle": "閃電霹靂車 ZERO",
-              "year": "1994",
+              "sn": "114233",
+              "sourceTitle": "閃電霹靂車 SIN",
+              "year": "1998",
               "mediaHint": ""
             },
             {
@@ -8145,6 +8139,12 @@
               "mediaHint": "",
               "tmdbId": 231873,
               "mediaType": "tv"
+            },
+            {
+              "sn": "114231",
+              "sourceTitle": "閃電霹靂車 ZERO",
+              "year": "1994",
+              "mediaHint": ""
             },
             {
               "sn": "112531",
@@ -8169,10 +8169,12 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114230",
-              "sourceTitle": "閃電霹靂車 11",
-              "year": "1992",
-              "mediaHint": ""
+              "sn": "113684",
+              "sourceTitle": "遊戲王 ARC-V",
+              "year": "2014",
+              "mediaHint": "",
+              "tmdbId": 67460,
+              "mediaType": "tv"
             },
             {
               "sn": "113088",
@@ -8183,12 +8185,10 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113684",
-              "sourceTitle": "遊戲王 ARC-V",
-              "year": "2014",
-              "mediaHint": "",
-              "tmdbId": 67460,
-              "mediaType": "tv"
+              "sn": "114230",
+              "sourceTitle": "閃電霹靂車 11",
+              "year": "1992",
+              "mediaHint": ""
             },
             {
               "sn": "112587",
@@ -8367,18 +8367,18 @@
               "mediaType": "movie"
             },
             {
+              "sn": "113550",
+              "sourceTitle": "遊戲王 ～超融合！超越時空的羈絆～",
+              "year": "2010",
+              "mediaHint": ""
+            },
+            {
               "sn": "113483",
               "sourceTitle": "排球少年！！劇場版：勝者與敗者",
               "year": "2015",
               "mediaHint": "",
               "tmdbId": 347186,
               "mediaType": "movie"
-            },
-            {
-              "sn": "113550",
-              "sourceTitle": "遊戲王 ～超融合！超越時空的羈絆～",
-              "year": "2010",
-              "mediaHint": ""
             },
             {
               "sn": "113476",
@@ -8405,11 +8405,11 @@
               "mediaType": "movie"
             },
             {
-              "sn": "112626",
-              "sourceTitle": "MEGALOBOX 機甲拳擊",
-              "year": "2018",
+              "sn": "113508",
+              "sourceTitle": "蜻蛉高球",
+              "year": "2024",
               "mediaHint": "",
-              "tmdbId": 77939,
+              "tmdbId": 243140,
               "mediaType": "tv"
             },
             {
@@ -8421,11 +8421,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113508",
-              "sourceTitle": "蜻蛉高球",
-              "year": "2024",
+              "sn": "112626",
+              "sourceTitle": "MEGALOBOX 機甲拳擊",
+              "year": "2018",
               "mediaHint": "",
-              "tmdbId": 243140,
+              "tmdbId": 77939,
               "mediaType": "tv"
             },
             {
@@ -8437,6 +8437,12 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113983",
+              "sourceTitle": "卡片戰鬥!! 先導者 Divinez 第五季「幻真星戰篇」",
+              "year": "2026",
+              "mediaHint": ""
+            },
+            {
               "sn": "113593",
               "sourceTitle": "卡片戰鬥!! 先導者 Divinez 第二季",
               "year": "2024",
@@ -8445,10 +8451,12 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113983",
-              "sourceTitle": "卡片戰鬥!! 先導者 Divinez 第五季「幻真星戰篇」",
-              "year": "2026",
-              "mediaHint": ""
+              "sn": "113027",
+              "sourceTitle": "Love All Play",
+              "year": "2022",
+              "mediaHint": "",
+              "tmdbId": 130765,
+              "mediaType": "tv"
             },
             {
               "sn": "112652",
@@ -8457,12 +8465,26 @@
               "mediaHint": ""
             },
             {
-              "sn": "113027",
-              "sourceTitle": "Love All Play",
-              "year": "2022",
+              "sn": "112609",
+              "sourceTitle": "飆速宅男 劇場版",
+              "year": "2015",
               "mediaHint": "",
-              "tmdbId": 130765,
+              "tmdbId": 334372,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "113576",
+              "sourceTitle": "精靈小姐瘦不了",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 243743,
               "mediaType": "tv"
+            },
+            {
+              "sn": "80797",
+              "sourceTitle": "第一神拳 冠軍之路",
+              "year": "2003",
+              "mediaHint": ""
             },
             {
               "sn": "42143",
@@ -8481,33 +8503,11 @@
               "mediaType": "tv"
             },
             {
-              "sn": "80797",
-              "sourceTitle": "第一神拳 冠軍之路",
-              "year": "2003",
-              "mediaHint": ""
-            },
-            {
-              "sn": "112609",
-              "sourceTitle": "飆速宅男 劇場版",
-              "year": "2015",
-              "mediaHint": "",
-              "tmdbId": 334372,
-              "mediaType": "movie"
-            },
-            {
               "sn": "113243",
               "sourceTitle": "MIX 第二季 ~第二個夏天，邁向晴空~",
               "year": "2023",
               "mediaHint": "",
               "tmdbId": 87456,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113576",
-              "sourceTitle": "精靈小姐瘦不了",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 243743,
               "mediaType": "tv"
             },
             {
@@ -8523,19 +8523,19 @@
         "特攝": {
           "1": [
             {
-              "sn": "113888",
-              "sourceTitle": "東島丹三郎想成為假面騎士",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 285788,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114073",
               "sourceTitle": "紅戰士在異世界成了冒險者",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 261148,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113888",
+              "sourceTitle": "東島丹三郎想成為假面騎士",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 285788,
               "mediaType": "tv"
             },
             {
@@ -8878,14 +8878,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "113537",
-              "sourceTitle": "我的英雄學院：英雄新世紀",
-              "year": "2019",
-              "mediaHint": "",
-              "tmdbId": 592350,
-              "mediaType": "movie"
-            },
-            {
               "sn": "113784",
               "sourceTitle": "劇場版「進擊的巨人」完結篇 THE LAST ATTACK",
               "year": "2024",
@@ -8916,18 +8908,18 @@
               "mediaType": "movie"
             },
             {
-              "sn": "113539",
-              "sourceTitle": "NO GAME NO LIFE 遊戲人生 ZERO",
-              "year": "2017",
-              "mediaHint": ""
-            },
-            {
               "sn": "113736",
               "sourceTitle": "機動戰士鋼彈 SEED FREEDOM",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 1146972,
               "mediaType": "movie"
+            },
+            {
+              "sn": "113539",
+              "sourceTitle": "NO GAME NO LIFE 遊戲人生 ZERO",
+              "year": "2017",
+              "mediaHint": ""
             },
             {
               "sn": "113552",
@@ -8944,14 +8936,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "114173",
-              "sourceTitle": "劇場版「暗殺教室」：我們的時光",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 1542877,
-              "mediaType": "movie"
-            },
-            {
               "sn": "71768",
               "sourceTitle": "Fate/stay night [Heaven's Feel] I. 預示之花",
               "year": "2017",
@@ -8965,6 +8949,14 @@
               "year": "2023",
               "mediaHint": "",
               "tmdbId": 1062807,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "114173",
+              "sourceTitle": "劇場版「暗殺教室」：我們的時光",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 1542877,
               "mediaType": "movie"
             },
             {
@@ -8992,19 +8984,19 @@
               "mediaType": "movie"
             },
             {
-              "sn": "113119",
-              "sourceTitle": "Fate/Grand Order - 終局特異點 冠位時間神殿所羅門 -",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 829920,
-              "mediaType": "movie"
-            },
-            {
               "sn": "113118",
               "sourceTitle": "刀劍神域劇場版－Progressive－無星夜的詠嘆調",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 761898,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "113119",
+              "sourceTitle": "Fate/Grand Order - 終局特異點 冠位時間神殿所羅門 -",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 829920,
               "mediaType": "movie"
             },
             {
@@ -9016,18 +9008,18 @@
               "mediaType": "movie"
             },
             {
-              "sn": "52874",
-              "sourceTitle": "魔法少女小圓 劇場版 前編 最初的物語",
-              "year": "2012",
-              "mediaHint": ""
-            },
-            {
               "sn": "113231",
               "sourceTitle": "關於我轉生變成史萊姆這檔事劇場版 紅蓮之絆篇",
               "year": "2022",
               "mediaHint": "",
               "tmdbId": 876792,
               "mediaType": "movie"
+            },
+            {
+              "sn": "52874",
+              "sourceTitle": "魔法少女小圓 劇場版 前編 最初的物語",
+              "year": "2012",
+              "mediaHint": ""
             },
             {
               "sn": "113482",
@@ -9044,9 +9036,7 @@
               "mediaHint": "",
               "tmdbId": 1244064,
               "mediaType": "movie"
-            }
-          ],
-          "2": [
+            },
             {
               "sn": "113485",
               "sourceTitle": "排球少年！！劇場版：觀念之戰",
@@ -9054,7 +9044,9 @@
               "mediaHint": "",
               "tmdbId": 461763,
               "mediaType": "movie"
-            },
+            }
+          ],
+          "2": [
             {
               "sn": "113356",
               "sourceTitle": "名偵探柯南 灰原哀物語～黑鐵的神祕列車～",
@@ -9062,15 +9054,15 @@
               "mediaHint": ""
             },
             {
-              "sn": "112810",
-              "sourceTitle": "火影忍者劇場版9：忍者之路",
-              "year": "2012",
-              "mediaHint": ""
-            },
-            {
               "sn": "113547",
               "sourceTitle": "電影版 佐佐木與宮野ー畢業篇ー",
               "year": "2023",
+              "mediaHint": ""
+            },
+            {
+              "sn": "112810",
+              "sourceTitle": "火影忍者劇場版9：忍者之路",
+              "year": "2012",
               "mediaHint": ""
             },
             {
@@ -9106,18 +9098,18 @@
               "mediaType": "movie"
             },
             {
-              "sn": "56339",
-              "sourceTitle": "魔法少女小圓 劇場版 後編 永遠的物語",
-              "year": "2012",
-              "mediaHint": ""
-            },
-            {
               "sn": "112996",
               "sourceTitle": "Fate/Grand Order - 神聖圓桌領域卡美洛 - Paladin; Agateram",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 637462,
               "mediaType": "movie"
+            },
+            {
+              "sn": "56339",
+              "sourceTitle": "魔法少女小圓 劇場版 後編 永遠的物語",
+              "year": "2012",
+              "mediaHint": ""
             },
             {
               "sn": "112439",
@@ -9134,19 +9126,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "79942",
-              "sourceTitle": "加速世界 INFINITE BURST",
-              "year": "2016",
-              "mediaHint": "",
-              "tmdbId": 381873,
-              "mediaType": "movie"
-            },
-            {
               "sn": "113488",
               "sourceTitle": "銀魂 THE FINAL",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 732203,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "79942",
+              "sourceTitle": "加速世界 INFINITE BURST",
+              "year": "2016",
+              "mediaHint": "",
+              "tmdbId": 381873,
               "mediaType": "movie"
             },
             {
@@ -9159,6 +9151,20 @@
               "sn": "114178",
               "sourceTitle": "劇場版 世界一初戀～橫澤隆史的情況～",
               "year": "2014",
+              "mediaHint": ""
+            },
+            {
+              "sn": "112715",
+              "sourceTitle": "Fate/Grand Order - 神聖圓桌領域卡美洛 - Wandering；Agateram",
+              "year": "2020",
+              "mediaHint": "",
+              "tmdbId": 637202,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "113550",
+              "sourceTitle": "遊戲王 ～超融合！超越時空的羈絆～",
+              "year": "2010",
               "mediaHint": ""
             },
             {
@@ -9178,26 +9184,12 @@
               "mediaType": "movie"
             },
             {
-              "sn": "112715",
-              "sourceTitle": "Fate/Grand Order - 神聖圓桌領域卡美洛 - Wandering；Agateram",
-              "year": "2020",
-              "mediaHint": "",
-              "tmdbId": 637202,
-              "mediaType": "movie"
-            },
-            {
               "sn": "113042",
               "sourceTitle": "我讓最想被擁抱的男人給威脅了 劇場版～西班牙篇～",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 820530,
               "mediaType": "movie"
-            },
-            {
-              "sn": "113550",
-              "sourceTitle": "遊戲王 ～超融合！超越時空的羈絆～",
-              "year": "2010",
-              "mediaHint": ""
             },
             {
               "sn": "112633",
@@ -9216,10 +9208,12 @@
               "mediaType": "movie"
             },
             {
-              "sn": "112809",
-              "sourceTitle": "火影忍者劇場版8：血獄",
-              "year": "2011",
-              "mediaHint": ""
+              "sn": "68751",
+              "sourceTitle": "劇場版 進擊的巨人 前編 紅蓮的弓矢",
+              "year": "2014",
+              "mediaHint": "",
+              "tmdbId": 379088,
+              "mediaType": "movie"
             },
             {
               "sn": "52207",
@@ -9238,27 +9232,27 @@
               "mediaType": "movie"
             },
             {
+              "sn": "112809",
+              "sourceTitle": "火影忍者劇場版8：血獄",
+              "year": "2011",
+              "mediaHint": ""
+            },
+            {
               "sn": "112799",
               "sourceTitle": "火影忍者劇場版4：鳴人將死",
               "year": "2007",
               "mediaHint": ""
             },
             {
-              "sn": "68751",
-              "sourceTitle": "劇場版 進擊的巨人 前編 紅蓮的弓矢",
-              "year": "2014",
+              "sn": "113551",
+              "sourceTitle": "遊戲王 怪獸之決鬥 光之金字塔",
+              "year": "2004",
               "mediaHint": "",
-              "tmdbId": 379088,
+              "tmdbId": 11052,
               "mediaType": "movie"
             }
           ],
           "3": [
-            {
-              "sn": "112801",
-              "sourceTitle": "火影忍者劇場版6：疾風傳！火意志的繼承者",
-              "year": "2009",
-              "mediaHint": ""
-            },
             {
               "sn": "112596",
               "sourceTitle": "天元突破 紅蓮螺巖 紅蓮篇",
@@ -9274,12 +9268,10 @@
               "mediaHint": ""
             },
             {
-              "sn": "113551",
-              "sourceTitle": "遊戲王 怪獸之決鬥 光之金字塔",
-              "year": "2004",
-              "mediaHint": "",
-              "tmdbId": 11052,
-              "mediaType": "movie"
+              "sn": "112801",
+              "sourceTitle": "火影忍者劇場版6：疾風傳！火意志的繼承者",
+              "year": "2009",
+              "mediaHint": ""
             },
             {
               "sn": "112423",
@@ -9328,19 +9320,19 @@
               "mediaType": "movie"
             },
             {
-              "sn": "113126",
-              "sourceTitle": "BanG Dream！Poppin'Dream！",
-              "year": "2022",
-              "mediaHint": "",
-              "tmdbId": 922495,
-              "mediaType": "movie"
-            },
-            {
               "sn": "113515",
               "sourceTitle": "劇場版 IDOLiSH7 - 偶像星願 - LIVE 4bit BEYOND THE PERiOD DAY1",
               "year": "2023",
               "mediaHint": "",
               "tmdbId": 1108298,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "113126",
+              "sourceTitle": "BanG Dream！Poppin'Dream！",
+              "year": "2022",
+              "mediaHint": "",
+              "tmdbId": 922495,
               "mediaType": "movie"
             },
             {
@@ -9352,12 +9344,10 @@
               "mediaType": "movie"
             },
             {
-              "sn": "42143",
-              "sourceTitle": "網球王子劇場版 決戰英國網球城",
-              "year": "2011",
-              "mediaHint": "",
-              "tmdbId": 259169,
-              "mediaType": "movie"
+              "sn": "113546",
+              "sourceTitle": "Fate/kaleid liner 魔法少女☆伊莉雅 Licht 無名的少女",
+              "year": "2021",
+              "mediaHint": ""
             },
             {
               "sn": "112724",
@@ -9376,17 +9366,19 @@
               "mediaType": "movie"
             },
             {
-              "sn": "113546",
-              "sourceTitle": "Fate/kaleid liner 魔法少女☆伊莉雅 Licht 無名的少女",
-              "year": "2021",
-              "mediaHint": ""
-            },
-            {
               "sn": "112940",
               "sourceTitle": "BanG Dream！Episode of Roselia II：Song I am.",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 843252,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "42143",
+              "sourceTitle": "網球王子劇場版 決戰英國網球城",
+              "year": "2011",
+              "mediaHint": "",
+              "tmdbId": 259169,
               "mediaType": "movie"
             },
             {
@@ -9398,14 +9390,6 @@
               "mediaType": "movie"
             },
             {
-              "sn": "29784",
-              "sourceTitle": "網球王子劇場版 二人武士",
-              "year": "2005",
-              "mediaHint": "",
-              "tmdbId": 47341,
-              "mediaType": "movie"
-            },
-            {
               "sn": "68752",
               "sourceTitle": "劇場版 進擊的巨人 後編 自由之翼",
               "year": "2015",
@@ -9414,11 +9398,11 @@
               "mediaType": "movie"
             },
             {
-              "sn": "113516",
-              "sourceTitle": "劇場版 IDOLiSH7 - 偶像星願 - LIVE 4bit BEYOND THE PERiOD DAY2",
-              "year": "2023",
+              "sn": "29784",
+              "sourceTitle": "網球王子劇場版 二人武士",
+              "year": "2005",
               "mediaHint": "",
-              "tmdbId": 1108298,
+              "tmdbId": 47341,
               "mediaType": "movie"
             },
             {
@@ -9438,11 +9422,11 @@
               "mediaType": "movie"
             },
             {
-              "sn": "113225",
-              "sourceTitle": "劇場版 異世界四重奏 ～Another World～",
-              "year": "2022",
+              "sn": "113516",
+              "sourceTitle": "劇場版 IDOLiSH7 - 偶像星願 - LIVE 4bit BEYOND THE PERiOD DAY2",
+              "year": "2023",
               "mediaHint": "",
-              "tmdbId": 913612,
+              "tmdbId": 1108298,
               "mediaType": "movie"
             },
             {
@@ -9454,11 +9438,11 @@
               "mediaType": "movie"
             },
             {
-              "sn": "113862",
-              "sourceTitle": "成為星星的少女",
-              "year": "2024",
+              "sn": "113225",
+              "sourceTitle": "劇場版 異世界四重奏 ～Another World～",
+              "year": "2022",
               "mediaHint": "",
-              "tmdbId": 1216623,
+              "tmdbId": 913612,
               "mediaType": "movie"
             },
             {
@@ -9467,6 +9451,22 @@
               "year": "2023",
               "mediaHint": "",
               "tmdbId": 1106904,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "113862",
+              "sourceTitle": "成為星星的少女",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 1216623,
+              "mediaType": "movie"
+            },
+            {
+              "sn": "113917",
+              "sourceTitle": "劇場版 我與機器子",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 1148706,
               "mediaType": "movie"
             }
           ]
@@ -9512,15 +9512,15 @@
               "mediaHint": ""
             },
             {
-              "sn": "112426",
-              "sourceTitle": "我的英雄學院 OVA：活下來！殊死的生存訓練",
-              "year": "2020",
-              "mediaHint": ""
-            },
-            {
               "sn": "112935",
               "sourceTitle": "進擊的巨人：伊爾澤的筆記",
               "year": "2013",
+              "mediaHint": ""
+            },
+            {
+              "sn": "112426",
+              "sourceTitle": "我的英雄學院 OVA：活下來！殊死的生存訓練",
+              "year": "2020",
               "mediaHint": ""
             },
             {
@@ -9530,15 +9530,15 @@
               "mediaHint": ""
             },
             {
-              "sn": "113033",
-              "sourceTitle": "輝夜姬想讓人告白？～天才們的戀愛頭腦戰～ 第二季  OVA",
-              "year": "2022",
-              "mediaHint": ""
-            },
-            {
               "sn": "112917",
               "sourceTitle": "進擊的巨人：無悔的選擇-前篇-",
               "year": "2014",
+              "mediaHint": ""
+            },
+            {
+              "sn": "113033",
+              "sourceTitle": "輝夜姬想讓人告白？～天才們的戀愛頭腦戰～ 第二季  OVA",
+              "year": "2022",
               "mediaHint": ""
             },
             {
@@ -9548,18 +9548,18 @@
               "mediaHint": ""
             },
             {
+              "sn": "112905",
+              "sourceTitle": "進擊的巨人：Wall Sina,Goodbye―Part One―",
+              "year": "2017",
+              "mediaHint": ""
+            },
+            {
               "sn": "112492",
               "sourceTitle": "棋靈王特別篇：邁向北斗盃之路",
               "year": "2004",
               "mediaHint": "",
               "tmdbId": 383856,
               "mediaType": "movie"
-            },
-            {
-              "sn": "112905",
-              "sourceTitle": "進擊的巨人：Wall Sina,Goodbye―Part One―",
-              "year": "2017",
-              "mediaHint": ""
             },
             {
               "sn": "112919",
@@ -9686,19 +9686,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "113414",
-              "sourceTitle": "Love Live！虹咲學園 學園偶像同好會 NEXT SKY",
-              "year": "2023",
-              "mediaHint": "",
-              "tmdbId": 103511,
-              "mediaType": "tv"
-            },
-            {
               "sn": "112575",
               "sourceTitle": "大人的防具店 裏面",
               "year": "2019",
               "mediaHint": "",
               "tmdbId": 82958,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113414",
+              "sourceTitle": "Love Live！虹咲學園 學園偶像同好會 NEXT SKY",
+              "year": "2023",
+              "mediaHint": "",
+              "tmdbId": 103511,
               "mediaType": "tv"
             },
             {
@@ -9796,14 +9796,14 @@
         "泡麵番": {
           "1": [
             {
-              "sn": "114053",
-              "sourceTitle": "輕鬆小熊",
+              "sn": "114219",
+              "sourceTitle": "小狸貓和小狐狸",
               "year": "2026",
               "mediaHint": ""
             },
             {
-              "sn": "114219",
-              "sourceTitle": "小狸貓和小狐狸",
+              "sn": "114053",
+              "sourceTitle": "輕鬆小熊",
               "year": "2026",
               "mediaHint": ""
             },
@@ -9854,19 +9854,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114160",
-              "sourceTitle": "拜託，安靜點！",
-              "year": "2025",
-              "mediaHint": "",
-              "tmdbId": 299989,
-              "mediaType": "tv"
-            },
-            {
               "sn": "109401",
               "sourceTitle": "房間露營",
               "year": "2020",
               "mediaHint": "",
               "tmdbId": 95213,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114160",
+              "sourceTitle": "拜託，安靜點！",
+              "year": "2025",
+              "mediaHint": "",
+              "tmdbId": 299989,
               "mediaType": "tv"
             },
             {
@@ -9894,18 +9894,18 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114100",
-              "sourceTitle": "文豪野犬 汪！第二季",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "114066",
               "sourceTitle": "想看她一臉嫌惡地露出褲褲 R",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 80867,
               "mediaType": "tv"
+            },
+            {
+              "sn": "114100",
+              "sourceTitle": "文豪野犬 汪！第二季",
+              "year": "2026",
+              "mediaHint": ""
             },
             {
               "sn": "114104",
@@ -9950,14 +9950,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113632",
-              "sourceTitle": "轉生成貓咪的大叔",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 248707,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113172",
               "sourceTitle": "我與機器子",
               "year": "2022",
@@ -9966,19 +9958,27 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113562",
-              "sourceTitle": "哎咕島消失的舔甜歌姬",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 256797,
-              "mediaType": "tv"
-            },
-            {
               "sn": "112559",
               "sourceTitle": "幼女社長",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 112501,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113632",
+              "sourceTitle": "轉生成貓咪的大叔",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 248707,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113562",
+              "sourceTitle": "哎咕島消失的舔甜歌姬",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 256797,
               "mediaType": "tv"
             },
             {
@@ -10004,19 +10004,19 @@
           ],
           "2": [
             {
-              "sn": "112547",
-              "sourceTitle": "PUI PUI 天竺鼠車車",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 117166,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114019",
               "sourceTitle": "大賢者里德爾的時間逆行",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 313395,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "112547",
+              "sourceTitle": "PUI PUI 天竺鼠車車",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 117166,
               "mediaType": "tv"
             },
             {
@@ -10052,24 +10052,18 @@
               "mediaType": "tv"
             },
             {
-              "sn": "112647",
-              "sourceTitle": "義呆利 World Stars",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 121301,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113133",
               "sourceTitle": "PUI PUI 天竺鼠車車 駕訓班篇",
               "year": "2022",
               "mediaHint": ""
             },
             {
-              "sn": "113032",
-              "sourceTitle": "鍵等 第二季",
-              "year": "2022",
-              "mediaHint": ""
+              "sn": "112647",
+              "sourceTitle": "義呆利 World Stars",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 121301,
+              "mediaType": "tv"
             },
             {
               "sn": "113192",
@@ -10080,6 +10074,12 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113032",
+              "sourceTitle": "鍵等 第二季",
+              "year": "2022",
+              "mediaHint": ""
+            },
+            {
               "sn": "114006",
               "sourceTitle": "百鬼夜行抄",
               "year": "2026",
@@ -10088,16 +10088,32 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113505",
+              "sourceTitle": "Love Live！虹咲學園 學園偶像同好會 短篇動畫 第二季",
+              "year": "2024",
+              "mediaHint": ""
+            },
+            {
               "sn": "114077",
               "sourceTitle": "被遺忘的皇女只想平靜生活",
               "year": "2023",
               "mediaHint": ""
             },
             {
-              "sn": "113505",
-              "sourceTitle": "Love Live！虹咲學園 學園偶像同好會 短篇動畫 第二季",
+              "sn": "112738",
+              "sourceTitle": "叫我對大哥 (WEB版)",
+              "year": "2021",
+              "mediaHint": "",
+              "tmdbId": 119404,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113535",
+              "sourceTitle": "安田現象",
               "year": "2024",
-              "mediaHint": ""
+              "mediaHint": "",
+              "tmdbId": 334049,
+              "mediaType": "tv"
             },
             {
               "sn": "112739",
@@ -10110,14 +10126,6 @@
               "sourceTitle": "突然降臨的埃及神 第二季",
               "year": "2023",
               "mediaHint": ""
-            },
-            {
-              "sn": "113535",
-              "sourceTitle": "安田現象",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 334049,
-              "mediaType": "tv"
             },
             {
               "sn": "114071",
@@ -10142,14 +10150,6 @@
               "mediaType": "tv"
             },
             {
-              "sn": "112738",
-              "sourceTitle": "叫我對大哥 (WEB版)",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 119404,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114067",
               "sourceTitle": "獨立日記",
               "year": "2025",
@@ -10158,14 +10158,14 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114072",
-              "sourceTitle": "沒有王子的童話",
+              "sn": "114068",
+              "sourceTitle": "魔王大人今天也想死",
               "year": "2023",
               "mediaHint": ""
             },
             {
-              "sn": "114068",
-              "sourceTitle": "魔王大人今天也想死",
+              "sn": "114072",
+              "sourceTitle": "沒有王子的童話",
               "year": "2023",
               "mediaHint": ""
             },
@@ -10190,11 +10190,21 @@
               "mediaType": "tv"
             },
             {
+              "sn": "114076",
+              "sourceTitle": "拜託！請去死吧！",
+              "year": "2023",
+              "mediaHint": "",
+              "tmdbId": 325942,
+              "mediaType": "tv"
+            },
+            {
               "sn": "112561",
               "sourceTitle": "大人的防具店 第二季",
               "year": "2021",
               "mediaHint": ""
-            },
+            }
+          ],
+          "3": [
             {
               "sn": "113981",
               "sourceTitle": "無家可歸",
@@ -10202,23 +10212,13 @@
               "mediaHint": "",
               "tmdbId": 275695,
               "mediaType": "tv"
-            }
-          ],
-          "3": [
+            },
             {
               "sn": "113787",
               "sourceTitle": "全力兔",
               "year": "2023",
               "mediaHint": "",
               "tmdbId": 113217,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "114076",
-              "sourceTitle": "拜託！請去死吧！",
-              "year": "2023",
-              "mediaHint": "",
-              "tmdbId": 325942,
               "mediaType": "tv"
             },
             {
@@ -10242,18 +10242,18 @@
               "mediaHint": ""
             },
             {
+              "sn": "107629",
+              "sourceTitle": "香蕉喵 不可思議的夥伴們",
+              "year": "2019",
+              "mediaHint": ""
+            },
+            {
               "sn": "113633",
               "sourceTitle": "香蕉喵遊世界",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 67656,
               "mediaType": "tv"
-            },
-            {
-              "sn": "107629",
-              "sourceTitle": "香蕉喵 不可思議的夥伴們",
-              "year": "2019",
-              "mediaHint": ""
             },
             {
               "sn": "113400",
@@ -10391,12 +10391,6 @@
               "mediaHint": ""
             },
             {
-              "sn": "114053",
-              "sourceTitle": "輕鬆小熊",
-              "year": "2026",
-              "mediaHint": ""
-            },
-            {
               "sn": "112938",
               "sourceTitle": "排球少年！！第三季",
               "year": "2016",
@@ -10405,6 +10399,12 @@
             {
               "sn": "114219",
               "sourceTitle": "小狸貓和小狐狸",
+              "year": "2026",
+              "mediaHint": ""
+            },
+            {
+              "sn": "114053",
+              "sourceTitle": "輕鬆小熊",
               "year": "2026",
               "mediaHint": ""
             },
@@ -10501,19 +10501,19 @@
               "mediaHint": ""
             },
             {
-              "sn": "88120",
-              "sourceTitle": "學園奶爸",
-              "year": "2018",
-              "mediaHint": "",
-              "tmdbId": 76124,
-              "mediaType": "tv"
-            },
-            {
               "sn": "93488",
               "sourceTitle": "工作細胞",
               "year": "2018",
               "mediaHint": "",
               "tmdbId": 80671,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "88120",
+              "sourceTitle": "學園奶爸",
+              "year": "2018",
+              "mediaHint": "",
+              "tmdbId": 76124,
               "mediaType": "tv"
             },
             {
@@ -10525,18 +10525,18 @@
               "mediaType": "tv"
             },
             {
+              "sn": "114242",
+              "sourceTitle": "忍者亂太郎 第 29 季",
+              "year": "2021",
+              "mediaHint": ""
+            },
+            {
               "sn": "113766",
               "sourceTitle": "mono女孩",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 249854,
               "mediaType": "tv"
-            },
-            {
-              "sn": "114242",
-              "sourceTitle": "忍者亂太郎 第 29 季",
-              "year": "2021",
-              "mediaHint": ""
             },
             {
               "sn": "112418",
@@ -10549,19 +10549,19 @@
           ],
           "2": [
             {
+              "sn": "112890",
+              "sourceTitle": "海底兩萬哩",
+              "year": "1990",
+              "mediaHint": "",
+              "tmdbId": 24710,
+              "mediaType": "tv"
+            },
+            {
               "sn": "112413",
               "sourceTitle": "比宇宙更遠的地方",
               "year": "2018",
               "mediaHint": "",
               "tmdbId": 76059,
-              "mediaType": "tv"
-            },
-            {
-              "sn": "113317",
-              "sourceTitle": "百姓貴族",
-              "year": "2023",
-              "mediaHint": "",
-              "tmdbId": 221165,
               "mediaType": "tv"
             },
             {
@@ -10571,11 +10571,11 @@
               "mediaHint": ""
             },
             {
-              "sn": "112890",
-              "sourceTitle": "海底兩萬哩",
-              "year": "1990",
+              "sn": "113317",
+              "sourceTitle": "百姓貴族",
+              "year": "2023",
               "mediaHint": "",
-              "tmdbId": 24710,
+              "tmdbId": 221165,
               "mediaType": "tv"
             },
             {
@@ -10615,19 +10615,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113632",
-              "sourceTitle": "轉生成貓咪的大叔",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 248707,
-              "mediaType": "tv"
-            },
-            {
               "sn": "113420",
               "sourceTitle": "遊戲王! SEVENS",
               "year": "2020",
               "mediaHint": "",
               "tmdbId": 100368,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "113632",
+              "sourceTitle": "轉生成貓咪的大叔",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 248707,
               "mediaType": "tv"
             },
             {
@@ -10707,18 +10707,18 @@
               "mediaType": "movie"
             },
             {
+              "sn": "113133",
+              "sourceTitle": "PUI PUI 天竺鼠車車 駕訓班篇",
+              "year": "2022",
+              "mediaHint": ""
+            },
+            {
               "sn": "112647",
               "sourceTitle": "義呆利 World Stars",
               "year": "2021",
               "mediaHint": "",
               "tmdbId": 121301,
               "mediaType": "tv"
-            },
-            {
-              "sn": "113133",
-              "sourceTitle": "PUI PUI 天竺鼠車車 駕訓班篇",
-              "year": "2022",
-              "mediaHint": ""
             },
             {
               "sn": "112613",
@@ -10743,10 +10743,12 @@
               "mediaHint": ""
             },
             {
-              "sn": "112739",
-              "sourceTitle": "叫我對大哥 (TV版)",
+              "sn": "112738",
+              "sourceTitle": "叫我對大哥 (WEB版)",
               "year": "2021",
-              "mediaHint": ""
+              "mediaHint": "",
+              "tmdbId": 119404,
+              "mediaType": "tv"
             },
             {
               "sn": "112724",
@@ -10758,6 +10760,12 @@
             }
           ],
           "3": [
+            {
+              "sn": "112739",
+              "sourceTitle": "叫我對大哥 (TV版)",
+              "year": "2021",
+              "mediaHint": ""
+            },
             {
               "sn": "113621",
               "sourceTitle": "突然降臨的埃及神 第二季",
@@ -10777,14 +10785,6 @@
               "mediaHint": "",
               "tmdbId": 1117609,
               "mediaType": "movie"
-            },
-            {
-              "sn": "112738",
-              "sourceTitle": "叫我對大哥 (WEB版)",
-              "year": "2021",
-              "mediaHint": "",
-              "tmdbId": 119404,
-              "mediaType": "tv"
             },
             {
               "sn": "113721",
@@ -10871,18 +10871,18 @@
               "mediaHint": ""
             },
             {
+              "sn": "107629",
+              "sourceTitle": "香蕉喵 不可思議的夥伴們",
+              "year": "2019",
+              "mediaHint": ""
+            },
+            {
               "sn": "113633",
               "sourceTitle": "香蕉喵遊世界",
               "year": "2024",
               "mediaHint": "",
               "tmdbId": 67656,
               "mediaType": "tv"
-            },
-            {
-              "sn": "107629",
-              "sourceTitle": "香蕉喵 不可思議的夥伴們",
-              "year": "2019",
-              "mediaHint": ""
             },
             {
               "sn": "113400",
@@ -11003,19 +11003,19 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114157",
-              "sourceTitle": "義妹生活",
-              "year": "2024",
-              "mediaHint": "",
-              "tmdbId": 206629,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114073",
               "sourceTitle": "紅戰士在異世界成了冒險者",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 261148,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114157",
+              "sourceTitle": "義妹生活",
+              "year": "2024",
+              "mediaHint": "",
+              "tmdbId": 206629,
               "mediaType": "tv"
             },
             {
@@ -11051,20 +11051,20 @@
               "mediaType": "tv"
             },
             {
-              "sn": "113984",
-              "sourceTitle": "29 歲單身中堅冒險家的日常",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 290667,
-              "mediaType": "tv"
-            },
-            {
               "sn": "114255",
               "sourceTitle": "劇場版 咒術迴戰 懷玉・玉折",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 1338799,
               "mediaType": "movie"
+            },
+            {
+              "sn": "113984",
+              "sourceTitle": "29 歲單身中堅冒險家的日常",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 290667,
+              "mediaType": "tv"
             },
             {
               "sn": "114014",
@@ -11097,15 +11097,15 @@
               "mediaType": "tv"
             },
             {
-              "sn": "114064",
-              "sourceTitle": "出租女友 第三季",
-              "year": "2023",
-              "mediaHint": ""
-            },
-            {
               "sn": "114065",
               "sourceTitle": "出租女友 第四季",
               "year": "2025",
+              "mediaHint": ""
+            },
+            {
+              "sn": "114064",
+              "sourceTitle": "出租女友 第三季",
+              "year": "2023",
               "mediaHint": ""
             },
             {
@@ -11141,29 +11141,29 @@
               "mediaType": "tv"
             },
             {
+              "sn": "113945",
+              "sourceTitle": "轉生之後的我變成了龍蛋～目標是世界最強～",
+              "year": "2026",
+              "mediaHint": "",
+              "tmdbId": 285291,
+              "mediaType": "tv"
+            },
+            {
               "sn": "114173",
               "sourceTitle": "劇場版「暗殺教室」：我們的時光",
               "year": "2026",
               "mediaHint": "",
               "tmdbId": 1542877,
               "mediaType": "movie"
-            },
+            }
+          ],
+          "2": [
             {
               "sn": "114089",
               "sourceTitle": "直至魔女消逝",
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 258055,
-              "mediaType": "tv"
-            }
-          ],
-          "2": [
-            {
-              "sn": "113945",
-              "sourceTitle": "轉生之後的我變成了龍蛋～目標是世界最強～",
-              "year": "2026",
-              "mediaHint": "",
-              "tmdbId": 285291,
               "mediaType": "tv"
             },
             {
