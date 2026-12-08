@@ -10,16 +10,17 @@ TMDB_API_KEY = os.environ.get('TMDB_API_KEY')
 DATA_DIR = "data"
 OUTPUT_FILE = os.path.join(DATA_DIR, "guduo-hot.json")
 
-# 自动计算北京时间“昨天”的日期 (骨朵最新数据只有前一天的)
+# 北京时间时区
 tz_bj = datetime.timezone(datetime.timedelta(hours=8))
-yesterday = (datetime.datetime.now(tz_bj) - datetime.timedelta(days=2)).strftime("%Y-%m-%d")
 
-# 动态构建骨朵 API 字典
-GUDUO_API_URLS = {
-    "动漫": f"https://d2.guduomedia.com/m/v3/billboard/list?type=DAILY&category=ALL_ANIME&date={yesterday}&attach=gdi&orderTitle=gdi&platformId=0",
-    "剧集": f"https://d2.guduomedia.com/m/v3/billboard/list?type=DAILY&category=NETWORK_DRAMA&date={yesterday}&attach=gdi&orderTitle=gdi&platformId=0",
-    "综艺": f"https://d2.guduomedia.com/m/v3/billboard/list?type=DAILY&category=NETWORK_VARIETY&date={yesterday}&attach=gdi&orderTitle=gdi&platformId=0",
-    "电影": f"https://d2.guduomedia.com/m/v3/billboard/list?type=DAILY&category=NETWORK_MOVIE&date={yesterday}&attach=gdi&orderTitle=gdi&platformId=0"
+# 骨朵新接口（2026-12 改版）：先 /api/days 取最新可用日期，再 /api/rank 取榜单。
+# category 取值：DRAMA / VARIETY / MOVIE / ANIME；sub 为子榜（电影只保留网络电影）。
+GUDUO_BASE = "https://d2.guduomedia.com"
+GUDUO_CATEGORIES = {
+    "剧集": ("DRAMA", "ALL"),
+    "综艺": ("VARIETY", "ALL"),
+    "电影": ("MOVIE", "NETWORK_MOVIE"),
+    "动漫": ("ANIME", "ALL"),
 }
 
 # 伪装头
@@ -37,7 +38,7 @@ async def with_retry(fetch_fn, group_title):
     for attempt in range(MAX_RETRY + 1):  # 首次 + MAX_RETRY 次重试
         try:
             result = await fetch_fn()
-            if result:
+            if result and result.get("items"):
                 return result
             if attempt < MAX_RETRY:
                 print(f"⚠️ [{group_title}] 第 {attempt + 1} 次抓取结果为空，{RETRY_DELAY}s 后重试...")
@@ -86,36 +87,59 @@ def clean_title(title):
     return re.sub(r'\s+', ' ', title).strip()
 
 # --- 3. 骨朵数据抓取模块 ---
-async def fetch_guduo_category(session, category_name, url):
-    """获取指定分类的骨朵榜单"""
-    print(f"正在抓取骨朵 [{category_name}] 榜单 (日期: {yesterday})...")
+async def fetch_guduo_category(session, category_name, cat, sub):
+    """获取指定分类的骨朵榜单：先取最新日期，再按该日期取榜。返回 {items, day}"""
     items_list = []
-    
+    day = None
+    print(f"正在抓取骨朵 [{category_name}] 榜单 (category={cat}, sub={sub})...")
+
     try:
-        async with session.get(url, headers=HEADERS) as resp:
+        # 1) 取该分类最新可用日期
+        days_url = f"{GUDUO_BASE}/api/days?category={cat}&sub={sub}&type=DAILY"
+        async with session.get(days_url, headers=HEADERS) as resp:
             if resp.status != 200:
-                print(f"❌ 获取 {category_name} 失败，状态码: {resp.status}")
-                return items_list
-                
+                print(f"❌ 获取 {category_name} 日期失败，状态码: {resp.status}")
+                return {"items": items_list, "day": day}
+            days_data = await resp.json()
+            if days_data.get("error"):
+                print(f"❌ [{category_name}] 骨朵返回错误: {days_data['error']}")
+                return {"items": items_list, "day": day}
+            days = days_data.get("days") or []
+            day = days_data.get("max") or (days[-1] if days else None)
+
+        if not day:
+            print(f"❌ [{category_name}] 没有可用日期")
+            return {"items": items_list, "day": day}
+
+        # 2) 取该日榜单（新接口顶层为 rows）
+        rank_url = (
+            f"{GUDUO_BASE}/api/rank?day={day}&category={cat}"
+            f"&sub={sub}&type=DAILY&limit=30"
+        )
+        async with session.get(rank_url, headers=HEADERS) as resp:
+            if resp.status != 200:
+                print(f"❌ 获取 {category_name} 榜单失败，状态码: {resp.status}")
+                return {"items": items_list, "day": day}
             data = await resp.json()
-            
-            # 骨朵的返回结构通常是 data: [...] 数组形式
-            raw_list = data.get("data", [])
-            
-            # 只取前 30 名，防止匹配太多无关的数据
-            for i, item in enumerate(raw_list[:30]):
-                items_list.append({
-                    "title": item.get("name", "未知名称"),
-                    "rank": i + 1,  # 按顺序直接给排名
-                    "heat": item.get("gdi", 0.0), # 骨朵指数
-                    "category": category_name
-                })
-            
-            await asyncio.sleep(0.5) # 礼貌请求
+            if data.get("error"):
+                print(f"❌ [{category_name}] 骨朵返回错误: {data['error']}")
+                return {"items": items_list, "day": day}
+            rows = data.get("rows") or []
+
+        # 只取前 30 名，防止匹配太多无关的数据
+        for i, item in enumerate(rows[:30]):
+            items_list.append({
+                "title": item.get("display_name") or item.get("exact_name") or "未知名称",
+                "rank": i + 1,  # 按顺序直接给排名
+                "heat": item.get("gdi", 0.0),  # 骨朵指数
+                "category": category_name
+            })
+
+        await asyncio.sleep(0.5)  # 礼貌请求
     except Exception as e:
         print(f"❌ 解析 {category_name} 接口出错: {e}")
-        
-    return items_list
+
+    return {"items": items_list, "day": day}
 
 # --- 4. TMDB 匹配模块 ---
 async def search_tmdb(session, item, cache):
@@ -232,12 +256,17 @@ async def main():
 
     os.makedirs(DATA_DIR, exist_ok=True)
     all_guduo_items = []
+    used_day = None
 
     async with aiohttp.ClientSession() as session:
         print(f"🚀 开始并发请求骨朵数据中心...")
-        for cat, url in GUDUO_API_URLS.items():
-            items = await with_retry(lambda c=cat, u=url: fetch_guduo_category(session, c, u), cat)
-            all_guduo_items.extend(items or [])
+        for cat, (code, sub) in GUDUO_CATEGORIES.items():
+            res = await with_retry(lambda c=cat, code=code, s=sub: fetch_guduo_category(session, c, code, s), cat)
+            if res:
+                all_guduo_items.extend(res["items"])
+                day = res.get("day")
+                if day and (used_day is None or day > used_day):
+                    used_day = day
             
         print(f"\n👉 骨朵数据抓取完毕，共 {len(all_guduo_items)} 条记录。开始进行 TMDB 智能洗库...")
 
@@ -247,7 +276,7 @@ async def main():
         # 按分类重组数据
         final_result = {
             "source": "Guduo Media",
-            "billboard_date": yesterday,
+            "billboard_date": used_day or (datetime.datetime.now(tz_bj) - datetime.timedelta(days=1)).strftime("%Y-%m-%d"),
             "last_updated": datetime.datetime.now(tz_bj).strftime("%Y-%m-%d %H:%M:%S"),
             "categories": {
                 "剧集": [{k: v for k, v in x.items() if k != "_category"} for x in matched_items if x['_category'] == '剧集'],
