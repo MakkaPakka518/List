@@ -49,6 +49,24 @@ MIN_ITEMS = 1  # 只防“一条都没筛出”（抓取本身出问题）；少
 # 最多输出条数（Rex 单页最多 64 条）
 MAX_ITEMS = 64
 
+# --- 清洗规则（2026-12-11，AI 漫剧泛滥后加）---
+# 豆瓣即将播出榜单里混了大量抖音/红果的 AI 漫剧与竖屏短剧（如聚宝仙盆、
+# 谁让这个文盲修仙的、万妖图录传），想看人数只有个位数到几十，TMDB 虽有
+# 条目但没有任何资源站收录，Rex 打开是“未加载到相关资源”。清洗规则：
+# 1. 去重：同一 TMDB ID 只留最早首播的一条（豆瓣常把同一部剧拆成
+#    “季条目”和“系列条目”两个，如聚宝仙盆出现两次）。
+# 2. 国产动画想看 < 50 的丢掉（AI 漫剧想看 2-43；雪中悍刀行 2891、
+#    第一序列 1544 不受影响）。注意不是全榜想看 < 50 都丢——全榜丢会
+#    砍掉 28/64 条，包括大师 第四季（10）、恋战（9）这类正常剧。
+# 3. 国产高季数（>=10 季）且想看 < 200 的丢掉：抖音/红果的短剧靠高频
+#    出季（第十二季、第十六季、第十八季）刷榜。平台字段没法用——豆瓣
+#    vendor_icons 里根本没有抖音/红果（实测 378 条里只有 Netflix/
+#    Amazon/NHK/BBC/腾讯/tvN/SBS/B站/HBO/优酷/爱奇艺/JTBC），且这些
+#    AI 漫剧的 vendor_icons 是空的，只能用“高季数 + 低想看” proxy。
+MIN_WISH_CN_ANIM = 50
+MIN_SEASON_CHURN = 10
+MAX_WISH_CHURN = 200
+
 # TMDB 类型映射表（与 update_douban.py 相同）
 GENRE_MAP = {
     28: "动作", 12: "冒险", 16: "动画", 35: "喜剧", 80: "犯罪", 99: "纪录片", 18: "剧情",
@@ -226,6 +244,25 @@ def parse_region(value):
     text = value[0] if isinstance(value, list) else str(value)
     match = re.search(r'\(([^)]+)\)', text.strip())
     return match.group(1).strip() if match else ""
+
+
+def drop_reason(info, raw, seen_ids):
+    """清洗：返回丢弃原因，None 表示保留。
+    info 是 TMDB 匹配结果（含 id/genreTitle），raw 是豆瓣 subject。"""
+    tmdb_id = str(info.get("id") or "")
+    if tmdb_id and tmdb_id in seen_ids:
+        return f"去重：TMDB {tmdb_id} 已收录"
+    wish = raw.get("wish_count")
+    wish = int(wish) if type(wish) in (int, float) else 0
+    region = parse_region(raw.get("pubdate"))
+    genres = str(info.get("genreTitle") or "")
+    if region == "中国大陆" and "动画" in genres and wish < MIN_WISH_CN_ANIM:
+        return f"国产动画想看 {wish} < {MIN_WISH_CN_ANIM}"
+    season = extract_season(raw.get("title"))
+    if (region == "中国大陆" and season is not None
+            and season >= MIN_SEASON_CHURN and wish < MAX_WISH_CHURN):
+        return f"国产高季数 第{season}季 想看 {wish} < {MAX_WISH_CHURN}"
+    return None
 
 
 def parse_first_air_date(value):
@@ -565,6 +602,8 @@ async def main():
         matched = await batch_process(session, [raw for raw, _ in pool.values()], 10, {})
         print(f"   => TMDB 匹配成功 {len(matched)} 条")
         upcoming = []
+        seen_ids = set()
+        dropped = []
         for info in matched:
             raw, pub = pool[info["doubanId"]]
             info["releaseDate"] = pub.isoformat()
@@ -577,7 +616,16 @@ async def main():
             wish = raw.get("wish_count")
             if type(wish) in (int, float) and wish > 0:
                 info["wishCount"] = int(wish)
+            reason = drop_reason(info, raw, seen_ids)
+            if reason:
+                dropped.append((info.get("title"), reason))
+                continue
+            seen_ids.add(str(info.get("id") or ""))
             upcoming.append(info)
+        if dropped:
+            print(f"   => 清洗掉 {len(dropped)} 条：")
+            for title, reason in dropped:
+                print(f"      - {title}（{reason}）")
         upcoming.sort(key=lambda info: info["releaseDate"])
         print(f"   => {WINDOW_DAYS} 天内首播 {len(upcoming)} 条")
         for info in upcoming[:10]:
