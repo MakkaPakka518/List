@@ -222,49 +222,37 @@ async def fetch_tmdb_season_air_date(session, tmdb_id, season, headers):
         return None
 
 
-async def fetch_tmdb_detail(session, item, cache):
-    """TMDB 搜索，返回最佳匹配；失败返回 None。
+def search_queries(db_title):
+    """TMDB 搜索用的标题候选：先用全名，搜不到再用截短名。
 
-    放宽后的匹配规则（2026-12-11）：
-    - 不再按年份过滤搜索（TMDB 的 first_air_date_year 会漏掉新一季：
-      剧集首播 2025、新一季 2026，搜 2026 搜不到它），年份只在代码里校验。
-    - 年份：非季条目要求 TMDB 首播年与豆瓣播出年相差 <= 2（如哈利·波特
-      豆瓣 2026、TMDB 2027）；季条目（如 第三季）优先用 TMDB 季接口的
-      air_date 校验（±1），季接口拿不到时回退到剧集首播年 ±2。
-    - 横图不再强制：只要海报，没有横图的条目也保留（模块用海报兜底首张 16:9 卡）。
-    - 同名防串：豆瓣带 动画/纪录片 时 TMDB 必须带对应类型（雪中悍刀行
-      动画版不能串到电视剧版）；多个同名候选时按标题精确度、年份、类型
-      重合度打分取最高分，不再取第一个通过的。
-    - 季条目输出标题保留豆瓣原标题（如“匹兹堡医护前线 第三季”），
-      TMDB 只提供剧集本体信息。
+    豆瓣标题常带副标题（如“哈利·波特与魔法石”），而 TMDB 剧集名只有
+    主标题（“哈利·波特”），全名搜不到时截到第一个“与/之/：”再试。
     """
-    raw_title = item.get("title", "").strip()
-    db_title = clean_douban_title(raw_title)
-    season = extract_season(raw_title)
-    # 播出年：优先用 pubdate 的年份（就是上线那年），再用 year 字段、card_subtitle
-    pub = parse_pubdate(item.get("pubdate"))
-    db_year = str(pub.year) if pub else None
-    if not db_year:
-        db_year = str(item.get("year") or "").strip() or None
-        if not (db_year and db_year.isdigit() and len(db_year) == 4):
-            subtitle = item.get("card_subtitle", "")
-            db_year = subtitle.split('/')[0].strip() if subtitle else None
-            if not (db_year and db_year.isdigit() and len(db_year) == 4):
-                db_year = None
+    queries = [db_title]
+    for sep in ("与", "之", "：", ":"):
+        if sep in db_title:
+            short = db_title.split(sep, 1)[0].strip(" ：:·")
+            if len(short) >= 2 and short != db_title and short not in queries:
+                queries.append(short)
+    return queries
 
-    cache_key = f"{db_title}_{db_year}_{season}"
-    if cache_key in cache:
-        return cache[cache_key]
 
+async def _search_tmdb_candidates(session, item, db_title, season, db_year,
+                                  douban_genres, query, headers):
+    """用一个标题搜 TMDB，返回最佳匹配；没有通过的候选 -> None。
+
+    候选必须通过：标题包含、带海报、决定性类型（动画/纪录片）一致、
+    年份（季条目优先用季 air_date ±1，否则剧集首播年 ±2）。
+    通过的候选按标题精确度、年份、类型重合度打分取最高分。
+    """
     url = "https://api.themoviedb.org/3/search/tv"
-    headers = {"accept": "application/json"}
-    params = {"query": db_title, "language": "zh-CN"}
+    params = {"query": query, "language": "zh-CN"}
     if TMDB_API_KEY.startswith("eyJ"):
+        headers = dict(headers)
         headers["Authorization"] = f"Bearer {TMDB_API_KEY}"
     else:
         params["api_key"] = TMDB_API_KEY
 
-    douban_genres = item.get("genres") or []
     best = None
     try:
         async with session.get(url, params=params, headers=headers) as resp:
@@ -325,7 +313,7 @@ async def fetch_tmdb_detail(session, item, cache):
             info = {
                 "id": str(res.get("id")),
                 "type": "tmdb",
-                "title": raw_title if season is not None else res.get("name"),
+                "title": item.get("title", "").strip() if season is not None else res.get("name"),
                 "description": res.get("overview"),
                 "rating": res.get("vote_average") or 0,
                 "releaseDate": res.get("first_air_date"),
@@ -336,10 +324,56 @@ async def fetch_tmdb_detail(session, item, cache):
             }
             if res.get("backdrop_path"):
                 info["backdropPath"] = res.get("backdrop_path")
-            cache[cache_key] = info
             return info
     except Exception:
         pass
+    return None
+
+
+async def fetch_tmdb_detail(session, item, cache):
+    """TMDB 搜索，返回最佳匹配；失败返回 None。
+
+    放宽后的匹配规则（2026-12-11）：
+    - 不再按年份过滤搜索（TMDB 的 first_air_date_year 会漏掉新一季：
+      剧集首播 2025、新一季 2026，搜 2026 搜不到它），年份只在代码里校验。
+    - 年份：非季条目要求 TMDB 首播年与豆瓣播出年相差 <= 2（如哈利·波特
+      豆瓣 2026、TMDB 2027）；季条目（如 第三季）优先用 TMDB 季接口的
+      air_date 校验（±1），季接口拿不到时回退到剧集首播年 ±2。
+    - 横图不再强制：只要海报，没有横图的条目也保留（模块用海报兜底首张 16:9 卡）。
+    - 同名防串：豆瓣带 动画/纪录片 时 TMDB 必须带对应类型（雪中悍刀行
+      动画版不能串到电视剧版）；多个同名候选时按标题精确度、年份、类型
+      重合度打分取最高分，不再取第一个通过的。
+    - 标题带副标题时（如“哈利·波特与魔法石”），全名搜不到就用截短名
+      （“哈利·波特”）再搜一次。
+    - 季条目输出标题保留豆瓣原标题（如“匹兹堡医护前线 第三季”），
+      TMDB 只提供剧集本体信息。
+    """
+    raw_title = item.get("title", "").strip()
+    db_title = clean_douban_title(raw_title)
+    season = extract_season(raw_title)
+    # 播出年：优先用 pubdate 的年份（就是上线那年），再用 year 字段、card_subtitle
+    pub = parse_pubdate(item.get("pubdate"))
+    db_year = str(pub.year) if pub else None
+    if not db_year:
+        db_year = str(item.get("year") or "").strip() or None
+        if not (db_year and db_year.isdigit() and len(db_year) == 4):
+            subtitle = item.get("card_subtitle", "")
+            db_year = subtitle.split('/')[0].strip() if subtitle else None
+            if not (db_year and db_year.isdigit() and len(db_year) == 4):
+                db_year = None
+
+    cache_key = f"{db_title}_{db_year}_{season}"
+    if cache_key in cache:
+        return cache[cache_key]
+
+    headers = {"accept": "application/json"}
+    douban_genres = item.get("genres") or []
+    for query in search_queries(db_title):
+        info = await _search_tmdb_candidates(
+            session, item, db_title, season, db_year, douban_genres, query, headers)
+        if info is not None:
+            cache[cache_key] = info
+            return info
     return None
 
 
