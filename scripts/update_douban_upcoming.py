@@ -9,6 +9,9 @@
   （想看人数，截图里的“3.2万人想看”）、is_released（均为 False）、
   type/subtype（剧为 tv）、genres、vendor_icons（播出平台图标）、
   card_subtitle、rating、year。默认按上线日期升序（12-12 在前）。
+  输出字段：首播日期取 pubdate，wishCount 取 wish_count（热度排序用），
+  region 取 pubdate 括号里的播出地区（如 "2026-12-25(美国)" -> "美国"，
+  国家筛选 用），platform 取 subject 自带的 vendor_icons。
 - TMDB 匹配（放宽版，2026-12-11）：年份只在代码里校验（首播年 ±2，
   季条目优先用季的 air_date ±1），不按年份过滤搜索（TMDB 的
   first_air_date_year 会漏掉新一季：剧集首播 2025、新一季 2026，
@@ -155,6 +158,16 @@ def parse_pubdate(value):
         return datetime.date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
     except ValueError:
         return None
+
+
+def parse_region(value):
+    """从豆瓣 pubdate 取播出地区，如 "2026-12-25(美国)" -> "美国"；
+    "2026-12-12(韩国网络)" -> "韩国网络"；没有括号 -> ""。"""
+    if not value:
+        return ""
+    text = value[0] if isinstance(value, list) else str(value)
+    match = re.search(r'\(([^)]+)\)', text.strip())
+    return match.group(1).strip() if match else ""
 
 
 def parse_first_air_date(value):
@@ -428,6 +441,9 @@ async def main():
             platform = platform_from_vendors(raw)
             if platform:
                 info["platform"] = platform
+            region = parse_region(raw.get("pubdate"))
+            if region:
+                info["region"] = region
             wish = raw.get("wish_count")
             if type(wish) in (int, float) and wish > 0:
                 info["wishCount"] = int(wish)
