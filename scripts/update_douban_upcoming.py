@@ -1,18 +1,20 @@
 """抓取豆瓣即将上线的剧，写入 data/douban-upcoming.json。
 
-数据来源（实测 2026-12-11）：
-- 豆瓣没有专门的“即将播出剧集”接口：tv_coming / tv_new / tv_upcoming /
-  tv_weekly / tv_premiere / tv_soon 等 subject_collection 全部 404，
-  日历接口 403；movie/coming_soon 只有电影，有 pubdate 和 wish_count，
-  不含剧集。
-- 所以候选池用豆瓣热榜：tv_hot 合集 + recent_hot 各地区榜单（与
-  update_douban.py 相同的 REGIONS），再用 TMDB 的 first_air_date
-  筛出今天起 90 天内首播的剧。首播日期以 TMDB 为准，豆瓣详情的
-  pubdate 只做交叉核对（常为 “2027(未定)” 这种无用值）。
-- 平台来自豆瓣剧集详情的 vendors / vendor_icons（iqiyi.png →
-  爱奇艺等），只对筛出的少量条目逐个请求详情。
-- 预约人数：豆瓣剧集接口不给 wish_count（interest 为 null），
-  数据里没有该字段，组件不显示、不编造；以后接了平台数据再加。
+数据来源（实测 2026-12-11，纠正了第一版的错误结论）：
+- 豆瓣确实有即将播出榜单，接口是 tv/coming_soon（不是 subject_collection，
+  之前试的 tv_coming / tv_new / tv_upcoming 等合集名全是 404，找错了地方）：
+  GET https://m.douban.com/rexxar/api/v2/tv/coming_soon?start=0&count=50
+  total 392（与豆瓣 App“即将播出”页的“影视 392”一致），subjects 带
+  pubdate（准确上线日期，如 ["2026-12-25(中国大陆)"]）、wish_count
+  （想看人数，截图里的“3.2万人想看”）、is_released（均为 False）、
+  type/subtype（剧为 tv）、genres、vendor_icons（播出平台图标）、
+  card_subtitle、rating、year。默认按上线日期升序（12-12 在前）。
+- 首播日期以豆瓣 pubdate 为准（App 里显示的日期就是它），不再用 TMDB
+  的 first_air_date 筛选；TMDB 只用来匹配 tmdbId、海报和横图（Rex
+  模块要靠 tmdbId 建详情链接）。平台直接取 subject 自带的 vendor_icons，
+  不再逐个请求剧集详情。wish_count 直接进 JSON，组件用来显示想看人数。
+- 旧版错在用豆瓣热榜（tv_hot + recent_hot）当候选池：热榜全是已播的剧，
+  再用 TMDB 首播日筛，90 天内只剩 2 部（且都是当天首播）。不要再用热榜。
 
 用法：TMDB_API_KEY 环境变量必填；GitHub Actions 定时运行，见
 .github/workflows/update-douban-upcoming.yml。
@@ -28,10 +30,8 @@ TMDB_API_KEY = os.environ.get('TMDB_API_KEY')
 DATA_DIR = "data"
 OUTPUT_FILE = os.path.join(DATA_DIR, "douban-upcoming.json")
 
-# 豆瓣内部隐藏 API（与 update_douban.py 相同）
-DB_BASE_URL = "https://m.douban.com/rexxar/api/v2/subject/recent_hot/tv"
-DB_COLLECTION_URL = "https://m.douban.com/rexxar/api/v2/subject_collection/tv_hot/items"
-DB_DETAIL_URL = "https://m.douban.com/rexxar/api/v2/tv/{}"
+# 豆瓣即将播出接口（App“即将播出”页同款数据源）
+DB_COMING_URL = "https://m.douban.com/rexxar/api/v2/tv/coming_soon"
 UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
       "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
       "Mobile/15E148 Safari/604.1")
@@ -40,7 +40,7 @@ HEADERS = {"User-Agent": UA, "Referer": "https://m.douban.com/movie/"}
 # 首播窗口：今天起 90 天内
 WINDOW_DAYS = 90
 # 产出过少时保留旧文件，不覆盖
-MIN_ITEMS = 1  # 只防“一条都没筛出”（抓取本身出问题）；豆瓣热榜池里 90 天内首播的剧本来就少，少于 5 条是正常情况
+MIN_ITEMS = 1  # 只防“一条都没筛出”（抓取本身出问题）；少于 5 条也正常，照实写文件
 # 最多输出条数（Rex 单页最多 64 条）
 MAX_ITEMS = 64
 
@@ -65,20 +65,6 @@ VENDOR_MAP = {
     "letv": "乐视视频", "com.letv.android.client": "乐视视频",
     "pptv": "PPTV", "com.pplive.androidphone": "PPTV",
 }
-
-# 与 update_douban.py 相同的抓取区域和数量
-REGIONS = [
-    {"title": "全部剧集", "value": "tv", "limit": 300},
-    {"title": "国产剧", "value": "tv_domestic", "limit": 150},
-    {"title": "欧美剧", "value": "tv_american", "limit": 150},
-    {"title": "日剧", "value": "tv_japanese", "limit": 150},
-    {"title": "韩剧", "value": "tv_korean", "limit": 150},
-    {"title": "动画", "value": "tv_animation", "limit": 150},
-    {"title": "纪录片", "value": "tv_documentary", "limit": 150},
-    {"title": "国内综艺", "value": "show_domestic", "limit": 150},
-    {"title": "国外综艺", "value": "show_foreign", "limit": 150}
-]
-
 
 def clean_douban_title(raw_title):
     """去除标题中可能的季数后缀，提高 TMDB 匹配率（与 update_douban.py 相同）。"""
@@ -126,21 +112,24 @@ def platform_from_vendors(detail):
     return ""
 
 
-async def fetch_tv_hot_collection(session):
-    """分页拉取 tv_hot 合集（共 234 条），返回豆瓣条目列表。"""
+async def fetch_coming_soon(session):
+    """分页拉取 tv/coming_soon（App“即将播出”页的数据源，共 392 条）。
+
+    每页最多 50 条；subjects 默认按上线日期升序。返回豆瓣条目列表。
+    """
     items, start = [], 0
     while True:
-        params = {"start": start, "count": 100}
+        params = {"start": start, "count": 50}
         try:
-            async with session.get(DB_COLLECTION_URL, params=params, headers=HEADERS) as resp:
+            async with session.get(DB_COMING_URL, params=params, headers=HEADERS) as resp:
                 if resp.status != 200:
-                    print(f"tv_hot 合集请求失败: HTTP {resp.status}")
+                    print(f"即将播出接口请求失败: HTTP {resp.status}")
                     break
                 data = await resp.json()
         except Exception as e:
-            print(f"获取 tv_hot 合集异常: {e}")
+            print(f"获取即将播出列表异常: {e}")
             break
-        batch = data.get("subject_collection_items", [])
+        batch = data.get("subjects", [])
         if not batch:
             break
         items.extend(batch)
@@ -148,21 +137,6 @@ async def fetch_tv_hot_collection(session):
         if start >= (data.get("total") or 0):
             break
     return items
-
-
-async def fetch_douban_list(session, region):
-    """请求豆瓣隐藏 API，获取基础列表（与 update_douban.py 相同）。"""
-    params = {"start": 0, "limit": region["limit"], "type": region["value"]}
-    try:
-        async with session.get(DB_BASE_URL, params=params, headers=HEADERS) as resp:
-            if resp.status != 200:
-                print(f"豆瓣接口请求失败: {region['title']} - HTTP {resp.status}")
-                return []
-            data = await resp.json()
-            return data.get("items", [])
-    except Exception as e:
-        print(f"获取豆瓣 {region['title']} 异常: {e}")
-        return []
 
 
 async def fetch_tmdb_detail(session, item, cache):
@@ -173,10 +147,13 @@ async def fetch_tmdb_detail(session, item, cache):
     """
     raw_title = item.get("title", "").strip()
     db_title = clean_douban_title(raw_title)
-    subtitle = item.get("card_subtitle", "")
-    db_year = subtitle.split('/')[0].strip() if subtitle else None
-    if db_year and not (db_year.isdigit() and len(db_year) == 4):
-        db_year = None
+    # coming_soon 条目自带 year 字段（如 "2026"），优先用它；没有再从 card_subtitle 取
+    db_year = str(item.get("year") or "").strip() or None
+    if not (db_year and db_year.isdigit() and len(db_year) == 4):
+        subtitle = item.get("card_subtitle", "")
+        db_year = subtitle.split('/')[0].strip() if subtitle else None
+        if not (db_year and db_year.isdigit() and len(db_year) == 4):
+            db_year = None
 
     cache_key = f"{db_title}_{db_year}"
     if cache_key in cache:
@@ -259,19 +236,6 @@ async def fetch_tmdb_detail(session, item, cache):
     return None
 
 
-async def fetch_douban_detail(session, douban_id):
-    """取豆瓣剧集详情，只为拿 vendors（播出平台）和 pubdate 交叉核对。"""
-    if not douban_id:
-        return {}
-    try:
-        async with session.get(DB_DETAIL_URL.format(douban_id), headers=HEADERS) as resp:
-            if resp.status != 200:
-                return {}
-            return await resp.json()
-    except Exception:
-        return {}
-
-
 async def batch_process(session, items, size, cache):
     """控制并发量，防止被 TMDB 封 IP（与 update_douban.py 相同）。"""
     results = []
@@ -295,50 +259,51 @@ async def main():
     deadline = today + datetime.timedelta(days=WINDOW_DAYS)
 
     async with aiohttp.ClientSession() as session:
-        # 1. 候选池：tv_hot 合集 + recent_hot 各地区榜单，按豆瓣 ID 去重
-        print("🚀 正在抓取 tv_hot 合集...")
+        # 1. 直接拉豆瓣“即将播出”榜单（App 同款数据源），只留剧集、未播出、
+        #    pubdate 能解析出真实日期且在今天起 90 天内的条目
+        print("🚀 正在抓取豆瓣即将播出榜单...")
+        subjects = await fetch_coming_soon(session)
+        print(f"   => 即将播出共 {len(subjects)} 条")
         pool = {}
-        for raw in await fetch_tv_hot_collection(session):
+        for raw in subjects:
+            if raw.get("type") != "tv":
+                continue
+            if raw.get("is_released"):
+                continue
+            pub = parse_pubdate(raw.get("pubdate"))
+            if not pub or not (today <= pub <= deadline):
+                continue
             if raw.get("id"):
-                pool[str(raw["id"])] = raw
-        print(f"   => tv_hot 合集 {len(pool)} 条")
-        for region in REGIONS:
-            print(f"🚀 正在抓取: {region['title']} ({region['limit']}部)")
-            for raw in await fetch_douban_list(session, region):
-                if raw.get("id"):
-                    pool.setdefault(str(raw["id"]), raw)
-        print(f"   => 候选池去重后 {len(pool)} 条，开始 TMDB 匹配...")
+                pool[str(raw["id"])] = (raw, pub)
+        print(f"   => 剧集且 {WINDOW_DAYS} 天内首播 {len(pool)} 条，开始 TMDB 匹配...")
 
-        # 2. TMDB 匹配，筛出 90 天内首播的剧
-        matched = await batch_process(session, list(pool.values()), 10, {})
+        # 2. TMDB 匹配，补 tmdbId、海报和横图；首播日期以豆瓣 pubdate 为准
+        matched = await batch_process(session, [raw for raw, _ in pool.values()], 10, {})
         print(f"   => TMDB 匹配成功 {len(matched)} 条")
         upcoming = []
         for info in matched:
-            first_air = parse_first_air_date(info.get("releaseDate"))
-            if first_air and today <= first_air <= deadline:
-                info["releaseDate"] = first_air.isoformat()
-                upcoming.append(info)
+            raw, pub = pool[info["doubanId"]]
+            info["releaseDate"] = pub.isoformat()
+            platform = platform_from_vendors(raw)
+            if platform:
+                info["platform"] = platform
+            wish = raw.get("wish_count")
+            if type(wish) in (int, float) and wish > 0:
+                info["wishCount"] = int(wish)
+            upcoming.append(info)
+        upcoming.sort(key=lambda info: info["releaseDate"])
         print(f"   => {WINDOW_DAYS} 天内首播 {len(upcoming)} 条")
         for info in upcoming[:10]:
-            print(f"      - {info.get('releaseDate')} {info.get('title')}")
+            print(f"      - {info.get('releaseDate')} {info.get('title')} "
+                  f"{info.get('platform', '')} {info.get('wishCount', '')}人想看")
 
         if len(upcoming) < MIN_ITEMS:
             raise RuntimeError(
                 f"本次仅筛出 {len(upcoming)} 条即将上线（少于 {MIN_ITEMS} 条），保留旧榜单")
 
-        # 3. 只给筛出的条目请求豆瓣详情，补播出平台；按首播日期升序
-        upcoming.sort(key=lambda info: info["releaseDate"])
-        for info in upcoming[:MAX_ITEMS]:
-            detail = await fetch_douban_detail(session, info.get("doubanId"))
-            platform = platform_from_vendors(detail)
-            if platform:
-                info["platform"] = platform
-            # 豆瓣 pubdate 能解析出真实日期且与 TMDB 不一致时，以 TMDB 为准，
-            # 这里只记录，不覆盖 releaseDate
-            await asyncio.sleep(0.15)
         upcoming = upcoming[:MAX_ITEMS]
 
-        # 4. 落盘：rating 为 0（未出分）时不写 rating；去掉内部 status 字段
+        # 3. 落盘：rating 为 0（未出分）时不写 rating；去掉内部 status 字段
         items = []
         for info in upcoming:
             item = {k: v for k, v in info.items() if k not in ("status",)}
