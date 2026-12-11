@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 20:42:37",
+  "last_updated": "2026-12-11 20:46:09",
   "total": 64,
   "window_days": 90,
   "items": [
@@ -223,6 +223,21 @@
       "wishCount": 12
     },
     {
+      "id": "209504",
+      "type": "tmdb",
+      "title": "大师 第四季",
+      "description": "一名音乐家来到风景优美的小岛组织一场音乐节。在那里，他开始了一段始料未及的恋情，并发现自己深陷于他人的纠葛之中。",
+      "rating": 6.6,
+      "releaseDate": "2026-12-18",
+      "posterPath": "/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情,犯罪",
+      "doubanId": "38197255",
+      "backdropPath": "/lMIIAqdNUOiyIDlqs8p9H3SHj0G.jpg",
+      "region": "希腊",
+      "wishCount": 10
+    },
+    {
       "id": "336708",
       "type": "tmdb",
       "title": "谁让这个文盲修仙的 第八季",
@@ -264,6 +279,21 @@
       "backdropPath": "/f4bKe0JjfkdkMTzZfIBogjMoXCU.jpg",
       "region": "中国大陆",
       "wishCount": 23
+    },
+    {
+      "id": "326904",
+      "type": "tmdb",
+      "title": "聚宝仙盆之杂灵根才是真BOSS",
+      "description": "贺平生做杂役时捡破盆，发现其复制强化力。借此强化药材、功法、法器等，从炼气一层升至五成层。他遭玲珑、御兽宗弟子等欺压，靠智慧和宝盆化解。参与翠屏山秘境，战胜玲珑、玉德、冯道姑等一众敌对势力，后突破至筑基期，在太虚老祖的“夺舍”危机之后，宗门灭顶之灾来临之际紧急传送离去，不知未来去向何方。",
+      "rating": 10.0,
+      "releaseDate": "2026-12-19",
+      "posterPath": "/7zrXKwbZFDuGMb0pS5zwLvQhdIi.jpg",
+      "mediaType": "tv",
+      "genreTitle": "动画,动作冒险",
+      "doubanId": "39092367",
+      "backdropPath": "/1EHTUr4uPk9D8NSESGPIvr5Fn8u.jpg",
+      "region": "中国大陆",
+      "wishCount": 6
     },
     {
       "id": "273866",
@@ -336,7 +366,7 @@
       "doubanId": "36343738",
       "backdropPath": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
       "region": "美国",
-      "wishCount": 31799
+      "wishCount": 31800
     },
     {
       "id": "302986",
@@ -904,36 +934,6 @@
       "backdropPath": "/bolAZI95VNE12KH3zAUwMv2o6CD.jpg",
       "region": "美国",
       "wishCount": 13
-    },
-    {
-      "id": "117581",
-      "type": "tmdb",
-      "title": "金妮与乔治娅 第四季",
-      "description": "　　为了寻找新的开始，自由奔放的乔治娅和她的两个孩子金妮和奥斯丁搬到北方，却发现通向新生活的道路充满曲折。",
-      "rating": 8.011,
-      "releaseDate": "2027-01-21",
-      "posterPath": "/vOwunzW4dx3n0J5mH40n9jTRSwY.jpg",
-      "mediaType": "tv",
-      "genreTitle": "喜剧,剧情",
-      "doubanId": "36410616",
-      "backdropPath": "/lPmUu3xkoksz3xsa1feIUoOBZrg.jpg",
-      "region": "美国",
-      "wishCount": 1393
-    },
-    {
-      "id": "226174",
-      "type": "tmdb",
-      "title": "老练律师 第三季",
-      "description": "在年轻时取得成功后，由奥斯卡和艾美奖得主凯西·贝茨饰演的才华横溢的七旬老人玛德琳·马特洛克重新加入了一家享有盛誉的律师事务所的工作队伍，在那里她利用她低调的举止和狡猾的策略赢得了案件并从内部揭露了腐败。灵感来自同名经典电视连续剧。",
-      "rating": 6.904,
-      "releaseDate": "2027-01-21",
-      "posterPath": "/P9K48cTSFDIy2mEfRcR04wPtUG.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情,犯罪",
-      "doubanId": "38215472",
-      "backdropPath": "/amYND1mIdCYEGVqKEH764W4HBtb.jpg",
-      "region": "美国",
-      "wishCount": 921
     }
   ]
 }
