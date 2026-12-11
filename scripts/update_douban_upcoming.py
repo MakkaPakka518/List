@@ -40,7 +40,7 @@ HEADERS = {"User-Agent": UA, "Referer": "https://m.douban.com/movie/"}
 # 首播窗口：今天起 90 天内
 WINDOW_DAYS = 90
 # 产出过少时保留旧文件，不覆盖
-MIN_ITEMS = 5
+MIN_ITEMS = 1  # 只防“一条都没筛出”（抓取本身出问题）；豆瓣热榜池里 90 天内首播的剧本来就少，少于 5 条是正常情况
 # 最多输出条数（Rex 单页最多 64 条）
 MAX_ITEMS = 64
 
@@ -319,6 +319,8 @@ async def main():
                 info["releaseDate"] = first_air.isoformat()
                 upcoming.append(info)
         print(f"   => {WINDOW_DAYS} 天内首播 {len(upcoming)} 条")
+        for info in upcoming[:10]:
+            print(f"      - {info.get('releaseDate')} {info.get('title')}")
 
         if len(upcoming) < MIN_ITEMS:
             raise RuntimeError(
