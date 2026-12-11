@@ -9,10 +9,12 @@
   （想看人数，截图里的“3.2万人想看”）、is_released（均为 False）、
   type/subtype（剧为 tv）、genres、vendor_icons（播出平台图标）、
   card_subtitle、rating、year。默认按上线日期升序（12-12 在前）。
-- 首播日期以豆瓣 pubdate 为准（App 里显示的日期就是它），不再用 TMDB
-  的 first_air_date 筛选；TMDB 只用来匹配 tmdbId、海报和横图（Rex
-  模块要靠 tmdbId 建详情链接）。平台直接取 subject 自带的 vendor_icons，
-  不再逐个请求剧集详情。wish_count 直接进 JSON，组件用来显示想看人数。
+- TMDB 匹配（放宽版，2026-12-11）：年份只在代码里校验（首播年 ±2，
+  季条目优先用季的 air_date ±1），不按年份过滤搜索（TMDB 的
+  first_air_date_year 会漏掉新一季：剧集首播 2025、新一季 2026，
+  搜 2026 搜不到它）；横图不再强制，只要海报（模块用海报兜底首张
+  16:9 卡）；同名防串靠决定性类型（动画/纪录片）+ 年份 + 类型重合度
+  打分择优；季条目输出标题保留豆瓣原标题（如 第三季）。
 - 旧版错在用豆瓣热榜（tv_hot + recent_hot）当候选池：热榜全是已播的剧，
   再用 TMDB 首播日筛，90 天内只剩 2 部（且都是当天首播）。不要再用热榜。
 
@@ -73,6 +75,72 @@ def clean_douban_title(raw_title):
     title = re.sub(r'(?i)Season\s*\d+', '', title)
     title = re.sub(r'\s+', ' ', title).strip()
     return title
+
+
+# 决定性类型：豆瓣带这个类型时，TMDB 候选必须带对应类型，否则是同名不同版本
+# （如 雪中悍刀行 动画版 vs 电视剧版；动画=16，纪录片=99）
+DECISIVE_GENRES = {"动画": 16, "动漫": 16, "纪录片": 99}
+# 豆瓣类型名 -> TMDB genre id（GENRE_MAP 的反向）
+DOUBAN_GENRE_TO_TMDB = {name: gid for gid, name in GENRE_MAP.items()}
+
+_CN_NUM = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+           "六": 6, "七": 7, "八": 8, "九": 9}
+
+
+def chinese_numeral_to_int(text):
+    """中文数字转整数，只处理 1-99 的季数（十一、二十一、三十等）。"""
+    text = (text or "").strip()
+    if not text:
+        return None
+    if text.isdigit():
+        return int(text)
+    if "十" in text:
+        parts = text.split("十")
+        tens = _CN_NUM.get(parts[0], 1) if parts[0] else 1
+        ones = _CN_NUM.get(parts[1], 0) if len(parts) > 1 and parts[1] else 0
+        return tens * 10 + ones
+    if len(text) == 1:
+        return _CN_NUM.get(text)
+    return None
+
+
+def extract_season(raw_title):
+    """从标题提取季数，如“匹兹堡医护前线 第三季”-> 3；没有季数 -> None。"""
+    match = re.search(r'第([一二三四五六七八九十百\d]+)季', raw_title or "")
+    if match:
+        num = chinese_numeral_to_int(match.group(1))
+        if num:
+            return num
+    match = re.search(r'(?i)Season\s*(\d+)', raw_title or "")
+    if match:
+        return int(match.group(1))
+    return None
+
+
+def decisive_genre_ok(douban_genres, tmdb_genre_ids):
+    """同名防串：豆瓣带 动画/纪录片 时，TMDB 候选必须带对应类型。"""
+    tmdb_ids = set(tmdb_genre_ids or [])
+    for name, gid in DECISIVE_GENRES.items():
+        if name in (douban_genres or []) and gid not in tmdb_ids:
+            return False
+    return True
+
+
+def genre_overlap(douban_genres, tmdb_genre_ids):
+    """豆瓣类型与 TMDB 类型的重合数（用于同名多候选时择优）。"""
+    tmdb_ids = set(tmdb_genre_ids or [])
+    return sum(1 for name in (douban_genres or [])
+               if DOUBAN_GENRE_TO_TMDB.get(name) in tmdb_ids)
+
+
+def year_diff(first_air, db_year):
+    """TMDB 首播年与豆瓣年的差值绝对值；任一缺失 -> None（不做年份判断）。"""
+    if not first_air or not db_year:
+        return None
+    try:
+        return abs(int(str(first_air)[:4]) - int(db_year))
+    except ValueError:
+        return None
 
 
 def parse_pubdate(value):
@@ -139,23 +207,52 @@ async def fetch_coming_soon(session):
     return items
 
 
-async def fetch_tmdb_detail(session, item, cache):
-    """TMDB 搜索 + 详情，返回匹配信息（含 first_air_date）；失败返回 None。
+async def fetch_tmdb_season_air_date(session, tmdb_id, season, headers):
+    """取 TMDB 某季的 air_date（如 "2026-01-09"）；季不存在或无日期 -> None。"""
+    url = f"https://api.themoviedb.org/3/tv/{tmdb_id}/season/{season}"
+    params = {"language": "zh-CN"}
+    if not TMDB_API_KEY.startswith("eyJ"):
+        params["api_key"] = TMDB_API_KEY
+    try:
+        async with session.get(url, params=params, headers=headers) as resp:
+            if resp.status != 200:
+                return None
+            return (await resp.json()).get("air_date")
+    except Exception:
+        return None
 
-    匹配逻辑与 update_douban.py 相同：清洗标题、按年份校验、标题包含校验，
-    要求同时有海报和横图；额外返回首播日期和状态供即将上线筛选。
+
+async def fetch_tmdb_detail(session, item, cache):
+    """TMDB 搜索，返回最佳匹配；失败返回 None。
+
+    放宽后的匹配规则（2026-12-11）：
+    - 不再按年份过滤搜索（TMDB 的 first_air_date_year 会漏掉新一季：
+      剧集首播 2025、新一季 2026，搜 2026 搜不到它），年份只在代码里校验。
+    - 年份：非季条目要求 TMDB 首播年与豆瓣播出年相差 <= 2（如哈利·波特
+      豆瓣 2026、TMDB 2027）；季条目（如 第三季）优先用 TMDB 季接口的
+      air_date 校验（±1），季接口拿不到时回退到剧集首播年 ±2。
+    - 横图不再强制：只要海报，没有横图的条目也保留（模块用海报兜底首张 16:9 卡）。
+    - 同名防串：豆瓣带 动画/纪录片 时 TMDB 必须带对应类型（雪中悍刀行
+      动画版不能串到电视剧版）；多个同名候选时按标题精确度、年份、类型
+      重合度打分取最高分，不再取第一个通过的。
+    - 季条目输出标题保留豆瓣原标题（如“匹兹堡医护前线 第三季”），
+      TMDB 只提供剧集本体信息。
     """
     raw_title = item.get("title", "").strip()
     db_title = clean_douban_title(raw_title)
-    # coming_soon 条目自带 year 字段（如 "2026"），优先用它；没有再从 card_subtitle 取
-    db_year = str(item.get("year") or "").strip() or None
-    if not (db_year and db_year.isdigit() and len(db_year) == 4):
-        subtitle = item.get("card_subtitle", "")
-        db_year = subtitle.split('/')[0].strip() if subtitle else None
+    season = extract_season(raw_title)
+    # 播出年：优先用 pubdate 的年份（就是上线那年），再用 year 字段、card_subtitle
+    pub = parse_pubdate(item.get("pubdate"))
+    db_year = str(pub.year) if pub else None
+    if not db_year:
+        db_year = str(item.get("year") or "").strip() or None
         if not (db_year and db_year.isdigit() and len(db_year) == 4):
-            db_year = None
+            subtitle = item.get("card_subtitle", "")
+            db_year = subtitle.split('/')[0].strip() if subtitle else None
+            if not (db_year and db_year.isdigit() and len(db_year) == 4):
+                db_year = None
 
-    cache_key = f"{db_title}_{db_year}"
+    cache_key = f"{db_title}_{db_year}_{season}"
     if cache_key in cache:
         return cache[cache_key]
 
@@ -166,20 +263,14 @@ async def fetch_tmdb_detail(session, item, cache):
         headers["Authorization"] = f"Bearer {TMDB_API_KEY}"
     else:
         params["api_key"] = TMDB_API_KEY
-    if db_year:
-        params["first_air_date_year"] = db_year
 
+    douban_genres = item.get("genres") or []
+    best = None
     try:
         async with session.get(url, params=params, headers=headers) as resp:
             if resp.status != 200:
                 return None
-            data = await resp.json()
-            results = data.get("results", [])
-            if not results and db_year:
-                del params["first_air_date_year"]
-                async with session.get(url, params=params, headers=headers) as resp2:
-                    if resp2.status == 200:
-                        results = (await resp2.json()).get("results", [])
+            results = (await resp.json()).get("results", [])
             if not results:
                 return None
 
@@ -187,50 +278,66 @@ async def fetch_tmdb_detail(session, item, cache):
                 tmdb_t = (res.get("name") or "").lower()
                 tmdb_o = (res.get("original_name") or "").lower()
                 target = db_title.lower()
-                is_title_ok = (target in tmdb_t or target in tmdb_o or tmdb_t in target)
-                first_air = res.get("first_air_date")
-                is_year_ok = True
-                if db_year and first_air:
-                    is_year_ok = first_air.startswith(db_year)
-                if not (is_title_ok and is_year_ok):
+                title_exact = (target == tmdb_t or target == tmdb_o)
+                title_ok = title_exact or (target in tmdb_t or target in tmdb_o or tmdb_t in target)
+                if not title_ok:
                     continue
                 tmdb_id = res.get("id")
                 poster_path = res.get("poster_path")
-                backdrop_path = res.get("backdrop_path")
-                if not tmdb_id or not poster_path or not backdrop_path:
+                if not tmdb_id or not poster_path:
+                    continue
+                genre_ids = res.get("genre_ids", [])
+                if not decisive_genre_ok(douban_genres, genre_ids):
                     continue
 
-                detail_url = f"https://api.themoviedb.org/3/tv/{tmdb_id}"
-                detail_params = {"language": "zh-CN"}
-                if not TMDB_API_KEY.startswith("eyJ"):
-                    detail_params["api_key"] = TMDB_API_KEY
-                status = ""
-                try:
-                    async with session.get(detail_url, params=detail_params, headers=headers) as d_resp:
-                        if d_resp.status == 200:
-                            d_data = await d_resp.json()
-                            status = d_data.get("status") or ""
-                except Exception:
-                    pass
+                # 年份校验：季条目优先用季的 air_date
+                first_air = res.get("first_air_date")
+                diff = year_diff(first_air, db_year)
+                if season is not None:
+                    season_air = await fetch_tmdb_season_air_date(session, tmdb_id, season, headers)
+                    if season_air:
+                        diff = year_diff(season_air, db_year)
+                        if diff is not None and diff > 1:
+                            continue
+                    elif diff is not None and diff > 2:
+                        continue
+                elif diff is not None and diff > 2:
+                    continue
 
-                genre_ids = res.get("genre_ids", [])
-                genre_names = ",".join([GENRE_MAP.get(gid) for gid in genre_ids if GENRE_MAP.get(gid)])
-                info = {
-                    "id": str(tmdb_id),
-                    "type": "tmdb",
-                    "title": res.get("name"),
-                    "description": res.get("overview"),
-                    "rating": res.get("vote_average") or 0,
-                    "releaseDate": first_air,
-                    "posterPath": poster_path,
-                    "backdropPath": backdrop_path,
-                    "mediaType": "tv",
-                    "genreTitle": genre_names,
-                    "status": status,
-                    "doubanId": str(item.get("id") or ""),
-                }
-                cache[cache_key] = info
-                return info
+                score = 0
+                score += 2 if title_exact else 1
+                if diff == 0:
+                    score += 2
+                elif diff == 1:
+                    score += 1
+                if any(name in douban_genres for name in DECISIVE_GENRES):
+                    score += 2
+                score += min(genre_overlap(douban_genres, genre_ids), 2)
+                votes = res.get("vote_count") or 0
+                if best is None or (score, votes) > (best[0], best[1]):
+                    best = (score, votes, res)
+
+            if best is None:
+                return None
+            res = best[2]
+            genre_ids = res.get("genre_ids", [])
+            genre_names = ",".join([GENRE_MAP.get(gid) for gid in genre_ids if GENRE_MAP.get(gid)])
+            info = {
+                "id": str(res.get("id")),
+                "type": "tmdb",
+                "title": raw_title if season is not None else res.get("name"),
+                "description": res.get("overview"),
+                "rating": res.get("vote_average") or 0,
+                "releaseDate": res.get("first_air_date"),
+                "posterPath": res.get("poster_path"),
+                "mediaType": "tv",
+                "genreTitle": genre_names,
+                "doubanId": str(item.get("id") or ""),
+            }
+            if res.get("backdrop_path"):
+                info["backdropPath"] = res.get("backdrop_path")
+            cache[cache_key] = info
+            return info
     except Exception:
         pass
     return None
@@ -303,10 +410,11 @@ async def main():
 
         upcoming = upcoming[:MAX_ITEMS]
 
-        # 3. 落盘：rating 为 0（未出分）时不写 rating；去掉内部 status 字段
+        # 3. 落盘：rating 为 0（未出分）时不写 rating；没有横图的条目不写
+        #    backdropPath（模块用海报兜底首张 16:9 卡）
         items = []
         for info in upcoming:
-            item = {k: v for k, v in info.items() if k not in ("status",)}
+            item = dict(info)
             if not (type(item.get("rating")) in (float, int) and item["rating"] > 0):
                 item.pop("rating", None)
             items.append(item)
