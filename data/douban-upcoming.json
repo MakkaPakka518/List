@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 20:32:06",
+  "last_updated": "2026-12-11 20:38:47",
   "total": 64,
   "window_days": 90,
   "items": [
@@ -14,7 +14,8 @@
       "genreTitle": "剧情,喜剧",
       "doubanId": "39094466",
       "backdropPath": "/pgGLZhWZfBRi0Z95GbdiwVulXlQ.jpg",
-      "wishCount": 12
+      "region": "韩国网络",
+      "wishCount": 13
     },
     {
       "id": "315217",
@@ -26,6 +27,7 @@
       "mediaType": "tv",
       "genreTitle": "",
       "doubanId": "39082674",
+      "region": "日本",
       "wishCount": 8
     },
     {
@@ -40,6 +42,7 @@
       "genreTitle": "动画,动作冒险",
       "doubanId": "39092341",
       "backdropPath": "/1EHTUr4uPk9D8NSESGPIvr5Fn8u.jpg",
+      "region": "中国大陆",
       "wishCount": 8
     },
     {
@@ -52,6 +55,7 @@
       "mediaType": "tv",
       "genreTitle": "剧情",
       "doubanId": "38436837",
+      "region": "中国香港",
       "wishCount": 171
     },
     {
@@ -66,7 +70,8 @@
       "genreTitle": "脱口秀,喜剧",
       "doubanId": "37485158",
       "backdropPath": "/7oX1mr71ymBEJOBSDS5UZQDrhng.jpg",
-      "wishCount": 14
+      "region": "美国",
+      "wishCount": 15
     },
     {
       "id": "258321",
@@ -79,7 +84,8 @@
       "mediaType": "tv",
       "genreTitle": "真人秀",
       "doubanId": "39029414",
-      "backdropPath": "/pz1pXAwnI3SUIHcL8YRCwjzncAE.jpg"
+      "backdropPath": "/pz1pXAwnI3SUIHcL8YRCwjzncAE.jpg",
+      "region": "美国"
     },
     {
       "id": "284200",
@@ -94,7 +100,8 @@
       "doubanId": "36678425",
       "backdropPath": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
       "platform": "腾讯视频",
-      "wishCount": 6688
+      "region": "中国大陆",
+      "wishCount": 6690
     },
     {
       "id": "230003",
@@ -108,6 +115,7 @@
       "genreTitle": "动作冒险,剧情",
       "doubanId": "37427482",
       "backdropPath": "/wTVcYDdghQNroQLuBnae9cDp2va.jpg",
+      "region": "法国网络",
       "wishCount": 2
     },
     {
@@ -122,6 +130,7 @@
       "doubanId": "35170007",
       "backdropPath": "/rfRKAjaP8xj6axWJGNSRsAq8anC.jpg",
       "platform": "腾讯视频",
+      "region": "中国大陆",
       "wishCount": 2891
     },
     {
@@ -135,6 +144,7 @@
       "genreTitle": "科幻奇幻,动作冒险,剧情",
       "doubanId": "37218282",
       "backdropPath": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+      "region": "日本",
       "wishCount": 1774
     },
     {
@@ -150,7 +160,8 @@
       "doubanId": "36645838",
       "backdropPath": "/bimNEAYulIAJUeY8tswd7LBU0Sd.jpg",
       "platform": "哔哩哔哩",
-      "wishCount": 1543
+      "region": "中国大陆",
+      "wishCount": 1544
     },
     {
       "id": "295893",
@@ -164,6 +175,7 @@
       "genreTitle": "剧情",
       "doubanId": "39022716",
       "backdropPath": "/k78JjLMf8aVU0wXEPsl4eZw8pwm.jpg",
+      "region": "日本",
       "wishCount": 11
     },
     {
@@ -178,7 +190,8 @@
       "genreTitle": "剧情,犯罪,喜剧,悬疑",
       "doubanId": "37855767",
       "backdropPath": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
-      "wishCount": 1050
+      "region": "韩国",
+      "wishCount": 1051
     },
     {
       "id": "336651",
@@ -191,6 +204,7 @@
       "genreTitle": "动画,动作冒险,剧情",
       "doubanId": "39056121",
       "backdropPath": "/vLetoQ5UUu0KFjBmH8e0P5zTyEl.jpg",
+      "region": "中国大陆",
       "wishCount": 91
     },
     {
@@ -204,7 +218,22 @@
       "genreTitle": "剧情,喜剧",
       "doubanId": "38589621",
       "backdropPath": "/Abyc9TV0wKPJF0qrCWwtUxhxMFr.jpg",
+      "region": "中国台湾",
       "wishCount": 22
+    },
+    {
+      "id": "305520",
+      "type": "tmdb",
+      "title": "Living the Dream",
+      "description": "",
+      "releaseDate": "2026-12-18",
+      "posterPath": "/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+      "mediaType": "tv",
+      "genreTitle": "动画,喜剧",
+      "doubanId": "37835961",
+      "backdropPath": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+      "region": "英国",
+      "wishCount": 12
     },
     {
       "id": "289078",
@@ -218,7 +247,37 @@
       "genreTitle": "剧情,悬疑",
       "doubanId": "38197255",
       "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
+      "region": "希腊",
       "wishCount": 10
+    },
+    {
+      "id": "336708",
+      "type": "tmdb",
+      "title": "谁让这个文盲修仙的 第八季",
+      "description": "穿越者陈极流落玄天大陆，因目不识丁，以三枚包子换来《浩然正气诀》，看图逆修功法，正道浩然气转为魔气，遭到浩然宗追杀。逃亡时巧遇隐世的浩然老祖，得令牌与化龙功法。他持令牌入宗门被尊为圣子，图解自创掌法战胜首席剑修林琅天，揭穿洛青阴谋。二人携手参与苍山大比，与众天骄交锋，秘境合力迎战强敌，夺得通天建木树心，最终五人一同踏入青铜石门，奔赴上苍之上寻求机缘。",
+      "releaseDate": "2026-12-18",
+      "posterPath": "/7FLeAzQu0B7BpRh8zQv6Cy517Kv.jpg",
+      "mediaType": "tv",
+      "genreTitle": "动画",
+      "doubanId": "39093497",
+      "backdropPath": "/55SJxcROJjrurNreHg70IGLylvL.jpg",
+      "region": "中国大陆",
+      "wishCount": 5
+    },
+    {
+      "id": "285205",
+      "type": "tmdb",
+      "title": "百万秘宝攻防战",
+      "description": "这是一场充满机智、诡诈和欺骗的游戏。十二名陌生人来到豪华的湖畔庄园，而每个人都会在自己的房间里得到一个神秘的欢迎礼盒。其中的十一人将拿到空盒，剩下一人的盒中则装有一百万美元。只要身份不暴露，这名客人就可以一直保有这笔巨款。但是，邪恶的游戏将透露有关其身份的线索，而这名百万富翁只有不惜一切代价，才能守住这份“百万秘宝”。",
+      "rating": 7.7,
+      "releaseDate": "2026-12-18",
+      "posterPath": "/ey8nbLRcwPN0xqUmp7SHdqWoRPw.jpg",
+      "mediaType": "tv",
+      "genreTitle": "真人秀",
+      "doubanId": "38617992",
+      "backdropPath": "/9EiKPxxL90mXxHsUAIi7V20oa2s.jpg",
+      "region": "墨西哥",
+      "wishCount": 1
     },
     {
       "id": "306583",
@@ -231,7 +290,8 @@
       "genreTitle": "剧情,喜剧",
       "doubanId": "37870389",
       "backdropPath": "/h8M2XtHGgnN8WEDCDfdeNFKdTrF.jpg",
-      "wishCount": 1118
+      "region": "泰国",
+      "wishCount": 1119
     },
     {
       "id": "325960",
@@ -245,20 +305,23 @@
       "genreTitle": "动画,剧情,动作冒险",
       "doubanId": "39088544",
       "backdropPath": "/f4bKe0JjfkdkMTzZfIBogjMoXCU.jpg",
+      "region": "中国大陆",
       "wishCount": 23
     },
     {
-      "id": "342307",
+      "id": "326904",
       "type": "tmdb",
-      "title": "告解",
-      "description": "",
-      "releaseDate": "2026-12-20",
-      "posterPath": "/1Lkx8PLlpe2NEV18OKTyZIpMpxW.jpg",
+      "title": "聚宝仙盆之杂灵根才是真BOSS",
+      "description": "贺平生做杂役时捡破盆，发现其复制强化力。借此强化药材、功法、法器等，从炼气一层升至五成层。他遭玲珑、御兽宗弟子等欺压，靠智慧和宝盆化解。参与翠屏山秘境，战胜玲珑、玉德、冯道姑等一众敌对势力，后突破至筑基期，在太虚老祖的“夺舍”危机之后，宗门灭顶之灾来临之际紧急传送离去，不知未来去向何方。",
+      "rating": 10.0,
+      "releaseDate": "2026-12-19",
+      "posterPath": "/7zrXKwbZFDuGMb0pS5zwLvQhdIi.jpg",
       "mediaType": "tv",
-      "genreTitle": "犯罪,剧情",
-      "doubanId": "38682228",
-      "backdropPath": "/oF9dZ92jrhgXXOOVPWMv3afaADq.jpg",
-      "wishCount": 80
+      "genreTitle": "动画,动作冒险",
+      "doubanId": "39092367",
+      "backdropPath": "/1EHTUr4uPk9D8NSESGPIvr5Fn8u.jpg",
+      "region": "中国大陆",
+      "wishCount": 6
     },
     {
       "id": "273866",
@@ -272,7 +335,22 @@
       "genreTitle": "剧情,喜剧",
       "doubanId": "38529607",
       "backdropPath": "/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
+      "region": "英国",
       "wishCount": 88
+    },
+    {
+      "id": "342307",
+      "type": "tmdb",
+      "title": "告解",
+      "description": "",
+      "releaseDate": "2026-12-20",
+      "posterPath": "/1Lkx8PLlpe2NEV18OKTyZIpMpxW.jpg",
+      "mediaType": "tv",
+      "genreTitle": "犯罪,剧情",
+      "doubanId": "38682228",
+      "backdropPath": "/oF9dZ92jrhgXXOOVPWMv3afaADq.jpg",
+      "region": "日本",
+      "wishCount": 80
     },
     {
       "id": "339540",
@@ -284,6 +362,7 @@
       "mediaType": "tv",
       "genreTitle": "",
       "doubanId": "39090548",
+      "region": "中国大陆",
       "wishCount": 3
     },
     {
@@ -298,6 +377,7 @@
       "genreTitle": "动画,动作冒险,科幻奇幻",
       "doubanId": "37837883",
       "backdropPath": "/27ntwTTA3ygsktcwiJYcximegwb.jpg",
+      "region": "日本",
       "wishCount": 64
     },
     {
@@ -312,6 +392,7 @@
       "genreTitle": "剧情,喜剧",
       "doubanId": "38188333",
       "backdropPath": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "region": "美国",
       "wishCount": 1826
     },
     {
@@ -325,7 +406,8 @@
       "genreTitle": "科幻奇幻,动作冒险",
       "doubanId": "36343738",
       "backdropPath": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-      "wishCount": 31794
+      "region": "美国",
+      "wishCount": 31797
     },
     {
       "id": "302986",
@@ -338,6 +420,7 @@
       "genreTitle": "剧情",
       "doubanId": "37417403",
       "backdropPath": "/91cYkqIZZVMRKjakKO5yoWoS5di.jpg",
+      "region": "韩国",
       "wishCount": 700
     },
     {
@@ -351,6 +434,7 @@
       "genreTitle": "动画,科幻奇幻",
       "doubanId": "38397064",
       "backdropPath": "/j61YmW4JY2EtZXMTb5yVPWKedTp.jpg",
+      "region": "美国",
       "wishCount": 43
     },
     {
@@ -364,6 +448,7 @@
       "genreTitle": "剧情",
       "doubanId": "39121358",
       "backdropPath": "/mQLa4DritpES54toLjxgsV3F6Nm.jpg",
+      "region": "中国大陆",
       "wishCount": 9
     },
     {
@@ -377,6 +462,7 @@
       "genreTitle": "",
       "doubanId": "39094289",
       "backdropPath": "/opJRNsaQSD5Mo1MRVuKBFxyrOQh.jpg",
+      "region": "中国大陆",
       "wishCount": 4
     },
     {
@@ -390,6 +476,7 @@
       "genreTitle": "动画",
       "doubanId": "39111264",
       "backdropPath": "/AttFVUfeuqAI7kjv67KzXwk09xr.jpg",
+      "region": "中国大陆",
       "wishCount": 2
     },
     {
@@ -403,6 +490,7 @@
       "genreTitle": "动画,剧情,喜剧,科幻奇幻",
       "doubanId": "39033860",
       "backdropPath": "/2DPQXuEklSTgp2KGWtjjYMAX3Lp.jpg",
+      "region": "日本",
       "wishCount": 511
     },
     {
@@ -417,6 +505,7 @@
       "genreTitle": "剧情,犯罪,悬疑",
       "doubanId": "38207984",
       "backdropPath": "/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
+      "region": "瑞典",
       "wishCount": 37
     },
     {
@@ -431,6 +520,7 @@
       "genreTitle": "真人秀",
       "doubanId": "37465979",
       "backdropPath": "/4m1guHlI0yVzMghmkc3qwn4vFen.jpg",
+      "region": "德国网络",
       "wishCount": 6
     },
     {
@@ -445,6 +535,7 @@
       "genreTitle": "剧情",
       "doubanId": "37854684",
       "backdropPath": "/6D7xmI8NJJMJKCsN1wH5oQdP64w.jpg",
+      "region": "英国",
       "wishCount": 197
     },
     {
@@ -459,6 +550,7 @@
       "genreTitle": "动作冒险,儿童,科幻奇幻",
       "doubanId": "36812705",
       "backdropPath": "/yEmGiYvCyJ32xuPZbmytTjXzF4S.jpg",
+      "region": "美国",
       "wishCount": 90
     },
     {
@@ -473,6 +565,7 @@
       "genreTitle": "喜剧",
       "doubanId": "37935336",
       "backdropPath": "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+      "region": "西班牙",
       "wishCount": 10
     },
     {
@@ -487,6 +580,7 @@
       "genreTitle": "真人秀",
       "doubanId": "38397148",
       "backdropPath": "/5M3WnHcPHYN3BrLO9ay9VMeKWT2.jpg",
+      "region": "意大利",
       "wishCount": 6
     },
     {
@@ -501,7 +595,8 @@
       "genreTitle": "剧情,犯罪,悬疑",
       "doubanId": "37252239",
       "backdropPath": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
-      "wishCount": 268
+      "region": "英国",
+      "wishCount": 269
     },
     {
       "id": "249929",
@@ -515,6 +610,7 @@
       "genreTitle": "剧情,悬疑",
       "doubanId": "38455153",
       "backdropPath": "/saZO2rpfslniaiS6vKqS1VDx67H.jpg",
+      "region": "日本",
       "wishCount": 174
     },
     {
@@ -528,6 +624,7 @@
       "genreTitle": "剧情",
       "doubanId": "38424568",
       "backdropPath": "/je5mbqrgHbkcX6OfHne3TtuX6lA.jpg",
+      "region": "韩国",
       "wishCount": 50
     },
     {
@@ -541,6 +638,7 @@
       "genreTitle": "剧情,喜剧",
       "doubanId": "39131044",
       "backdropPath": "/wU3IZwOGUDnlSL0XPADjfcBCNYD.jpg",
+      "region": "日本",
       "wishCount": 1
     },
     {
@@ -555,6 +653,7 @@
       "genreTitle": "剧情,犯罪,悬疑",
       "doubanId": "38194066",
       "backdropPath": "/yVP12H81dwaay5B7GVqgO893q2c.jpg",
+      "region": "美国",
       "wishCount": 407
     },
     {
@@ -569,6 +668,7 @@
       "genreTitle": "动画,喜剧",
       "doubanId": "37291589",
       "backdropPath": "/s4QEjHrJ1BXIjv6OQ1Jh67uVRYP.jpg",
+      "region": "日本",
       "wishCount": 140
     },
     {
@@ -583,6 +683,7 @@
       "genreTitle": "动画,动作冒险,喜剧",
       "doubanId": "38540212",
       "backdropPath": "/edyP3Y3j5M1aponwAtDEUtTlPIA.jpg",
+      "region": "日本",
       "wishCount": 85
     },
     {
@@ -596,6 +697,7 @@
       "genreTitle": "悬疑,剧情,科幻奇幻",
       "doubanId": "35588193",
       "backdropPath": "/f2rsjNgROcPp5OxH0WecRQeBdAJ.jpg",
+      "region": "韩国",
       "wishCount": 7222
     },
     {
@@ -609,6 +711,7 @@
       "genreTitle": "剧情",
       "doubanId": "36803560",
       "backdropPath": "/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
+      "region": "美国",
       "wishCount": 372
     },
     {
@@ -623,6 +726,7 @@
       "genreTitle": "犯罪,剧情,喜剧",
       "doubanId": "38424172",
       "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+      "region": "美国",
       "wishCount": 348
     },
     {
@@ -636,6 +740,7 @@
       "genreTitle": "动画,剧情,科幻奇幻",
       "doubanId": "37415254",
       "backdropPath": "/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg",
+      "region": "日本",
       "wishCount": 211
     },
     {
@@ -649,7 +754,8 @@
       "mediaType": "tv",
       "genreTitle": "真人秀",
       "doubanId": "39110549",
-      "backdropPath": "/mnL7KFg49vPtn9VGaKdRJLer7R2.jpg"
+      "backdropPath": "/mnL7KFg49vPtn9VGaKdRJLer7R2.jpg",
+      "region": "美国"
     },
     {
       "id": "250307",
@@ -663,6 +769,7 @@
       "genreTitle": "剧情",
       "doubanId": "37916271",
       "backdropPath": "/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+      "region": "美国",
       "wishCount": 5059
     },
     {
@@ -675,6 +782,7 @@
       "mediaType": "tv",
       "genreTitle": "动画,喜剧",
       "doubanId": "37937547",
+      "region": "日本",
       "wishCount": 267
     },
     {
@@ -688,6 +796,7 @@
       "genreTitle": "动画,动作冒险",
       "doubanId": "36961733",
       "backdropPath": "/wiqUaRlc41P4cAU9p8gFLssBpK5.jpg",
+      "region": "日本",
       "wishCount": 687
     },
     {
@@ -702,6 +811,7 @@
       "genreTitle": "剧情",
       "doubanId": "39121879",
       "backdropPath": "/hU6M4Ao9bEqwSz3qyMu9qgLHm3v.jpg",
+      "region": "日本",
       "wishCount": 41
     },
     {
@@ -716,6 +826,7 @@
       "genreTitle": "真人秀",
       "doubanId": "39114020",
       "backdropPath": "/c6c7RyX97X3Pr2MgI50QdLeVmbE.jpg",
+      "region": "美国",
       "wishCount": 4
     },
     {
@@ -730,6 +841,7 @@
       "genreTitle": "动画,喜剧,动作冒险,犯罪",
       "doubanId": "38406821",
       "backdropPath": "/hbPUaAY6YQOmqMdwd5qm6JavqGk.jpg",
+      "region": "日本",
       "wishCount": 322
     },
     {
@@ -743,6 +855,7 @@
       "genreTitle": "动画,剧情",
       "doubanId": "38372024",
       "backdropPath": "/50jbF2W5nLfB4EXJWLX7MXnwrkn.jpg",
+      "region": "日本",
       "wishCount": 122
     },
     {
@@ -757,6 +870,7 @@
       "genreTitle": "动作冒险,动画,科幻奇幻,喜剧",
       "doubanId": "37645145",
       "backdropPath": "/8anbNuU3e5PAvpfa8r26aZG7ubP.jpg",
+      "region": "日本",
       "wishCount": 113
     },
     {
@@ -770,7 +884,8 @@
       "mediaType": "tv",
       "genreTitle": "动画",
       "doubanId": "39131806",
-      "backdropPath": "/gtwdI7qHNrrLe5R7nWnoDgrbEbV.jpg"
+      "backdropPath": "/gtwdI7qHNrrLe5R7nWnoDgrbEbV.jpg",
+      "region": "日本"
     },
     {
       "id": "138503",
@@ -784,6 +899,7 @@
       "genreTitle": "动画,动作冒险,科幻奇幻",
       "doubanId": "36016480",
       "backdropPath": "/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
+      "region": "美国",
       "wishCount": 1489
     },
     {
@@ -798,6 +914,7 @@
       "genreTitle": "动画,科幻奇幻,剧情,动作冒险",
       "doubanId": "37193304",
       "backdropPath": "/q5OktELm35WgMtnEX9lJI7kGbc1.jpg",
+      "region": "日本",
       "wishCount": 264
     },
     {
@@ -811,61 +928,8 @@
       "mediaType": "tv",
       "genreTitle": "真人秀",
       "doubanId": "38682196",
-      "backdropPath": "/sCn3qAUCbDOcPJcNvjdq7z06Eg2.jpg"
-    },
-    {
-      "id": "97951",
-      "type": "tmdb",
-      "title": "金斯敦市长 第五季",
-      "description": "麦克卢斯基家族掌控着密歇根州金斯敦，这座小镇唯一兴盛的产业就是监狱。家族成员在囚犯、狱警、警方和社区之间周旋，试图维持这座没有秩序与正义之地的平衡。",
-      "rating": 7.941,
-      "releaseDate": "2027-01-15",
-      "posterPath": "/8x4ScJJcOsCJFuguJliu7fzkm9f.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情,犯罪",
-      "doubanId": "38188305",
-      "backdropPath": "/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg",
-      "wishCount": 576
-    },
-    {
-      "id": "293611",
-      "type": "tmdb",
-      "title": "觉醒",
-      "description": "本剧是一部超自然驱魔剧。故事背景设定在嫉妒与欲望交织的“升学地狱”中心，描述了一群为了提高成绩而受驱魔剂诱惑的孩子们，在获得能听到亡者声音的恐怖能力后，身边好友相继离世，校园也沦为了恶灵的游乐场。为了拯救这些孩子，一位驱魔司祭不惜赌上自己的灵魂，投身于这场残酷的斗争之中。",
-      "releaseDate": "2027-01-15",
-      "posterPath": "/claR9jAxYC0GI9Ar3HJq9rMCp3E.jpg",
-      "mediaType": "tv",
-      "genreTitle": "科幻奇幻,悬疑",
-      "doubanId": "37344707",
-      "backdropPath": "/9IGSG5YtahQaZlVt3fU06E2muWa.jpg",
-      "wishCount": 492
-    },
-    {
-      "id": "207332",
-      "type": "tmdb",
-      "title": "坂本日常 第二季",
-      "description": "所有的恶徒都畏惧，所有的杀手都憧憬的“那位男人”，某一天，坠入爱河了！！在便利店打工的葵让坂本一见钟情，于是他竟然果断隐退，放弃了杀手的身份。经历了婚姻与女儿的诞生，如今的坂本在一座宁静的小镇上经营着一家个人商店，然而，他已经胖得完全没有了昔日的影子……！！为了守护深爱的家人和这份平静的日常，昔日的传奇杀手，将迎战接踵而至的刺客！日常×非日常交织而成的新派动作故事，正式拉开帷幕！！",
-      "rating": 8.017,
-      "releaseDate": "2027-01-18",
-      "posterPath": "/1NyU5jsBDP3qraRs9Mwzw6zZQ09.jpg",
-      "mediaType": "tv",
-      "genreTitle": "动画,喜剧,动作冒险",
-      "doubanId": "38043235",
-      "backdropPath": "/blSthAPRbEOJBowdxppeQqNPRh9.jpg",
-      "wishCount": 716
-    },
-    {
-      "id": "341810",
-      "type": "tmdb",
-      "title": "爱情可以分割吗？",
-      "description": "拥有知性优雅“王子殿下”完美外表的当红主播国江田计，私下其实是个内心充满毒舌吐槽的双面人；某天，他在工作中采访了性格自然率真、毫不做作的动画作家都筑潮。原本只是采访者与受访者关系的两人，却因一次意外契机使关系发生巨变，计决定隐瞒真实身份、化名为“Owari”与潮展开私下交流。在隐瞒双面真我的计与毫不知情却逐渐拉近距离的潮之间，两人在触碰彼此的真心与脆弱的同时，于工作骄傲与恋爱心意的交织中缓缓萌生爱意。",
-      "releaseDate": "2027-01-18",
-      "posterPath": "/xJhN5FAmLr4iCBFChPtdMk9IIKa.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "doubanId": "39054782",
-      "backdropPath": "/hvlzIzKSYQctmITT2HhCy8GaqYK.jpg",
-      "wishCount": 132
+      "backdropPath": "/sCn3qAUCbDOcPJcNvjdq7z06Eg2.jpg",
+      "region": "美国"
     }
   ]
 }
