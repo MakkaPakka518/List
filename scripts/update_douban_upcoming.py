@@ -160,6 +160,64 @@ def parse_pubdate(value):
         return None
 
 
+def title_match(db_title, tmdb_name):
+    """标题是否匹配：相等算匹配；一长一短时，短的至少 4 字且是长的子串才算。
+
+    短标题不能只靠包含匹配，否则“大师”会匹配到“我不是大师”。
+    返回 (是否匹配, 是否精确相等)。
+    """
+    if not db_title or not tmdb_name:
+        return (False, False)
+    if db_title == tmdb_name:
+        return (True, True)
+    shorter, longer = (db_title, tmdb_name) if len(db_title) < len(tmdb_name) else (tmdb_name, db_title)
+    if len(shorter) >= 4 and shorter in longer:
+        return (True, False)
+    return (False, False)
+
+
+# 播出地区 -> TMDB origin_country 代码（同名防串：国外剧不能匹配到中国剧）
+COUNTRY_MAP = {
+    "中国大陆": {"CN"}, "中国香港": {"HK"}, "中国台湾": {"TW"}, "中国": {"CN", "HK", "TW"},
+    "美国": {"US"}, "英国": {"GB"}, "日本": {"JP"}, "韩国": {"KR"},
+    "法国": {"FR"}, "德国": {"DE"}, "加拿大": {"CA"}, "澳大利亚": {"AU"},
+    "西班牙": {"ES"}, "意大利": {"IT"}, "俄罗斯": {"RU"}, "印度": {"IN"},
+    "泰国": {"TH"}, "新加坡": {"SG"}, "希腊": {"GR"}, "爱尔兰": {"IE"},
+    "荷兰": {"NL"}, "瑞典": {"SE"}, "挪威": {"NO"}, "丹麦": {"DK"},
+    "芬兰": {"FI"}, "比利时": {"BE"}, "瑞士": {"CH"}, "奥地利": {"AT"},
+    "葡萄牙": {"PT"}, "土耳其": {"TR"}, "巴西": {"BR"}, "墨西哥": {"MX"},
+    "阿根廷": {"AR"}, "新西兰": {"NZ"}, "南非": {"ZA"}, "以色列": {"IL"},
+    "波兰": {"PL"}, "捷克": {"CZ"}, "匈牙利": {"HU"}, "乌克兰": {"UA"},
+    "越南": {"VN"}, "菲律宾": {"PH"}, "印度尼西亚": {"ID"}, "马来西亚": {"MY"},
+}
+
+
+def region_country_codes(region):
+    """播出地区 -> TMDB 国家代码集合；地区不明或不在表里 -> None（不做国家判断）。
+
+    取最长的匹配键，如“中国大陆”取 {"CN"} 而不是“中国”的 {"CN","HK","TW"}，
+    “韩国网络”取 {"KR"}。
+    """
+    text = (region or "").strip()
+    if not text:
+        return None
+    best = None
+    for name, codes in COUNTRY_MAP.items():
+        if name in text and (best is None or len(name) > len(best[0])):
+            best = (name, codes)
+    return set(best[1]) if best else None
+
+
+def country_ok(douban_region, tmdb_origin_country):
+    """国家防串：豆瓣地区能对应到国家代码、且 TMDB 给了 origin_country 时，
+    必须有重合（如希腊 -> GR，中国剧 CN 不能匹配到希腊剧）。任一不明时不卡。"""
+    want = region_country_codes(douban_region)
+    have = set(tmdb_origin_country or [])
+    if want is None or not have:
+        return True
+    return bool(want & have)
+
+
 def parse_region(value):
     """从豆瓣 pubdate 取播出地区，如 "2026-12-25(美国)" -> "美国"；
     "2026-12-12(韩国网络)" -> "韩国网络"；没有括号 -> ""。"""
@@ -254,9 +312,13 @@ async def _search_tmdb_candidates(session, item, db_title, season, db_year,
                                   douban_genres, query, headers):
     """用一个标题搜 TMDB，返回最佳匹配；没有通过的候选 -> None。
 
-    候选必须通过：标题包含、带海报、决定性类型（动画/纪录片）一致、
-    年份（季条目优先用季 air_date ±1，否则剧集首播年 ±2）。
-    通过的候选按标题精确度、年份、类型重合度打分取最高分。
+    候选必须通过：标题（相等，或一长一短且短的 >= 4 字）、带海报、
+    决定性类型（动画/纪录片）一致、国家一致（豆瓣地区能对应到国家代码
+    且 TMDB 给了 origin_country 时，如希腊 -> GR）、年份（非季条目
+    剧集首播年 ±2；季条目优先用季 air_date ±1，季接口拿不到时不硬卡
+    剧集首播年——老剧新一季首播年差得远，如大师 2022 首播、第四季 2026）。
+    通过的候选按标题精确度、年份、类型重合度、国家打分取最高分，
+    最高分 < 4 时宁可不要（不硬匹配），避免串到同名错剧。
     """
     url = "https://api.themoviedb.org/3/search/tv"
     params = {"query": query, "language": "zh-CN"}
@@ -266,6 +328,8 @@ async def _search_tmdb_candidates(session, item, db_title, season, db_year,
     else:
         params["api_key"] = TMDB_API_KEY
 
+    region = parse_region(item.get("pubdate"))
+    want_codes = region_country_codes(region)
     best = None
     try:
         async with session.get(url, params=params, headers=headers) as resp:
@@ -279,8 +343,10 @@ async def _search_tmdb_candidates(session, item, db_title, season, db_year,
                 tmdb_t = (res.get("name") or "").lower()
                 tmdb_o = (res.get("original_name") or "").lower()
                 target = db_title.lower()
-                title_exact = (target == tmdb_t or target == tmdb_o)
-                title_ok = title_exact or (target in tmdb_t or target in tmdb_o or tmdb_t in target)
+                ok_name, exact_name = title_match(target, tmdb_t)
+                ok_orig, exact_orig = title_match(target, tmdb_o)
+                title_ok = ok_name or ok_orig
+                title_exact = exact_name or exact_orig
                 if not title_ok:
                     continue
                 tmdb_id = res.get("id")
@@ -289,6 +355,9 @@ async def _search_tmdb_candidates(session, item, db_title, season, db_year,
                     continue
                 genre_ids = res.get("genre_ids", [])
                 if not decisive_genre_ok(douban_genres, genre_ids):
+                    continue
+                origin = res.get("origin_country") or []
+                if want_codes is not None and origin and not (want_codes & set(origin)):
                     continue
 
                 # 年份校验：季条目优先用季的 air_date
@@ -300,8 +369,7 @@ async def _search_tmdb_candidates(session, item, db_title, season, db_year,
                         diff = year_diff(season_air, db_year)
                         if diff is not None and diff > 1:
                             continue
-                    elif diff is not None and diff > 2:
-                        continue
+                    # 季接口拿不到时，不用剧集首播年硬卡；靠标题+国家+类型打分兜底
                 elif diff is not None and diff > 2:
                     continue
 
@@ -314,11 +382,13 @@ async def _search_tmdb_candidates(session, item, db_title, season, db_year,
                 if any(name in douban_genres for name in DECISIVE_GENRES):
                     score += 2
                 score += min(genre_overlap(douban_genres, genre_ids), 2)
+                if want_codes is not None and origin and (want_codes & set(origin)):
+                    score += 1
                 votes = res.get("vote_count") or 0
                 if best is None or (score, votes) > (best[0], best[1]):
                     best = (score, votes, res)
 
-            if best is None:
+            if best is None or best[0] < 4:
                 return None
             res = best[2]
             genre_ids = res.get("genre_ids", [])
@@ -351,11 +421,15 @@ async def fetch_tmdb_detail(session, item, cache):
       剧集首播 2025、新一季 2026，搜 2026 搜不到它），年份只在代码里校验。
     - 年份：非季条目要求 TMDB 首播年与豆瓣播出年相差 <= 2（如哈利·波特
       豆瓣 2026、TMDB 2027）；季条目（如 第三季）优先用 TMDB 季接口的
-      air_date 校验（±1），季接口拿不到时回退到剧集首播年 ±2。
+      air_date 校验（±1），季接口拿不到时不用剧集首播年硬卡（老剧新一季
+      首播年差得远，如大师 2022 首播、第四季 2026），靠标题+国家+类型打分兜底。
     - 横图不再强制：只要海报，没有横图的条目也保留（模块用海报兜底首张 16:9 卡）。
-    - 同名防串：豆瓣带 动画/纪录片 时 TMDB 必须带对应类型（雪中悍刀行
-      动画版不能串到电视剧版）；多个同名候选时按标题精确度、年份、类型
-      重合度打分取最高分，不再取第一个通过的。
+    - 同名防串：短标题不能只靠包含匹配（“大师”不能匹配“我不是大师”，
+      短的至少 4 字才算子串匹配）；豆瓣带 动画/纪录片 时 TMDB 必须带
+      对应类型（雪中悍刀行动画版不能串到电视剧版）；国家必须一致
+      （豆瓣地区 希腊 -> TMDB origin_country GR，中国剧 CN 不能匹配到希腊剧）；
+      多个同名候选时按标题精确度、年份、类型重合度、国家打分取最高分，
+      最高分 < 4 时宁可不要，不硬匹配。
     - 标题带副标题时（如“哈利·波特与魔法石”），全名搜不到就用截短名
       （“哈利·波特”）再搜一次。
     - 季条目输出标题保留豆瓣原标题（如“匹兹堡医护前线 第三季”），
