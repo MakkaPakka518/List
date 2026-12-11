@@ -278,6 +278,34 @@ async def fetch_coming_soon(session):
     return items
 
 
+# TMDB 手动纠正：豆瓣 ID -> TMDB ID。
+# 用于标题完全对不上的硬案子（如“大师 第四季”是希腊剧 Maestro in Blue，
+# TMDB 中文名叫“蓝色音乐节”，标题搜不到，只能人工指定）。
+# 发现新的错配时，在这里加一行：豆瓣 ID 从 coming_soon 条目的 id 取，
+# TMDB ID 从 themoviedb.org/tv/<id>-<slug> 的链接里取。
+TMDB_OVERRIDES = {
+    "38197255": 209504,  # 大师 第四季 -> Maestro in Blue（蓝色音乐节）
+}
+
+
+async def fetch_tmdb_by_id(session, tmdb_id, headers):
+    """按 TMDB ID 直接取剧集详情（手动纠正用），返回详情字典；失败 -> None。"""
+    url = f"https://api.themoviedb.org/3/tv/{tmdb_id}"
+    params = {"language": "zh-CN"}
+    if TMDB_API_KEY.startswith("eyJ"):
+        headers = dict(headers)
+        headers["Authorization"] = f"Bearer {TMDB_API_KEY}"
+    else:
+        params["api_key"] = TMDB_API_KEY
+    try:
+        async with session.get(url, params=params, headers=headers) as resp:
+            if resp.status != 200:
+                return None
+            return await resp.json()
+    except Exception:
+        return None
+
+
 async def fetch_tmdb_season_air_date(session, tmdb_id, season, headers):
     """取 TMDB 某季的 air_date（如 "2026-01-09"）；季不存在或无日期 -> None。"""
     url = f"https://api.themoviedb.org/3/tv/{tmdb_id}/season/{season}"
@@ -432,12 +460,41 @@ async def fetch_tmdb_detail(session, item, cache):
       最高分 < 4 时宁可不要，不硬匹配。
     - 标题带副标题时（如“哈利·波特与魔法石”），全名搜不到就用截短名
       （“哈利·波特”）再搜一次。
+    - 标题完全对不上的硬案子走 TMDB_OVERRIDES 人工指定（如“大师 第四季”
+      是希腊剧 Maestro in Blue，TMDB 中文名叫“蓝色音乐节”，标题搜不到）。
     - 季条目输出标题保留豆瓣原标题（如“匹兹堡医护前线 第三季”），
       TMDB 只提供剧集本体信息。
     """
     raw_title = item.get("title", "").strip()
     db_title = clean_douban_title(raw_title)
     season = extract_season(raw_title)
+
+    headers = {"accept": "application/json"}
+    douban_id = str(item.get("id") or "")
+    # 手动纠正优先：豆瓣 ID 在 TMDB_OVERRIDES 里时，直接按 TMDB ID 取详情，
+    # 不走标题搜索（标题完全对不上的硬案子只能人工指定）。
+    if douban_id in TMDB_OVERRIDES:
+        detail = await fetch_tmdb_by_id(session, TMDB_OVERRIDES[douban_id], headers)
+        if detail and detail.get("poster_path"):
+            genre_ids = [g.get("id") for g in detail.get("genres", []) if g.get("id")]
+            genre_names = ",".join([GENRE_MAP.get(gid) for gid in genre_ids if GENRE_MAP.get(gid)])
+            info = {
+                "id": str(detail.get("id")),
+                "type": "tmdb",
+                "title": raw_title if season is not None else detail.get("name"),
+                "description": detail.get("overview"),
+                "rating": detail.get("vote_average") or 0,
+                "releaseDate": detail.get("first_air_date"),
+                "posterPath": detail.get("poster_path"),
+                "mediaType": "tv",
+                "genreTitle": genre_names,
+                "doubanId": douban_id,
+            }
+            if detail.get("backdrop_path"):
+                info["backdropPath"] = detail.get("backdrop_path")
+            return info
+        return None
+
     # 播出年：优先用 pubdate 的年份（就是上线那年），再用 year 字段、card_subtitle
     pub = parse_pubdate(item.get("pubdate"))
     db_year = str(pub.year) if pub else None
@@ -453,7 +510,6 @@ async def fetch_tmdb_detail(session, item, cache):
     if cache_key in cache:
         return cache[cache_key]
 
-    headers = {"accept": "application/json"}
     douban_genres = item.get("genres") or []
     for query in search_queries(db_title):
         info = await _search_tmdb_candidates(
