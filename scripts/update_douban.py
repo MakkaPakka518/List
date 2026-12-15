@@ -70,22 +70,69 @@ def tmdb_episode_text(detail, today):
     return f"更新至{episode}{unit}"
 
 
+_EP_TEXT_RE = re.compile(r"(更新至|更至|全|共)?第?(0*[1-9]\d*)(集|期)?")
+
+
+def parse_episode_text(text):
+    """把「更新至13集」「全24集」「24集全」「共26集」解析成 (kind, num, unit)。
+
+    kind：updating 连载中 / full 已完结 / total 只是总集数（豆瓣「共N集」）。
+    解析不了返回 None。
+    """
+    compact = re.sub(r"\s+", "", text or "")
+    if not compact:
+        return None
+    compact = re.sub(r"^(\d+)(集|期)全$", r"全\1\2", compact)
+    match = _EP_TEXT_RE.fullmatch(compact)
+    if not match:
+        return None
+    kind = {"更至": "updating", "更新至": "updating",
+            "全": "full", "共": "total"}.get(match.group(1) or "", "updating")
+    return kind, int(match.group(2)), match.group(3)
+
+
+def render_episode_text(kind, number, unit):
+    prefix = {"full": "全", "total": "共"}.get(kind, "更新至")
+    return "%s%d%s" % (prefix, number, unit or "集")
+
+
+def pick_episode_text(tmdb_text, douban_text):
+    """TMDB 与豆瓣比集数，取数字大的那边——国产剧常加更、提前更，总有一方滞后。
+
+    - 分季剧 TMDB 给的是 SxxEyy，豆瓣只有数字，只在「更新至」时比本季集号，总集数不参与；
+    - 豆瓣「全N集」算完结信号，但 TMDB 已播集比它还多时（加更超出备案集数）听 TMDB；
+    - 豆瓣「共N集」只是总集数，不能当已播集，TMDB 有数就听 TMDB。
+    """
+    douban = parse_episode_text(douban_text)
+    if not douban:
+        return tmdb_text
+    season = re.fullmatch(r"S(\d+)E(\d+)", tmdb_text or "")
+    if season:
+        current = int(season.group(2))
+        if douban[0] == "updating" and douban[1] > current:
+            return "S%02dE%02d" % (int(season.group(1)), douban[1])
+        return tmdb_text
+    tmdb = parse_episode_text(tmdb_text)
+    if not tmdb:
+        return render_episode_text(douban[0], douban[1], douban[2])
+    if douban[0] == "total":
+        return tmdb_text
+    if douban[1] > tmdb[1]:
+        return render_episode_text(douban[0], douban[1], douban[2] or tmdb[2])
+    if douban[1] == tmdb[1] and douban[0] == "full":
+        return render_episode_text(douban[0], douban[1], douban[2] or tmdb[2])
+    return render_episode_text(tmdb[0], tmdb[1], tmdb[2] or douban[2])
+
+
 def with_douban_fields(info, item):
     # 同一 TMDB 剧可能对应不同豆瓣季条目，评分和集数都不写回 TMDB 缓存。
     rating = item.get("rating") or {}
     score = rating.get("value") if isinstance(rating, dict) else None
     rated = type(score) in (float, int) and 0 < score <= 10 and rating.get("count") != 0
     info = {**info, "doubanRating": score if rated else "暂无评分"}
-    fallback = info.get("episodeText", "")
-    if fallback.startswith("S"):
-        return info
-    text = re.sub(r"\s+", "", item.get("episodes_info") or "")
-    text = re.sub(r"^(\d+)(集|期)全$", r"全\1\2", text)
-    match = re.fullmatch(r"(更新至|更至|全|共)第?(0*[1-9]\d*)(集|期)", text)
-    if not match or (match[1] == "共" and fallback):
-        return info
-    prefix = "更新至" if match[1] == "更至" else match[1]
-    info["episodeText"] = f"{prefix}{match[2]}{match[3]}"
+    merged = pick_episode_text(info.get("episodeText", ""), item.get("episodes_info") or "")
+    if merged:
+        info["episodeText"] = merged
     return info
 
 async def fetch_douban_list(session, region):

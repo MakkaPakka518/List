@@ -19,6 +19,25 @@ class AiringTests(unittest.TestCase):
         self.assertEqual(db.tmdb_episode_text(dict(single, status="Ended", number_of_episodes=4, next_episode_to_air=None), today), "全4期")
         self.assertEqual(db.with_douban_fields({"episodeText":"S02E04"}, {"episodes_info":"共10集"})["episodeText"], "S02E04")
 
+    def test_tmdb_and_douban_take_the_newer_episode(self):
+        # 豆瓣滞后（加更/提前更/抓取早于更新）时不能把 TMDB 的更前进度覆盖掉
+        cases = [
+            ("更新至13集", "更新至10集", "更新至13集"),   # 豆瓣慢
+            ("更新至10集", "更新至13集", "更新至13集"),   # TMDB 慢
+            ("全12集", "更新至9集", "全12集"),            # 豆瓣说全，豆瓣数字更小
+            ("全12集", "更新至13集", "更新至13集"),       # 加更超出备案集数
+            ("更新至16集", "24集全", "全24集"),           # 豆瓣标完结
+            ("更新至7期", "更新至9期", "更新至9期"),      # 综艺单位保持“期”
+            ("", "更新至13集", "更新至13集"),             # TMDB 播出日未到
+            ("", "共26集", "共26集"),                    # 只有总集数
+            ("S02E04", "更新至9集", "S02E09"),           # 分季剧同步本季集号
+            ("S02E04", "全24集", "S02E04"),              # 总集数不影响分季集号
+        ]
+        for tmdb_text, douban_info, expected in cases:
+            with self.subTest(tmdb=tmdb_text, douban=douban_info):
+                got = db.with_douban_fields({"episodeText": tmdb_text}, {"episodes_info": douban_info})
+                self.assertEqual(got["episodeText"], expected)
+
     def test_douban_rating_is_distinct_from_tmdb_even_without_episode_info(self):
         base = {"rating":7.1, "episodeText":"S02E04"}
         for value, expected in [({"value":8.6,"count":59833},8.6), ({"value":0,"count":0},"暂无评分"), (None,"暂无评分"), ({},"暂无评分")]:
