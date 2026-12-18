@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "AniGamer",
   "sourceUrl": "https://ani.gamer.com.tw/animeList.php",
-  "updatedAt": "2026-12-17T04:01:36+00:00",
+  "updatedAt": "2026-12-18T03:22:47+00:00",
   "lists": {
     "monthly": {
       "1": [
@@ -1077,19 +1077,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114200",
-          "sourceTitle": "螢火蟲的出嫁",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 320909,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114203",
           "sourceTitle": "朱色假面",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 295420,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114200",
+          "sourceTitle": "螢火蟲的出嫁",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 320909,
           "mediaType": "tv"
         },
         {
@@ -1233,19 +1233,19 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114216",
-          "sourceTitle": "來自遠方",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 329096,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114209",
           "sourceTitle": "學生會也有洞！",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 283938,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114216",
+          "sourceTitle": "來自遠方",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 329096,
           "mediaType": "tv"
         },
         {
@@ -1289,14 +1289,6 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114211",
-          "sourceTitle": "大叔喜歡可愛小玩意",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 330505,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114208",
           "sourceTitle": "魔法★探險家",
           "year": "2026",
@@ -1321,11 +1313,11 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114201",
-          "sourceTitle": "KERORO 軍曹☆",
+          "sn": "114211",
+          "sourceTitle": "大叔喜歡可愛小玩意",
           "year": "2026",
           "mediaHint": "",
-          "tmdbId": 308977,
+          "tmdbId": 330505,
           "mediaType": "tv"
         },
         {
@@ -1337,19 +1329,27 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114206",
-          "sourceTitle": "黑色五葉草 Season 2",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 73223,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114204",
           "sourceTitle": "The Anime「幻想水滸傳」",
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 285710,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114201",
+          "sourceTitle": "KERORO 軍曹☆",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 308977,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114206",
+          "sourceTitle": "黑色五葉草 Season 2",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 73223,
           "mediaType": "tv"
         },
         {
