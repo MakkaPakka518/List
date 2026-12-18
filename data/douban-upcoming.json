@@ -1,68 +1,8 @@
 {
-  "last_updated": "2026-12-17 16:06:28",
+  "last_updated": "2026-12-18 15:48:20",
   "total": 64,
   "window_days": 90,
   "items": [
-    {
-      "id": "279405",
-      "type": "tmdb",
-      "title": "心诉",
-      "description": "冷静理智的检察官徐如林在一次庭审中重逢了昔日徒弟罗迅，已经身为律师的罗迅与师父针锋相对，成了一对知己知彼的敌手。三年前因一桩旧案，罗迅离开检察院。她再次归来带着一个清晰的目标：打败徐如林。而徐如林坦然接招，二人屡屡交手。随着再遇与对垒，罗迅逐渐意识到徐如林的良苦用心，二人对峙的尖刺被软化，误会逐渐消融。徐如林看到了罗迅的成长，也被她的光芒温暖，二人互相治愈，彼此改变，在不同的阵营里，共同守护了内心的正义。",
-      "rating": 9.0,
-      "releaseDate": "2026-12-18",
-      "posterPath": "/kIycQ3TvJkdmOgj6ETm3UzV2vX2.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情,悬疑",
-      "doubanId": "36883926",
-      "backdropPath": "/np5szXztjyINyGljWbOnNNM3RnJ.jpg",
-      "platform": "爱奇艺",
-      "region": "中国大陆",
-      "wishCount": 2993
-    },
-    {
-      "id": "236356",
-      "type": "tmdb",
-      "title": "家族计划 第二季",
-      "description": "讲述为了生存而伪装成家人的特殊能力者们，面对威胁他们的穷凶极恶的犯罪分子，用与众不同的方式将其消灭的故事。",
-      "rating": 8.0,
-      "releaseDate": "2026-12-18",
-      "posterPath": "/2GF9UEacvbV9dFNgOpFNTksrLyO.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情,犯罪,喜剧,悬疑",
-      "doubanId": "37855767",
-      "backdropPath": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
-      "region": "韩国",
-      "wishCount": 1205
-    },
-    {
-      "id": "305520",
-      "type": "tmdb",
-      "title": "Living the Dream",
-      "description": "",
-      "releaseDate": "2026-12-18",
-      "posterPath": "/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
-      "mediaType": "tv",
-      "genreTitle": "动画,喜剧",
-      "doubanId": "37835961",
-      "backdropPath": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
-      "region": "英国",
-      "wishCount": 20
-    },
-    {
-      "id": "209504",
-      "type": "tmdb",
-      "title": "大师 第四季",
-      "description": "一名音乐家来到风景优美的小岛组织一场音乐节。在那里，他开始了一段始料未及的恋情，并发现自己深陷于他人的纠葛之中。",
-      "rating": 6.6,
-      "releaseDate": "2026-12-18",
-      "posterPath": "/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情,犯罪",
-      "doubanId": "38197255",
-      "backdropPath": "/lMIIAqdNUOiyIDlqs8p9H3SHj0G.jpg",
-      "region": "希腊",
-      "wishCount": 14
-    },
     {
       "id": "345798",
       "type": "tmdb",
@@ -75,7 +15,7 @@
       "doubanId": "38446259",
       "platform": "爱奇艺",
       "region": "中国大陆",
-      "wishCount": 24
+      "wishCount": 40
     },
     {
       "id": "273866",
@@ -90,7 +30,7 @@
       "doubanId": "38529607",
       "backdropPath": "/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
       "region": "英国",
-      "wishCount": 113
+      "wishCount": 119
     },
     {
       "id": "342307",
@@ -104,7 +44,7 @@
       "doubanId": "38682228",
       "backdropPath": "/oF9dZ92jrhgXXOOVPWMv3afaADq.jpg",
       "region": "日本",
-      "wishCount": 91
+      "wishCount": 92
     },
     {
       "id": "136342",
@@ -122,6 +62,20 @@
       "wishCount": 67
     },
     {
+      "id": "294484",
+      "type": "tmdb",
+      "title": "明日乐园",
+      "description": "",
+      "releaseDate": "2026-12-24",
+      "posterPath": "/qfM24RlTzPEbnmCI7NULnEx4rj.jpg",
+      "mediaType": "tv",
+      "genreTitle": "科幻奇幻",
+      "doubanId": "36449422",
+      "platform": "腾讯视频",
+      "region": "中国大陆",
+      "wishCount": 3783
+    },
+    {
       "id": "82596",
       "type": "tmdb",
       "title": "艾米丽在巴黎 第六季",
@@ -134,21 +88,49 @@
       "doubanId": "38188333",
       "backdropPath": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "region": "美国",
-      "wishCount": 1994
+      "wishCount": 2022
+    },
+    {
+      "id": "345315",
+      "type": "tmdb",
+      "title": "最爱你的那十年",
+      "description": "高中时，蒋文旭在课桌下偷偷牵起贺知书的手，说这辈子只疼他一个。十年后，贺知书病得连站都站不稳，打电话求他回家，他却忙着哄另一个人。直到贺知书真的搬走，蒋文旭才开始满城找他。那个曾经连一句重话都舍不得对他说的人，这次连见他一面都不肯。曾经那么相爱的两个人，怎么走到了这一步？十年深情等来的是心碎后悔？还是完美结局？ ⠀",
+      "releaseDate": "2026-12-24",
+      "posterPath": "/2FRZ3wLbYaKz1pVrLrWOMWOFQ0k.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "doubanId": "38365211",
+      "backdropPath": "/vDCAfp6wpIY7NO2nati7dY7uxcZ.jpg",
+      "region": "中国大陆",
+      "wishCount": 45
+    },
+    {
+      "id": "324975",
+      "type": "tmdb",
+      "title": "归途",
+      "description": "陆枫为保护养兄盛珉鸥过失杀人入狱十年，出狱后仍执着追寻对方，两人在法律行业背景下通过多起诉讼案件逐渐揭开过往心结。盛珉鸥作为高智商律师具有反社会人格特质，通过密室改造、信件收藏等细节展现其强烈占有欲，与陆枫阳光深情的性格形成鲜明对比。作品以救赎为主线，穿插沈小石继父家暴案、罗峥云胁迫自杀案等支线情节，最终揭示双向守护的情感内核。",
+      "releaseDate": "2026-12-24",
+      "posterPath": "/p08YEiyBBokQkZQCuM5Tnhq00gj.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "doubanId": "38507452",
+      "backdropPath": "/eabApHXjjM5mTIU8WTYlVYjXrAD.jpg",
+      "region": "中国大陆",
+      "wishCount": 36
     },
     {
       "id": "224377",
       "type": "tmdb",
-      "title": "哈利·波特",
+      "title": "哈利·波特与魔法石",
       "description": "少年哈利·波特进入霍格沃茨魔法学校，在魔法世界结识伙伴、学习魔法，并逐渐发现自己的身世与黑魔王伏地魔之间的联系。随着成长，他与朋友们共同面对接连而来的危险与挑战。",
       "releaseDate": "2026-12-25",
-      "posterPath": "/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
+      "posterPath": "/6Ixg1QyETrUV1uabfbRngHdtzDH.jpg",
       "mediaType": "tv",
       "genreTitle": "科幻奇幻,动作冒险",
       "doubanId": "36343738",
       "backdropPath": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
       "region": "美国",
-      "wishCount": 34550
+      "wishCount": 35069
     },
     {
       "id": "302986",
@@ -162,7 +144,7 @@
       "doubanId": "37417403",
       "backdropPath": "/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
       "region": "韩国",
-      "wishCount": 819
+      "wishCount": 840
     },
     {
       "id": "321207",
@@ -176,7 +158,7 @@
       "doubanId": "38397064",
       "backdropPath": "/j61YmW4JY2EtZXMTb5yVPWKedTp.jpg",
       "region": "美国",
-      "wishCount": 45
+      "wishCount": 46
     },
     {
       "id": "341099",
@@ -190,7 +172,7 @@
       "doubanId": "39033860",
       "backdropPath": "/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
       "region": "日本",
-      "wishCount": 587
+      "wishCount": 617
     },
     {
       "id": "337989",
@@ -204,14 +186,14 @@
       "doubanId": "36876914",
       "platform": "爱奇艺",
       "region": "中国大陆",
-      "wishCount": 394
+      "wishCount": 397
     },
     {
       "id": "224021",
       "type": "tmdb",
       "title": "奥勒谋杀案 第2季",
       "description": "斯德哥尔摩警察汉娜遭停职，身边的伴侣也离他而去，她只好搬到姐姐位于奥勒的小屋散散心。圣露西亚节当晚，一名年轻女子在冰天雪地之中失踪了，汉娜忍不住开始调查此案，而当地警察丹尼尔因为家庭问题和警力不足，也不得不接受汉娜的帮助。但问题是，他们能够彼此信任吗？",
-      "rating": 6.632,
+      "rating": 6.6,
       "releaseDate": "2026-12-27",
       "posterPath": "/dfePY5GqjIiOTat71aW5HQBMZsU.jpg",
       "mediaType": "tv",
@@ -219,7 +201,7 @@
       "doubanId": "38207984",
       "backdropPath": "/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
       "region": "瑞典",
-      "wishCount": 50
+      "wishCount": 51
     },
     {
       "id": "322407",
@@ -227,13 +209,13 @@
       "title": "朴汉浩的助理",
       "description": "孤儿灿率是出了名的疯子。他与同为被排挤者的边缘人汉浩变得亲近，第一次交到了同龄朋友。灿率虽然对汉浩说会一直陪在身边，但因某个事件而下落不明。汉浩对没有遵守约定便消失的灿率感到极其愤怒，并开始磨刀霍霍准备复仇……",
       "releaseDate": "2026-12-30",
-      "posterPath": "/6K53YvpeCWmgZlPy9a8uMLdjWuN.jpg",
+      "posterPath": "/ir4LMtj53zqIDsQx0a9ZmQlChBH.jpg",
       "mediaType": "tv",
       "genreTitle": "剧情",
       "doubanId": "38481992",
       "backdropPath": "/8otUsgxz2NYdGLzw1F2z7Plo7WJ.jpg",
       "region": "韩国",
-      "wishCount": 39
+      "wishCount": 47
     },
     {
       "id": "219053",
@@ -251,33 +233,19 @@
       "wishCount": 7
     },
     {
-      "id": "277010",
-      "type": "tmdb",
-      "title": "银色约会 第2季",
-      "description": "六位婴儿潮时期出生的人士在成年子女、亲密朋友和著名关系专家的帮助下，重新获得了追求爱情的机会。在哈佛大学受训过的行为科学家洛根·尤里的指导下，他们将踏入一个全新的约会世界，探索其中的不同规则和网络礼仪（例如，茄子表情符号的真正含义可能与他们认为的不一样）。无论是离婚、丧偶还是长期单身，他们最终不仅与家人和潜在伴侣建立了更深的联系，也与自己产生了更加深刻的联系。",
-      "rating": 5.5,
-      "releaseDate": "2026-12-30",
-      "posterPath": "/9wHrltQGEqaKObKTX5FfOMYzoIJ.jpg",
-      "mediaType": "tv",
-      "genreTitle": "真人秀",
-      "doubanId": "39137235",
-      "backdropPath": "/nLQoCEOjGtKDzFmoS25auHUACSl.jpg",
-      "region": "美国"
-    },
-    {
       "id": "63913",
       "type": "tmdb",
       "title": "福斯特医生 第三季",
       "description": "在别人眼中，Foster医生有着令人羡慕的一切，工作受人尊敬，家庭幸福和睦，夫妻恩爱甜蜜，孩子乖巧听话。其实她自己也一直这样认为，直到有一天，一支唇膏，一根金发的出现，让她开始怀疑眼前的一切。为了查清楚丈夫是否真的出轨，她甚至利用病人帮她跟踪丈夫，结果却发现事情的真相，完全在她的预料之外。",
-      "rating": 7.006,
+      "rating": 7.0,
       "releaseDate": "2027-01-01",
       "posterPath": "/gJiaterDM3tZ2yioR24RzJpLhzD.jpg",
       "mediaType": "tv",
       "genreTitle": "剧情",
       "doubanId": "37854684",
-      "backdropPath": "/6D7xmI8NJJMJKCsN1wH5oQdP64w.jpg",
+      "backdropPath": "/xlTMX5GMqe2LIPbUwKJ5dHFhVyv.jpg",
       "region": "英国",
-      "wishCount": 221
+      "wishCount": 229
     },
     {
       "id": "243200",
@@ -295,21 +263,6 @@
       "wishCount": 11
     },
     {
-      "id": "286867",
-      "type": "tmdb",
-      "title": "欲罢不能：意大利篇 第二季",
-      "description": "一群性感火辣的意大利单身男女抵达天堂般的胜地，迫不及待的想要在派对上相互认识。然而想要赢得10万欧元大奖，他们就必须他们的最爱之事——性爱。",
-      "rating": 7.2,
-      "releaseDate": "2027-01-01",
-      "posterPath": "/u82HEio5jqgFapZ97tzw76ZPwpQ.jpg",
-      "mediaType": "tv",
-      "genreTitle": "真人秀",
-      "doubanId": "38397148",
-      "backdropPath": "/5M3WnHcPHYN3BrLO9ay9VMeKWT2.jpg",
-      "region": "意大利",
-      "wishCount": 7
-    },
-    {
       "id": "284029",
       "type": "tmdb",
       "title": "猫与龙 第二季",
@@ -322,28 +275,14 @@
       "doubanId": "38905202",
       "backdropPath": "/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
       "region": "日本网络",
-      "wishCount": 112
-    },
-    {
-      "id": "14784",
-      "type": "tmdb",
-      "title": "谁是内鬼 第二十七季",
-      "description": "　　十个候选人必须完成任务才能挣钱。然而，其中一个成员是内鬼。内鬼的目标是使任务失败，并保持尽可能低的收入。其他候选人不知道内鬼是谁，需要揭开他们的面纱。在每一集的结尾，候选人都要做一个关于内鬼身份的多项选择题测试。给出最少正确答案的人被“处决”，必须离开。这个过程一直持续到只剩下两个参赛者和内鬼。胜利者是在最后的测试中答案最正确的人，他们得到了在游戏的前几个阶段赚来的所有钱。",
-      "rating": 7.9,
-      "releaseDate": "2027-01-02",
-      "posterPath": "/fkEsscRSAWuaYi8ijbTiceGbVTz.jpg",
-      "mediaType": "tv",
-      "genreTitle": "悬疑,真人秀",
-      "doubanId": "39143754",
-      "backdropPath": "/kn70aNdWJ4lTZeNFXC1XbWS279K.jpg",
-      "region": "荷兰"
+      "wishCount": 117
     },
     {
       "id": "62505",
       "type": "tmdb",
       "title": "不可遗忘 第七季",
       "description": "　　ITV触屏悬疑犯罪题材，在一处建筑工地上发现一具39年前的男尸，警方不遗余力的追查，死者的身份到底是什么，又是谁造成了他的死亡...牵扯出所有人的肮脏过往，案子和凶手是谁已经不重要了，重要的是故事里面的每一个人。",
-      "rating": 7.526,
+      "rating": 7.5,
       "releaseDate": "2027-01-03",
       "posterPath": "/iPmvcL7WU98bAJiSQl6EmYk4Q3Z.jpg",
       "mediaType": "tv",
@@ -351,7 +290,7 @@
       "doubanId": "37252239",
       "backdropPath": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
       "region": "英国",
-      "wishCount": 282
+      "wishCount": 283
     },
     {
       "id": "249929",
@@ -366,35 +305,7 @@
       "doubanId": "38455153",
       "backdropPath": "/saZO2rpfslniaiS6vKqS1VDx67H.jpg",
       "region": "日本",
-      "wishCount": 186
-    },
-    {
-      "id": "326902",
-      "type": "tmdb",
-      "title": "乡村恋曲",
-      "description": "以韩国传统市场为背景，讲述一群各自带著伤痛的人们相遇后，逐渐成为比家人更像家人的存在。只为生存和金钱向前冲的现实主义债权催收律师，在与市场居民相处的过程中，重新体会爱情、家庭与人情的真正意义",
-      "releaseDate": "2027-01-04",
-      "posterPath": "/bj1k5KK6xZPkrNTAyFYy9RV5Cly.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "doubanId": "38424568",
-      "backdropPath": "/sLCC6r2zPcHZNFMfS0uQhWTSa2T.jpg",
-      "region": "韩国",
-      "wishCount": 55
-    },
-    {
-      "id": "345300",
-      "type": "tmdb",
-      "title": "一周七天都想爱",
-      "description": "上班族如月葵是一个希望能与恋人每天都甜蜜黏在一起的“求爱过度男子”，但每次都因为沉重的爱意导致恋爱无法长久。某天夜晚，失恋买醉的葵在居酒屋醉倒，误将服务员——年下大学生黑濑伊织当成了社交软件上的约会对象并主动搭讪。翌日清晨，记忆全失的葵在酒店醒来，发现伊织就躺在自己身边。令人意外的是，面对葵沉重的爱情观，伊织竟然毫不介意，反而直言“就算是每周十次我也完全可以”。性格截然相反、在恋爱关键时刻总是笨拙空回的两个人，就此展开了一场吵吵闹闹、既甜蜜又有些刺激的轻快爱情故事。",
-      "releaseDate": "2027-01-04",
-      "posterPath": "/pu9p8CTYQWY2gSfZfohEELyh4uq.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情,喜剧",
-      "doubanId": "39131044",
-      "backdropPath": "/wU3IZwOGUDnlSL0XPADjfcBCNYD.jpg",
-      "region": "日本",
-      "wishCount": 26
+      "wishCount": 187
     },
     {
       "id": "226637",
@@ -409,7 +320,7 @@
       "doubanId": "38194066",
       "backdropPath": "/yVP12H81dwaay5B7GVqgO893q2c.jpg",
       "region": "美国",
-      "wishCount": 432
+      "wishCount": 436
     },
     {
       "id": "258994",
@@ -439,7 +350,7 @@
       "doubanId": "38540212",
       "backdropPath": "/edyP3Y3j5M1aponwAtDEUtTlPIA.jpg",
       "region": "日本",
-      "wishCount": 99
+      "wishCount": 102
     },
     {
       "id": "248334",
@@ -453,7 +364,7 @@
       "doubanId": "35588193",
       "backdropPath": "/f2rsjNgROcPp5OxH0WecRQeBdAJ.jpg",
       "region": "韩国",
-      "wishCount": 8028
+      "wishCount": 8207
     },
     {
       "id": "248172",
@@ -467,14 +378,14 @@
       "doubanId": "36803560",
       "backdropPath": "/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
       "region": "美国",
-      "wishCount": 391
+      "wishCount": 395
     },
     {
       "id": "79744",
       "type": "tmdb",
       "title": "菜鸟老警 第九季",
       "description": "　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lucy Chen，将会与John有感情发展。Afton Williamson饰演刚被提升为训练警官的Talia Bishop，第一个被指派给她训练的就是菜鸟John﹑ Eric Winter饰演咄咄逼人的训练警官Tim Bradford﹑Richard T. Jones饰演警长Wade Grey，身为警局监管警官的他与John成了死对头。Titus Makin饰演热心的菜鸟Jackson West警官，他父亲是洛杉矶警局的高层指挥官。Alyssa Diaz饰演希望当上警探的训练警官Angela，不过当Jackson West被指派给她时倒成了麻烦，因为他的父亲可是对警局有发言权。Mercedes Mason饰演警监Zoe Andersen，主角那自信无礼的指挥警官。",
-      "rating": 8.527,
+      "rating": 8.528,
       "releaseDate": "2027-01-06",
       "posterPath": "/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
       "mediaType": "tv",
@@ -482,7 +393,7 @@
       "doubanId": "38424172",
       "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
       "region": "美国",
-      "wishCount": 366
+      "wishCount": 368
     },
     {
       "id": "298802",
@@ -496,7 +407,7 @@
       "doubanId": "37415254",
       "backdropPath": "/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg",
       "region": "日本",
-      "wishCount": 218
+      "wishCount": 220
     },
     {
       "id": "84910",
@@ -526,7 +437,7 @@
       "doubanId": "37916271",
       "backdropPath": "/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
       "region": "美国",
-      "wishCount": 5265
+      "wishCount": 5303
     },
     {
       "id": "309176",
@@ -540,7 +451,7 @@
       "doubanId": "37937547",
       "backdropPath": "/dRP8mPVZry3O0j9gbL3jKAQ8LSW.jpg",
       "region": "日本",
-      "wishCount": 295
+      "wishCount": 296
     },
     {
       "id": "314118",
@@ -554,7 +465,7 @@
       "doubanId": "37657594",
       "backdropPath": "/5PQEUR5psYSVXzjV0dS2540qW1A.jpg",
       "region": "日本",
-      "wishCount": 122
+      "wishCount": 124
     },
     {
       "id": "310295",
@@ -582,7 +493,7 @@
       "doubanId": "36961733",
       "backdropPath": "/wiqUaRlc41P4cAU9p8gFLssBpK5.jpg",
       "region": "日本",
-      "wishCount": 730
+      "wishCount": 739
     },
     {
       "id": "8514",
@@ -612,7 +523,7 @@
       "doubanId": "38406821",
       "backdropPath": "/hbPUaAY6YQOmqMdwd5qm6JavqGk.jpg",
       "region": "日本",
-      "wishCount": 348
+      "wishCount": 351
     },
     {
       "id": "342820",
@@ -626,7 +537,7 @@
       "doubanId": "38372024",
       "backdropPath": "/50jbF2W5nLfB4EXJWLX7MXnwrkn.jpg",
       "region": "日本",
-      "wishCount": 132
+      "wishCount": 135
     },
     {
       "id": "254017",
@@ -641,7 +552,7 @@
       "doubanId": "37645145",
       "backdropPath": "/8anbNuU3e5PAvpfa8r26aZG7ubP.jpg",
       "region": "日本",
-      "wishCount": 118
+      "wishCount": 120
     },
     {
       "id": "56559",
@@ -671,14 +582,14 @@
       "doubanId": "36615137",
       "backdropPath": "/xi5O2Cxmss0pY7QgTBzUvSu9Ugk.jpg",
       "region": "日本",
-      "wishCount": 331
+      "wishCount": 333
     },
     {
       "id": "138503",
       "type": "tmdb",
       "title": "你的好邻居蜘蛛侠 第二季",
       "description": "讲述彼得·帕克成为英雄的历程，这是我们从未见过的一趟旅程，并以忠于这个人物早期漫画根源的风格呈现。",
-      "rating": 7.765,
+      "rating": 7.8,
       "releaseDate": "2027-01-13",
       "posterPath": "/8yozj6ASC9LuLnEspv1rLbgAA0I.jpg",
       "mediaType": "tv",
@@ -686,7 +597,7 @@
       "doubanId": "36016480",
       "backdropPath": "/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
       "region": "美国",
-      "wishCount": 1577
+      "wishCount": 1604
     },
     {
       "id": "229676",
@@ -701,12 +612,12 @@
       "doubanId": "37193304",
       "backdropPath": "/q5OktELm35WgMtnEX9lJI7kGbc1.jpg",
       "region": "日本",
-      "wishCount": 274
+      "wishCount": 277
     },
     {
       "id": "215943",
       "type": "tmdb",
-      "title": "叛徒：美版 第六季",
+      "title": "叛徒：美版 第五季",
       "description": "改编自荷兰原创电视真人秀节目《叛徒》。一群美国选手齐聚一处与世隔绝的庄园，参与一场充满欺骗与猜疑的心理博弈。他们通过团队挑战累积奖金，而隐藏其中的叛徒则暗中淘汰忠诚者，试图瞒过所有人并赢得奖金。忠诚者必须识破叛徒的身份，并在被逐一淘汰前将其驱逐出局。",
       "rating": 6.3,
       "releaseDate": "2027-01-14",
@@ -731,7 +642,7 @@
       "doubanId": "38188305",
       "backdropPath": "/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg",
       "region": "美国",
-      "wishCount": 601
+      "wishCount": 607
     },
     {
       "id": "293611",
@@ -745,7 +656,7 @@
       "doubanId": "37344707",
       "backdropPath": "/9IGSG5YtahQaZlVt3fU06E2muWa.jpg",
       "region": "韩国",
-      "wishCount": 548
+      "wishCount": 564
     },
     {
       "id": "303655",
@@ -759,14 +670,14 @@
       "doubanId": "37770370",
       "backdropPath": "/9pk9Ot4KAmqOZ5QIeA8uBCnrqMp.jpg",
       "region": "韩国",
-      "wishCount": 644
+      "wishCount": 655
     },
     {
       "id": "207332",
       "type": "tmdb",
       "title": "坂本日常 第二季",
       "description": "所有的恶徒都畏惧，所有的杀手都憧憬的“那位男人”，某一天，坠入爱河了！！在便利店打工的葵让坂本一见钟情，于是他竟然果断隐退，放弃了杀手的身份。经历了婚姻与女儿的诞生，如今的坂本在一座宁静的小镇上经营着一家个人商店，然而，他已经胖得完全没有了昔日的影子……！！为了守护深爱的家人和这份平静的日常，昔日的传奇杀手，将迎战接踵而至的刺客！日常×非日常交织而成的新派动作故事，正式拉开帷幕！！",
-      "rating": 8.017,
+      "rating": 8.0,
       "releaseDate": "2027-01-18",
       "posterPath": "/1NyU5jsBDP3qraRs9Mwzw6zZQ09.jpg",
       "mediaType": "tv",
@@ -774,7 +685,7 @@
       "doubanId": "38043235",
       "backdropPath": "/blSthAPRbEOJBowdxppeQqNPRh9.jpg",
       "region": "日本",
-      "wishCount": 754
+      "wishCount": 759
     },
     {
       "id": "341810",
@@ -788,14 +699,14 @@
       "doubanId": "39054782",
       "backdropPath": "/hvlzIzKSYQctmITT2HhCy8GaqYK.jpg",
       "region": "日本",
-      "wishCount": 172
+      "wishCount": 185
     },
     {
       "id": "274479",
       "type": "tmdb",
       "title": "探长林尼 第二季",
       "description": "剧情围绕英国侦探托马斯·林利警官及其搭档芭芭拉·哈弗斯警官展开，他们在解决与社会问题交织的犯罪案件的过程中合作。作为第八代阿舍顿伯爵，林利出身于英国王室之外的最高贵族阶层，而哈弗斯则是一位敏锐的女性，没有显赫的家世。他们的社会地位差异常常带来有趣的对话和不同的视角，从而探讨阶级与性别的主题。",
-      "rating": 5.8,
+      "rating": 5.824,
       "releaseDate": "2027-01-19",
       "posterPath": "/nBwCKjg3CNonSWMmE7VghNc4qBm.jpg",
       "mediaType": "tv",
@@ -810,7 +721,7 @@
       "type": "tmdb",
       "title": "金妮与乔治娅 第四季",
       "description": "　　为了寻找新的开始，自由奔放的乔治娅和她的两个孩子金妮和奥斯丁搬到北方，却发现通向新生活的道路充满曲折。",
-      "rating": 8.0,
+      "rating": 8.011,
       "releaseDate": "2027-01-21",
       "posterPath": "/vOwunzW4dx3n0J5mH40n9jTRSwY.jpg",
       "mediaType": "tv",
@@ -818,7 +729,7 @@
       "doubanId": "36410616",
       "backdropPath": "/lPmUu3xkoksz3xsa1feIUoOBZrg.jpg",
       "region": "美国",
-      "wishCount": 1416
+      "wishCount": 1417
     },
     {
       "id": "226174",
@@ -847,7 +758,7 @@
       "doubanId": "36788144",
       "backdropPath": "/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
       "region": "美国",
-      "wishCount": 5810
+      "wishCount": 5878
     },
     {
       "id": "228878",
@@ -862,7 +773,7 @@
       "doubanId": "37184223",
       "backdropPath": "/4drV6iluttgjZmU1Q0xDqjrBQ1.jpg",
       "region": "美国",
-      "wishCount": 2876
+      "wishCount": 2891
     },
     {
       "id": "344262",
@@ -876,7 +787,7 @@
       "doubanId": "39090421",
       "backdropPath": "/fc3axsX6MKkUVl12Sc3BIDqXtnt.jpg",
       "region": "日本",
-      "wishCount": 95
+      "wishCount": 97
     },
     {
       "id": "157950",
@@ -898,7 +809,7 @@
       "type": "tmdb",
       "title": "血红海岸 第三季",
       "description": "一个凶恶的毒贩试图控制马赛，而这名离经叛道的警长和悍不畏死的小队迎来一名另有目的的新人。",
-      "rating": 7.3,
+      "rating": 7.294,
       "releaseDate": "2027-01-27",
       "posterPath": "/6moL4YlWPQbAoAM70Mr5GpprTUg.jpg",
       "mediaType": "tv",
@@ -909,34 +820,123 @@
       "wishCount": 5
     },
     {
-      "id": "291339",
+      "id": "307534",
       "type": "tmdb",
-      "title": "杀手记忆 第二季",
-      "description": "安杰罗过着双重生活，既是杀手又是顾家男人——这一切原本相安无事，直到他被早发性阿尔茨海默病击中。如今他的两个世界正发生碰撞，将家人置于危险之中。",
-      "rating": 7.807,
-      "releaseDate": "2027-02-01",
-      "posterPath": "/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
+      "title": "放飞吧伯特 第二季",
+      "description": "大大咧咧的父亲以及跟他同样口无遮拦的家人试图融入精英学校的势利圈子，却引发了各种混乱。",
+      "rating": 7.438,
+      "releaseDate": "2027-01-28",
+      "posterPath": "/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
       "mediaType": "tv",
-      "genreTitle": "犯罪,剧情",
-      "doubanId": "38411277",
-      "backdropPath": "/llrSuUkFiR6EjDnh79dq8HEeziF.jpg",
+      "genreTitle": "喜剧",
+      "doubanId": "38384808",
+      "backdropPath": "/utwGNSLV2mjicTPmYPwOCFfdxs1.jpg",
       "region": "美国",
-      "wishCount": 35
+      "wishCount": 4
     },
     {
-      "id": "240932",
+      "id": "241549",
       "type": "tmdb",
-      "title": "百变王牌 第四季",
-      "description": "带有喜剧色彩的悬疑破案程序剧，讲述科尔·埃利斯是一名被降职的水警，他逮捕了一个女骗子麦克斯·米切尔，在被拘留并被关押在警察局期间，米切尔帮助他侦破了另一起案件。两人获得了救赎的机会——埃利斯有机会拿回他的侦探徽章，而米切尔有机会免于牢狱之灾，他们只需要配对并共一起工作。",
-      "rating": 7.03,
+      "title": "小镇杀机 第三季",
+      "description": "改编自已故加拿大作家 LR Wright 所著作品《卡尔·阿尔伯格》系列，讲述了卡尔·阿尔伯格（萨瑟兰饰）搬到一个安静的沿海小镇，以抚慰饱受折磨的心灵的故事。卡尔需要运用所有使他成为世界级侦探的技能来解决谋杀案，这个看似田园诗般的天堂内蕴藏着更多不可告人的秘密。",
+      "rating": 6.703,
       "releaseDate": "2027-02-01",
-      "posterPath": "/lIhkV9LNwViVD2bylPTFQvDD21e.jpg",
+      "posterPath": "/nJ6lhc0GNa3cLlKU8BI0ClZSfUa.jpg",
       "mediaType": "tv",
-      "genreTitle": "剧情,喜剧,悬疑,犯罪",
-      "doubanId": "37344573",
-      "backdropPath": "/iKQm68NeKhrQMV7sbP2Ivmtm1Uk.jpg",
-      "region": "加拿大",
-      "wishCount": 12
+      "genreTitle": "剧情,犯罪",
+      "doubanId": "38454936",
+      "backdropPath": "/5puZfo53LmwAkqOGObg59X3qmC7.jpg",
+      "region": "美国",
+      "wishCount": 7
+    },
+    {
+      "id": "116799",
+      "type": "tmdb",
+      "title": "林肯律师 第五季",
+      "description": "洛杉矶精英辩护律师米奇·哈勒开着他标志性的林肯车，在刑事司法系统穿梭游走：他会不惜一切代价打赢官司。",
+      "rating": 7.7,
+      "releaseDate": "2027-02-11",
+      "posterPath": "/pq7Cx3HzSB1f64Zm3rLHZgZAxmT.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情,犯罪",
+      "doubanId": "37387153",
+      "backdropPath": "/jBFOVEE5sMIyT141YIqIwyU8Y1D.jpg",
+      "region": "美国",
+      "wishCount": 211
+    },
+    {
+      "id": "274395",
+      "type": "tmdb",
+      "title": "The Land",
+      "description": "",
+      "releaseDate": "2027-02-15",
+      "posterPath": "/klcJ21KUgkDFQBQuECYr2FJYR5z.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "doubanId": "37088851",
+      "backdropPath": "/spMj2CBR8ZGIoz83hnSRFu5rYbr.jpg",
+      "region": "美国",
+      "wishCount": 38
+    },
+    {
+      "id": "228721",
+      "type": "tmdb",
+      "title": "Robogobo Season 3",
+      "description": "心地善良的天才儿童达克斯领养五只可爱又亲人的宠物，并把他们打造成萌宠拯救队。这支终极超级英雄团队专门救援落难宠物。穿上英雄装之后，萌宠拯救队英勇地对抗各式各样，又时常荒谬无比的动物恶棍。不论是对抗只想着自己的「自我猪」，还是预防天然灾害，又或者是协助迷路小猫回家，萌宠拯救队总是能找到办法拯救大家（和流浪动物）！",
+      "rating": 2.3,
+      "releaseDate": "2027-02-15",
+      "posterPath": "/9CTp5QXEuqkXqAdwLDPw93l9zSD.jpg",
+      "mediaType": "tv",
+      "genreTitle": "动画,动作冒险,喜剧,家庭,科幻奇幻",
+      "doubanId": "38676699",
+      "backdropPath": "/a6ixPC7QmBLRp21VsYBi2dxwGra.jpg",
+      "region": "美国",
+      "wishCount": 1
+    },
+    {
+      "id": "95557",
+      "type": "tmdb",
+      "title": "无敌少侠 第五季",
+      "description": "17岁时，马克格雷森从父亲那里继承来的超能力终于苏醒。他加入了父亲，成为地球上最伟大的英雄之一。这对他而言是美梦成真，但后来发生了一件震撼性事件，改变了一切。",
+      "rating": 8.6,
+      "releaseDate": "2027-02-17",
+      "posterPath": "/yg8tdrbfloteXz7JAA70SjEWqI9.jpg",
+      "mediaType": "tv",
+      "genreTitle": "动画,科幻奇幻,动作冒险",
+      "doubanId": "36857215",
+      "backdropPath": "/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
+      "region": "美国",
+      "wishCount": 1390
+    },
+    {
+      "id": "247619",
+      "type": "tmdb",
+      "title": "矫枉过正 第二季",
+      "description": "《矫枉过正》是由贝尼托斯金纳打造的一部校园群像喜剧，讲述了曾是橄榄球明星和返校节国王的深柜少年班尼 的混乱成长之旅，他与拼命想要融入集体的边缘少女卡门意外成为挚友。这部犀利幽默又不乏温情的作品，深刻展现了我们在寻找真我的过程中用力过猛的狼狈瞬间。",
+      "rating": 7.2,
+      "releaseDate": "2027-02-17",
+      "posterPath": "/z58hhd1berLU6UjkA3V34M0TEkn.jpg",
+      "mediaType": "tv",
+      "genreTitle": "喜剧",
+      "doubanId": "37456875",
+      "backdropPath": "/vG1nIg9epHFzjqOlyiOlWkeKlXw.jpg",
+      "region": "美国",
+      "wishCount": 321
+    },
+    {
+      "id": "224372",
+      "type": "tmdb",
+      "title": "七王国的骑士 第二季",
+      "description": "在疯王被推翻的一百年前，维斯特洛大陆上，一位年轻、天真却勇敢的骑士邓肯爵士，与他身材矮小的侍从伊戈踏上冒险旅程。这对搭档将面对强敌、命运与各种危险挑战。改编自乔治·R·R·马丁的同名小说集。",
+      "rating": 8.404,
+      "releaseDate": "2027-02-21",
+      "posterPath": "/iCSojpvw1i8gLa3f18bonavB4aJ.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情,科幻奇幻,动作冒险",
+      "doubanId": "37226175",
+      "backdropPath": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
+      "region": "美国",
+      "wishCount": 5302
     }
   ]
 }
