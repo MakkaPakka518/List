@@ -1,8 +1,23 @@
 {
-  "last_updated": "2026-12-20 15:39:32",
+  "last_updated": "2026-12-21 16:28:19",
   "total": 64,
   "window_days": 90,
   "items": [
+    {
+      "id": "346333",
+      "type": "tmdb",
+      "title": "金潮",
+      "description": "华尔街金融精英林威廉失忆后，沦为死对头女董事长沈星遥的保镖。他忘了全世界，却只记得护她周全，助她屡破商战危机，二人情愫渐生。直至真相揭晓，他竟是毁掉她一切的元凶，最终为爱救赎，从资本猎手蜕变为守护者。",
+      "releaseDate": "2026-12-22",
+      "posterPath": "/eGJVrpmveBflR1L1DITxbkl7hak.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "doubanId": "38909756",
+      "backdropPath": "/4RpCdsYlaVkEaiB7MCMptiWWEaR.jpg",
+      "platform": "腾讯视频",
+      "region": "中国大陆",
+      "wishCount": 3
+    },
     {
       "id": "136342",
       "type": "tmdb",
@@ -16,7 +31,7 @@
       "doubanId": "37837883",
       "backdropPath": "/27ntwTTA3ygsktcwiJYcximegwb.jpg",
       "region": "日本",
-      "wishCount": 69
+      "wishCount": 71
     },
     {
       "id": "294484",
@@ -31,7 +46,22 @@
       "backdropPath": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
       "platform": "腾讯视频",
       "region": "中国大陆",
-      "wishCount": 4400
+      "wishCount": 4761
+    },
+    {
+      "id": "297430",
+      "type": "tmdb",
+      "title": "紫色大丽花",
+      "description": "中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。",
+      "releaseDate": "2026-12-24",
+      "posterPath": "/bOzjWa3iM2F5qygFnu0Zad92Lub.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "doubanId": "37347613",
+      "backdropPath": "/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
+      "platform": "优酷",
+      "region": "中国大陆",
+      "wishCount": 2192
     },
     {
       "id": "82596",
@@ -46,21 +76,7 @@
       "doubanId": "38188333",
       "backdropPath": "/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "region": "美国",
-      "wishCount": 2072
-    },
-    {
-      "id": "324975",
-      "type": "tmdb",
-      "title": "归途",
-      "description": "十六岁那年，陆枫为了保护没有血缘的哥哥盛珉鸥，失手杀了人。十年间，他寄出的信一封也没等到回音。出狱后，他最想见的还是盛珉鸥。如今的盛珉鸥已是人人敬畏的律师，陆枫则在当铺学着鉴定别人舍不得放手的东西。盛珉鸥早想与陆家划清界线，陆枫却想知道，他们之间还有没有可能？两人过去的秘密、执念与伤痛再次交缠。",
-      "releaseDate": "2026-12-24",
-      "posterPath": "/p08YEiyBBokQkZQCuM5Tnhq00gj.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情",
-      "doubanId": "38507452",
-      "backdropPath": "/eabApHXjjM5mTIU8WTYlVYjXrAD.jpg",
-      "region": "中国大陆",
-      "wishCount": 54
+      "wishCount": 2088
     },
     {
       "id": "345315",
@@ -74,14 +90,27 @@
       "doubanId": "38365211",
       "backdropPath": "/vDCAfp6wpIY7NO2nati7dY7uxcZ.jpg",
       "region": "中国大陆",
-      "wishCount": 54
+      "wishCount": 59
+    },
+    {
+      "id": "324975",
+      "type": "tmdb",
+      "title": "归途",
+      "description": "十六岁那年，陆枫为了保护没有血缘的哥哥盛珉鸥，失手杀了人。十年间，他寄出的信一封也没等到回音。出狱后，他最想见的还是盛珉鸥。如今的盛珉鸥已是人人敬畏的律师，陆枫则在当铺学着鉴定别人舍不得放手的东西。盛珉鸥早想与陆家划清界线，陆枫却想知道，他们之间还有没有可能？两人过去的秘密、执念与伤痛再次交缠。",
+      "releaseDate": "2026-12-24",
+      "posterPath": "/p08YEiyBBokQkZQCuM5Tnhq00gj.jpg",
+      "mediaType": "tv",
+      "genreTitle": "剧情",
+      "doubanId": "38507452",
+      "backdropPath": "/eabApHXjjM5mTIU8WTYlVYjXrAD.jpg",
+      "region": "中国大陆",
+      "wishCount": 56
     },
     {
       "id": "224377",
       "type": "tmdb",
       "title": "哈利·波特",
       "description": "少年哈利·波特进入霍格沃茨魔法学校，在魔法世界结识伙伴、学习魔法，并逐渐发现自己的身世与黑魔王伏地魔之间的联系。随着成长，他与朋友们共同面对接连而来的危险与挑战。",
-      "rating": 0.5,
       "releaseDate": "2026-12-25",
       "posterPath": "/6Ixg1QyETrUV1uabfbRngHdtzDH.jpg",
       "mediaType": "tv",
@@ -89,7 +118,7 @@
       "doubanId": "36343738",
       "backdropPath": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
       "region": "美国",
-      "wishCount": 36065
+      "wishCount": 36529
     },
     {
       "id": "302986",
@@ -103,7 +132,7 @@
       "doubanId": "37417403",
       "backdropPath": "/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
       "region": "韩国",
-      "wishCount": 865
+      "wishCount": 896
     },
     {
       "id": "321207",
@@ -131,7 +160,7 @@
       "doubanId": "39033860",
       "backdropPath": "/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
       "region": "日本",
-      "wishCount": 656
+      "wishCount": 671
     },
     {
       "id": "337989",
@@ -139,13 +168,14 @@
       "title": "万相之王",
       "description": "神州大陆大夏国五大府之一的洛岚府，因两位府主离奇失踪走向衰落。少府主李洛虽然天赋超绝，生来便有三个相宫，却因天生空相性，修行举步维艰。而他从小定下婚约的姜青娥身具九品光明相，天资卓绝。意识到彼此的差距，李洛本想解约退婚，却遭到姜青娥拒绝。十七岁生日当天，李洛取走父母留下的秘宝，获得水光相，代价是一夜白头透支寿命，若想延寿，需在五年内达到封侯境……",
       "releaseDate": "2026-12-27",
-      "posterPath": "/eXT3fR21ydr8gcY4Sbdw2dzdKAW.jpg",
+      "posterPath": "/4H7El1JjoEaLY3YfmZI2BLcd3eW.jpg",
       "mediaType": "tv",
       "genreTitle": "动画,动作冒险,科幻奇幻",
       "doubanId": "36876914",
+      "backdropPath": "/uc0jYNGQJzOwOjWYpp9ME9Gou5h.jpg",
       "platform": "爱奇艺",
       "region": "中国大陆",
-      "wishCount": 401
+      "wishCount": 403
     },
     {
       "id": "224021",
@@ -160,7 +190,21 @@
       "doubanId": "38207984",
       "backdropPath": "/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
       "region": "瑞典",
-      "wishCount": 56
+      "wishCount": 58
+    },
+    {
+      "id": "15069",
+      "type": "tmdb",
+      "title": "美国大师 第四十一季",
+      "description": "《美国大师》是PBS电视台推出的人物传记系列节目，聚焦于那些在美国文化版图上留下不朽印记的文学巨匠、音乐传奇、视觉与表演艺术家、戏剧大师、电影制作人及其他领域杰出人物。",
+      "rating": 7.037,
+      "releaseDate": "2026-12-29",
+      "posterPath": "/orhckEZ9DR4uqsMwHDwKFtQ2jNw.jpg",
+      "mediaType": "tv",
+      "genreTitle": "纪录片",
+      "doubanId": "39153481",
+      "backdropPath": "/jZGxKCxDbepPaARnSu74Df9UE5Y.jpg",
+      "region": "美国"
     },
     {
       "id": "322407",
@@ -174,14 +218,14 @@
       "doubanId": "38481992",
       "backdropPath": "/8otUsgxz2NYdGLzw1F2z7Plo7WJ.jpg",
       "region": "韩国",
-      "wishCount": 68
+      "wishCount": 74
     },
     {
       "id": "219053",
       "type": "tmdb",
       "title": "欲罢不能：德国篇 第三季",
       "description": "十名光鲜亮丽的单身男女在热带天堂相遇，但他们不知道的是，要想赢得 20 万欧元大奖，他们必须得禁欲。",
-      "rating": 6.306,
+      "rating": 6.391,
       "releaseDate": "2026-12-30",
       "posterPath": "/pIkSN55bEeYuCS9FGboUNH07V1G.jpg",
       "mediaType": "tv",
@@ -218,7 +262,7 @@
       "doubanId": "37854684",
       "backdropPath": "/xlTMX5GMqe2LIPbUwKJ5dHFhVyv.jpg",
       "region": "英国",
-      "wishCount": 237
+      "wishCount": 245
     },
     {
       "id": "243200",
@@ -233,7 +277,7 @@
       "doubanId": "37935336",
       "backdropPath": "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
       "region": "西班牙",
-      "wishCount": 12
+      "wishCount": 13
     },
     {
       "id": "286867",
@@ -263,7 +307,7 @@
       "doubanId": "38905202",
       "backdropPath": "/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
       "region": "日本网络",
-      "wishCount": 124
+      "wishCount": 126
     },
     {
       "id": "14784",
@@ -276,7 +320,7 @@
       "mediaType": "tv",
       "genreTitle": "悬疑,真人秀",
       "doubanId": "39143754",
-      "backdropPath": "/kn70aNdWJ4lTZeNFXC1XbWS279K.jpg",
+      "backdropPath": "/4lxQFcx9mZ22NLkYAXDZgmLu0OL.jpg",
       "region": "荷兰"
     },
     {
@@ -292,7 +336,7 @@
       "doubanId": "37252239",
       "backdropPath": "/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
       "region": "英国",
-      "wishCount": 288
+      "wishCount": 289
     },
     {
       "id": "249929",
@@ -307,7 +351,7 @@
       "doubanId": "38455153",
       "backdropPath": "/saZO2rpfslniaiS6vKqS1VDx67H.jpg",
       "region": "日本",
-      "wishCount": 191
+      "wishCount": 198
     },
     {
       "id": "326902",
@@ -321,7 +365,7 @@
       "doubanId": "38424568",
       "backdropPath": "/sLCC6r2zPcHZNFMfS0uQhWTSa2T.jpg",
       "region": "韩国",
-      "wishCount": 58
+      "wishCount": 59
     },
     {
       "id": "345300",
@@ -335,14 +379,14 @@
       "doubanId": "39131044",
       "backdropPath": "/wU3IZwOGUDnlSL0XPADjfcBCNYD.jpg",
       "region": "日本",
-      "wishCount": 40
+      "wishCount": 46
     },
     {
       "id": "226637",
       "type": "tmdb",
       "title": "潜能探案组 第三季",
       "description": "摩根是一位头脑非凡的单身妈妈，她非常规的探案秘诀让她与一位循规蹈矩但经验丰富的侦探建立了不寻常且势不可挡的合作伙伴关系。",
-      "rating": 8.2,
+      "rating": 8.238,
       "releaseDate": "2027-01-05",
       "posterPath": "/ra0fpPjXEiAlIl4glPLFxR9xqJM.jpg",
       "mediaType": "tv",
@@ -350,7 +394,7 @@
       "doubanId": "38194066",
       "backdropPath": "/yVP12H81dwaay5B7GVqgO893q2c.jpg",
       "region": "美国",
-      "wishCount": 448
+      "wishCount": 452
     },
     {
       "id": "324599",
@@ -364,7 +408,7 @@
       "doubanId": "37660427",
       "backdropPath": "/uiXppGOIsq2LDa7upfug6FUu4Rz.jpg",
       "region": "日本",
-      "wishCount": 158
+      "wishCount": 164
     },
     {
       "id": "258994",
@@ -379,7 +423,7 @@
       "doubanId": "37291589",
       "backdropPath": "/8ETNp6XgbWtJJCJD95MI9Vpot3z.jpg",
       "region": "日本",
-      "wishCount": 142
+      "wishCount": 144
     },
     {
       "id": "301944",
@@ -394,7 +438,7 @@
       "doubanId": "38540212",
       "backdropPath": "/edyP3Y3j5M1aponwAtDEUtTlPIA.jpg",
       "region": "日本",
-      "wishCount": 107
+      "wishCount": 108
     },
     {
       "id": "208569",
@@ -423,7 +467,7 @@
       "doubanId": "35588193",
       "backdropPath": "/f2rsjNgROcPp5OxH0WecRQeBdAJ.jpg",
       "region": "韩国",
-      "wishCount": 8571
+      "wishCount": 8718
     },
     {
       "id": "248172",
@@ -437,7 +481,7 @@
       "doubanId": "36803560",
       "backdropPath": "/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
       "region": "美国",
-      "wishCount": 412
+      "wishCount": 422
     },
     {
       "id": "79744",
@@ -452,7 +496,7 @@
       "doubanId": "38424172",
       "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
       "region": "美国",
-      "wishCount": 372
+      "wishCount": 380
     },
     {
       "id": "298802",
@@ -466,7 +510,7 @@
       "doubanId": "37415254",
       "backdropPath": "/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg",
       "region": "日本",
-      "wishCount": 228
+      "wishCount": 229
     },
     {
       "id": "84910",
@@ -488,7 +532,7 @@
       "type": "tmdb",
       "title": "匹兹堡医护前线 第三季",
       "description": "聚焦匹兹堡创伤医疗中心急诊科的一群医护人员，他们每天在人员短缺、资源紧张和高强度救治中争分夺秒。医生、护士和实习生不仅要面对生死攸关的急救，也要处理各自的压力、创伤与人生困境。",
-      "rating": 8.7,
+      "rating": 8.707,
       "releaseDate": "2027-01-07",
       "posterPath": "/blHyVqWXtUicxfBlY4GPBrDRXJX.jpg",
       "mediaType": "tv",
@@ -496,7 +540,7 @@
       "doubanId": "37916271",
       "backdropPath": "/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
       "region": "美国",
-      "wishCount": 5374
+      "wishCount": 5421
     },
     {
       "id": "309176",
@@ -510,7 +554,7 @@
       "doubanId": "37937547",
       "backdropPath": "/dRP8mPVZry3O0j9gbL3jKAQ8LSW.jpg",
       "region": "日本",
-      "wishCount": 301
+      "wishCount": 307
     },
     {
       "id": "314118",
@@ -524,7 +568,7 @@
       "doubanId": "37657594",
       "backdropPath": "/5PQEUR5psYSVXzjV0dS2540qW1A.jpg",
       "region": "日本",
-      "wishCount": 128
+      "wishCount": 129
     },
     {
       "id": "310295",
@@ -538,7 +582,7 @@
       "doubanId": "37644989",
       "backdropPath": "/A75QxqzTEx6DU9xraxX5OHUq5dO.jpg",
       "region": "美国",
-      "wishCount": 96
+      "wishCount": 97
     },
     {
       "id": "309681",
@@ -552,7 +596,21 @@
       "doubanId": "36961733",
       "backdropPath": "/wiqUaRlc41P4cAU9p8gFLssBpK5.jpg",
       "region": "日本",
-      "wishCount": 755
+      "wishCount": 761
+    },
+    {
+      "id": "339929",
+      "type": "tmdb",
+      "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "description": "",
+      "releaseDate": "2027-01-08",
+      "posterPath": "/spiN8xJ8chwK4PnCBYpmwFvsYGG.jpg",
+      "mediaType": "tv",
+      "genreTitle": "动画,剧情",
+      "doubanId": "37294733",
+      "backdropPath": "/o01QrOo82xbSxaIfZoug9kiCpF.jpg",
+      "region": "日本",
+      "wishCount": 482
     },
     {
       "id": "8514",
@@ -567,7 +625,7 @@
       "doubanId": "39114020",
       "backdropPath": "/c6c7RyX97X3Pr2MgI50QdLeVmbE.jpg",
       "region": "美国",
-      "wishCount": 6
+      "wishCount": 7
     },
     {
       "id": "238843",
@@ -582,7 +640,7 @@
       "doubanId": "38406821",
       "backdropPath": "/hbPUaAY6YQOmqMdwd5qm6JavqGk.jpg",
       "region": "日本",
-      "wishCount": 362
+      "wishCount": 369
     },
     {
       "id": "342820",
@@ -596,7 +654,7 @@
       "doubanId": "38372024",
       "backdropPath": "/50jbF2W5nLfB4EXJWLX7MXnwrkn.jpg",
       "region": "日本",
-      "wishCount": 142
+      "wishCount": 144
     },
     {
       "id": "254017",
@@ -611,7 +669,7 @@
       "doubanId": "37645145",
       "backdropPath": "/8anbNuU3e5PAvpfa8r26aZG7ubP.jpg",
       "region": "日本",
-      "wishCount": 124
+      "wishCount": 127
     },
     {
       "id": "56559",
@@ -626,7 +684,7 @@
       "doubanId": "39131806",
       "backdropPath": "/gtwdI7qHNrrLe5R7nWnoDgrbEbV.jpg",
       "region": "日本",
-      "wishCount": 13
+      "wishCount": 15
     },
     {
       "id": "208493",
@@ -644,11 +702,25 @@
       "wishCount": 336
     },
     {
+      "id": "285623",
+      "type": "tmdb",
+      "title": "巨人大小姐",
+      "description": "",
+      "releaseDate": "2027-01-12",
+      "posterPath": "/vz62XxCwIzB0ZeB1QTuXIMkYQHu.jpg",
+      "mediaType": "tv",
+      "genreTitle": "动画,喜剧",
+      "doubanId": "37259888",
+      "backdropPath": "/67QWeI4dlWOtSB2tYlOaphKzUGS.jpg",
+      "region": "日本",
+      "wishCount": 125
+    },
+    {
       "id": "138503",
       "type": "tmdb",
       "title": "你的好邻居蜘蛛侠 第二季",
       "description": "讲述彼得·帕克成为英雄的历程，这是我们从未见过的一趟旅程，并以忠于这个人物早期漫画根源的风格呈现。",
-      "rating": 7.769,
+      "rating": 7.772,
       "releaseDate": "2027-01-13",
       "posterPath": "/8yozj6ASC9LuLnEspv1rLbgAA0I.jpg",
       "mediaType": "tv",
@@ -656,14 +728,14 @@
       "doubanId": "36016480",
       "backdropPath": "/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
       "region": "美国",
-      "wishCount": 1633
+      "wishCount": 1651
     },
     {
       "id": "229676",
       "type": "tmdb",
       "title": "狼与香辛料 行商邂逅贤狼 第二季",
       "description": "年轻的旅行商人克拉福·罗伦斯，与一匹拖着货车的马为伴，日复一日地在各个城镇之间售卖商品。有一天，他到达了一个遍布着金黄色麦田的小村庄，在那里，他遇到了一位拥有狼耳朵和尾巴的美丽少女：“咱的名字是赫萝”。自称为“贤狼”的赫萝，原来是一位掌管丰收的狼化身——。听闻她想要返回极北之地、应该存在的故乡“约伊兹森林”的愿望后，罗伦斯和赫萝决定一同朝北，开始了他们的商业旅行。但是，旅行商人的旅途总是充满了意想不到的波折……。曾经孤独的旅行商人和孤独的狼化身，他们在马车上开始了喧闹的旅程。",
-      "rating": 8.0,
+      "rating": 8.023,
       "releaseDate": "2027-01-13",
       "posterPath": "/qgcUcDZrDjCcAiIjtiKqVAwokhJ.jpg",
       "mediaType": "tv",
@@ -671,7 +743,7 @@
       "doubanId": "37193304",
       "backdropPath": "/q5OktELm35WgMtnEX9lJI7kGbc1.jpg",
       "region": "日本",
-      "wishCount": 283
+      "wishCount": 286
     },
     {
       "id": "215943",
@@ -700,7 +772,7 @@
       "doubanId": "37344707",
       "backdropPath": "/9IGSG5YtahQaZlVt3fU06E2muWa.jpg",
       "region": "韩国",
-      "wishCount": 629
+      "wishCount": 652
     },
     {
       "id": "97951",
@@ -715,21 +787,7 @@
       "doubanId": "38188305",
       "backdropPath": "/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg",
       "region": "美国",
-      "wishCount": 615
-    },
-    {
-      "id": "303655",
-      "type": "tmdb",
-      "title": "在议员的保佑之下",
-      "description": "惨遭暗杀的六选国会议员具英镇化为灵魂，遇上了唯一能听见他声音的九级基层公务员车宰林。为了揭开死亡真相并重回政坛，性格火爆的老牌政客与毫无野心的平凡青年组成奇幻搭档，在尔虞我诈的政治风暴中展开一场幽默犀利的复仇与逆袭。",
-      "releaseDate": "2027-01-16",
-      "posterPath": "/mhbznNyj1tIOKCLtB0cF5P3UnWu.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情,科幻奇幻",
-      "doubanId": "37770370",
-      "backdropPath": "/9pk9Ot4KAmqOZ5QIeA8uBCnrqMp.jpg",
-      "region": "韩国",
-      "wishCount": 683
+      "wishCount": 621
     },
     {
       "id": "207332",
@@ -744,7 +802,7 @@
       "doubanId": "38043235",
       "backdropPath": "/blSthAPRbEOJBowdxppeQqNPRh9.jpg",
       "region": "日本",
-      "wishCount": 775
+      "wishCount": 788
     },
     {
       "id": "341810",
@@ -758,7 +816,7 @@
       "doubanId": "39054782",
       "backdropPath": "/hvlzIzKSYQctmITT2HhCy8GaqYK.jpg",
       "region": "日本",
-      "wishCount": 201
+      "wishCount": 202
     },
     {
       "id": "274479",
@@ -788,7 +846,7 @@
       "doubanId": "36410616",
       "backdropPath": "/lPmUu3xkoksz3xsa1feIUoOBZrg.jpg",
       "region": "美国",
-      "wishCount": 1418
+      "wishCount": 1419
     },
     {
       "id": "226174",
@@ -803,7 +861,7 @@
       "doubanId": "38215472",
       "backdropPath": "/amYND1mIdCYEGVqKEH764W4HBtb.jpg",
       "region": "美国",
-      "wishCount": 945
+      "wishCount": 949
     },
     {
       "id": "215528",
@@ -817,7 +875,7 @@
       "doubanId": "36788144",
       "backdropPath": "/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
       "region": "美国",
-      "wishCount": 5969
+      "wishCount": 6005
     },
     {
       "id": "339319",
@@ -838,7 +896,7 @@
       "type": "tmdb",
       "title": "常见副作用 第二季",
       "description": "马歇尔与弗朗西丝这对老同学揭开了一起阴谋，而这个邪恶阴谋企图毁灭一种能治癒世上所有疾病的神奇蘑菇 。",
-      "rating": 8.473,
+      "rating": 8.471,
       "releaseDate": "2027-01-24",
       "posterPath": "/wAqaQ6OTyHpgcqSKVaq91pdE32.jpg",
       "mediaType": "tv",
@@ -846,7 +904,7 @@
       "doubanId": "37184223",
       "backdropPath": "/4drV6iluttgjZmU1Q0xDqjrBQ1.jpg",
       "region": "美国",
-      "wishCount": 2924
+      "wishCount": 2946
     },
     {
       "id": "344262",
@@ -860,7 +918,7 @@
       "doubanId": "39090421",
       "backdropPath": "/fc3axsX6MKkUVl12Sc3BIDqXtnt.jpg",
       "region": "日本",
-      "wishCount": 106
+      "wishCount": 110
     },
     {
       "id": "157950",
@@ -875,65 +933,6 @@
       "doubanId": "38215469",
       "backdropPath": "/9HumTe8VKGfH6PSgfRxoDEPYzDK.jpg",
       "region": "澳大利亚",
-      "wishCount": 13
-    },
-    {
-      "id": "216985",
-      "type": "tmdb",
-      "title": "血红海岸 第三季",
-      "description": "一个凶恶的毒贩试图控制马赛，而这名离经叛道的警长和悍不畏死的小队迎来一名另有目的的新人。",
-      "rating": 7.294,
-      "releaseDate": "2027-01-27",
-      "posterPath": "/6moL4YlWPQbAoAM70Mr5GpprTUg.jpg",
-      "mediaType": "tv",
-      "genreTitle": "动作冒险,犯罪,剧情",
-      "doubanId": "38215205",
-      "backdropPath": "/vINfddqZKlEsOzDpDfnHrrEAaH1.jpg",
-      "region": "法国",
-      "wishCount": 5
-    },
-    {
-      "id": "307534",
-      "type": "tmdb",
-      "title": "放飞吧伯特 第二季",
-      "description": "大大咧咧的父亲以及跟他同样口无遮拦的家人试图融入精英学校的势利圈子，却引发了各种混乱。",
-      "rating": 7.438,
-      "releaseDate": "2027-01-28",
-      "posterPath": "/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
-      "mediaType": "tv",
-      "genreTitle": "喜剧",
-      "doubanId": "38384808",
-      "backdropPath": "/utwGNSLV2mjicTPmYPwOCFfdxs1.jpg",
-      "region": "美国",
-      "wishCount": 4
-    },
-    {
-      "id": "339473",
-      "type": "tmdb",
-      "title": "午夜怪谈俱乐部",
-      "description": "一间只在午夜现身的神秘俱乐部，对超自然现象深信不疑的主人，邀请宾客说出禁忌故事。每个传闻，都可能成为挥之不去的诅咒。那些藏在日常中的黑暗，才是真正的恐怖……",
-      "releaseDate": "2027-01-29",
-      "posterPath": "/pqAmNrV4MPoY77OCQMfGaOJLcwI.jpg",
-      "mediaType": "tv",
-      "genreTitle": "悬疑,科幻奇幻",
-      "doubanId": "38998869",
-      "backdropPath": "/bFZ86ojcvPLtl7DNQEWm3L2GG6O.jpg",
-      "region": "日本",
-      "wishCount": 527
-    },
-    {
-      "id": "240932",
-      "type": "tmdb",
-      "title": "百变王牌 第四季",
-      "description": "带有喜剧色彩的悬疑破案程序剧，讲述科尔·埃利斯是一名被降职的水警，他逮捕了一个女骗子麦克斯·米切尔，在被拘留并被关押在警察局期间，米切尔帮助他侦破了另一起案件。两人获得了救赎的机会——埃利斯有机会拿回他的侦探徽章，而米切尔有机会免于牢狱之灾，他们只需要配对并共一起工作。",
-      "rating": 7.0,
-      "releaseDate": "2027-02-01",
-      "posterPath": "/lIhkV9LNwViVD2bylPTFQvDD21e.jpg",
-      "mediaType": "tv",
-      "genreTitle": "剧情,喜剧,悬疑,犯罪",
-      "doubanId": "37344573",
-      "backdropPath": "/iKQm68NeKhrQMV7sbP2Ivmtm1Uk.jpg",
-      "region": "加拿大",
       "wishCount": 13
     }
   ]
