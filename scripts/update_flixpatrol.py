@@ -465,7 +465,7 @@ class FlixBrowserSession:
         except Exception:
             pass
 
-    def _click_turnstile(self):
+    def _click_turnstile(self, index=0):
         for frame in self._page.frames:
             if "challenges.cloudflare.com" not in frame.url:
                 continue
@@ -483,6 +483,10 @@ class FlixBrowserSession:
                 self._page.mouse.move(x, y, steps=random.randint(8, 14))
                 self._page.wait_for_timeout(random.randint(100, 220))
                 self._page.mouse.click(x, y, delay=random.randint(90, 160))
+                print(f"Turnstile iframe box={box['x']:.0f},{box['y']:.0f},{box['width']:.0f}x{box['height']:.0f}; click at {x:.0f},{y:.0f}", flush=True)
+                if os.environ.get("FLIXPATROL_DEBUG"):
+                    self._page.wait_for_timeout(3000)
+                    self._page.screenshot(path=f"/tmp/flixpatrol-after-click-{index}.png")
                 return True
             except Exception:
                 continue
@@ -515,11 +519,15 @@ class FlixBrowserSession:
                 # Give Turnstile time to finish after a click; re-clicking too early
                 # restarts the verification and it never completes.
                 if clicks < 3 and now - challenge_seen >= 2.0 and now - last_click >= 15.0:
-                    if self._click_turnstile():
+                    if self._click_turnstile(clicks + 1):
                         clicks += 1
                         last_click = now
                         print(f"Clicked Cloudflare verification checkbox for {url} (attempt {clicks})", flush=True)
             page.wait_for_timeout(500)
+        try:
+            page.screenshot(path="/tmp/flixpatrol-timeout.png")
+        except Exception:
+            pass
         raise TimeoutError(
             f"Timed out waiting for {wait_selector or 'page'} at {url}; "
             f"page title: {title!r}; challenge frames: {len(frames)}; clicks: {clicks}"

@@ -35,8 +35,17 @@ jobs:
       - name: Fetch daily charts
         env:
           FLIXPATROL_DELAY: "1.0"
+          FLIXPATROL_DEBUG: "1"
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: xvfb-run -a -s "-screen 0 1440x900x24" python scripts/update_flixpatrol.py
+
+      - name: Upload browser debug screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: flixpatrol-debug
+          path: /tmp/flixpatrol-*.png
+          if-no-files-found: ignore
 
       - name: Commit updated data
         run: |
