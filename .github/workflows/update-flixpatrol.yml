@@ -50,9 +50,6 @@ jobs:
       - name: Fetch daily charts
         env:
           FLIXPATROL_DELAY: "1.0"
-          FLIXPATROL_DEBUG: "1"
-          FLIXPATROL_PAGE_ATTEMPTS: "1"
-          FLIXPATROL_PAGE_TIMEOUT: "45000"
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: xvfb-run -a -s "-screen 0 1440x900x24" python scripts/update_flixpatrol.py
 
