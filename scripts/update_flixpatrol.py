@@ -493,23 +493,34 @@ class FlixBrowserSession:
             pass
         deadline = time.monotonic() + max(60.0, timeout / 1000.0)
         last_click = 0.0
+        challenge_seen = 0.0
         clicks = 0
         title = ""
+        frames = []
         while time.monotonic() < deadline:
             try:
                 if wait_selector and page.locator(wait_selector).count():
                     return Selector(page.content())
                 title = page.title()
+                frames = [frame.url for frame in page.frames if "challenges.cloudflare.com" in frame.url]
             except Exception:
                 pass
             now = time.monotonic()
-            if clicks < 4 and now - last_click >= 4.5:
-                if self._click_turnstile():
-                    clicks += 1
-                    last_click = now
-                    print(f"Clicked Cloudflare verification checkbox for {url} (attempt {clicks})", flush=True)
+            if frames:
+                if not challenge_seen:
+                    challenge_seen = now
+                # Give Turnstile time to finish after a click; re-clicking too early
+                # restarts the verification and it never completes.
+                if clicks < 3 and now - challenge_seen >= 2.0 and now - last_click >= 15.0:
+                    if self._click_turnstile():
+                        clicks += 1
+                        last_click = now
+                        print(f"Clicked Cloudflare verification checkbox for {url} (attempt {clicks})", flush=True)
             page.wait_for_timeout(500)
-        raise TimeoutError(f"Timed out waiting for {wait_selector or 'page'} at {url}; page title: {title!r}")
+        raise TimeoutError(
+            f"Timed out waiting for {wait_selector or 'page'} at {url}; "
+            f"page title: {title!r}; challenge frames: {len(frames)}; clicks: {clicks}"
+        )
 
 
 def fetch_page(session, url):
