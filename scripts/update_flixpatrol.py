@@ -432,13 +432,16 @@ class FlixBrowserSession:
                     executable_path=executable, headless=False, args=launch_args
                 )
             else:
-                self._browser = self._playwright.chromium.launch(
-                    channel=channel, headless=False, args=launch_args
-                )
+                # Playwright's bundled Chromium (installed by the workflow) is the
+                # combination verified to clear FlixPatrol's Turnstile check.
+                self._browser = self._playwright.chromium.launch(headless=False, args=launch_args)
         except Exception as error:
-            print(f"Preferred Chrome launch failed ({error}); falling back to bundled Chromium", flush=True)
-            self._browser = self._playwright.chromium.launch(headless=False, args=launch_args)
+            print(f"Bundled Chromium launch failed ({error}); falling back to system Chrome", flush=True)
+            self._browser = self._playwright.chromium.launch(
+                channel=channel, headless=False, args=launch_args
+            )
         self._context = self._browser.new_context(
+            ignore_https_errors=True,
             locale="en-US",
             timezone_id="America/New_York",
             viewport={"width": 1366, "height": 900},
