@@ -1,5 +1,6 @@
 import json
 import os
+import random
 import re
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -9,7 +10,9 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from scrapling.fetchers import StealthySession
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
+from playwright.sync_api import sync_playwright
+from scrapling.parser import Selector
 
 
 ROOT_URL = "https://flixpatrol.com/top10/"
@@ -398,6 +401,117 @@ def parse_country_page(page, country_slug, fallback_name):
     }
 
 
+class FlixBrowserSession:
+    """Headful Playwright session that can solve FlixPatrol's interactive Turnstile check.
+
+    FlixPatrol puts every page behind a Cloudflare managed challenge. Headless Chromium
+    gets an interactive Turnstile widget that its automated solver cannot pass; a real
+    headful browser under Xvfb can click the checkbox once and keeps the clearance
+    cookie for all following country pages.
+    """
+
+    def __init__(self):
+        self._playwright = None
+        self._browser = None
+        self._context = None
+        self._page = None
+
+    def __enter__(self):
+        self._playwright = sync_playwright().start()
+        executable = os.environ.get("FLIXPATROL_CHROME_EXECUTABLE", "").strip()
+        channel = os.environ.get("FLIXPATROL_CHROME_CHANNEL", "chrome").strip()
+        launch_args = [
+            "--no-sandbox",
+            "--disable-dev-shm-usage",
+            "--disable-blink-features=AutomationControlled",
+            "--start-maximized",
+        ]
+        try:
+            if executable:
+                self._browser = self._playwright.chromium.launch(
+                    executable_path=executable, headless=False, args=launch_args
+                )
+            else:
+                self._browser = self._playwright.chromium.launch(
+                    channel=channel, headless=False, args=launch_args
+                )
+        except Exception as error:
+            print(f"Preferred Chrome launch failed ({error}); falling back to bundled Chromium", flush=True)
+            self._browser = self._playwright.chromium.launch(headless=False, args=launch_args)
+        self._context = self._browser.new_context(
+            locale="en-US",
+            timezone_id="America/New_York",
+            viewport={"width": 1366, "height": 900},
+        )
+        self._context.add_init_script(
+            "Object.defineProperty(navigator, 'webdriver', {get: () => undefined});"
+        )
+        self._page = self._context.new_page()
+        return self
+
+    def __exit__(self, exc_type, exc, traceback):
+        for close in (self._context, self._browser):
+            try:
+                if close:
+                    close.close()
+            except Exception:
+                pass
+        try:
+            if self._playwright:
+                self._playwright.stop()
+        except Exception:
+            pass
+
+    def _click_turnstile(self):
+        for frame in self._page.frames:
+            if "challenges.cloudflare.com" not in frame.url:
+                continue
+            try:
+                element = frame.frame_element()
+                if not element.is_visible():
+                    continue
+                box = element.bounding_box()
+                if not box:
+                    continue
+                x = box["x"] + random.uniform(25, 29)
+                y = box["y"] + random.uniform(24, 28)
+                self._page.mouse.move(x - random.uniform(50, 110), y - random.uniform(20, 60), steps=6)
+                self._page.wait_for_timeout(random.randint(150, 300))
+                self._page.mouse.move(x, y, steps=random.randint(8, 14))
+                self._page.wait_for_timeout(random.randint(100, 220))
+                self._page.mouse.click(x, y, delay=random.randint(90, 160))
+                return True
+            except Exception:
+                continue
+        return False
+
+    def fetch(self, url, timeout=90000, wait_selector=None):
+        page = self._page
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=min(60000, timeout))
+        except PlaywrightTimeoutError:
+            pass
+        deadline = time.monotonic() + max(60.0, timeout / 1000.0)
+        last_click = 0.0
+        clicks = 0
+        title = ""
+        while time.monotonic() < deadline:
+            try:
+                if wait_selector and page.locator(wait_selector).count():
+                    return Selector(page.content())
+                title = page.title()
+            except Exception:
+                pass
+            now = time.monotonic()
+            if clicks < 4 and now - last_click >= 4.5:
+                if self._click_turnstile():
+                    clicks += 1
+                    last_click = now
+                    print(f"Clicked Cloudflare verification checkbox for {url} (attempt {clicks})", flush=True)
+            page.wait_for_timeout(500)
+        raise TimeoutError(f"Timed out waiting for {wait_selector or 'page'} at {url}; page title: {title!r}")
+
+
 def fetch_page(session, url):
     last_error = None
     for attempt in range(3):
@@ -427,13 +541,7 @@ def main():
     failures = []
     results = []
 
-    with StealthySession(
-        headless=True,
-        block_ads=True,
-        disable_resources=True,
-        solve_cloudflare=True,
-        max_pages=1,
-    ) as session:
+    with FlixBrowserSession() as session:
         world_page = fetch_page(session, ROOT_URL)
         countries = extract_countries(world_page)
         selected = [slug for slug in (requested or MAIN_COUNTRIES) if slug in countries]
