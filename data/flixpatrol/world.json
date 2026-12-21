@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FlixPatrol",
   "sourceUrl": "https://flixpatrol.com/top10/",
-  "updatedAt": "2026-12-21T15:12:44+00:00",
+  "updatedAt": "2026-12-21T23:44:31+00:00",
   "chartDate": "2026-12-21",
   "country": {
     "slug": "world",
@@ -60,21 +60,6 @@
           },
           {
             "rank": 4,
-            "title": "The Grinch",
-            "sourcePath": "/title/the-grinch/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 360920,
-            "tmdbTitle": "绿毛怪格林奇",
-            "posterPath": "/27U5WJd2vqUznevZg0iuqDEm3R3.jpg",
-            "backdropPath": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-            "releaseDate": "2018-11-08",
-            "rating": 6.866,
-            "description": "《圣诞怪杰》根据“苏斯博士”（Dr. Seuss）的著名畅销童书改编，故事主角是一个绿色的怪物格林奇（Grinch），他非常非常痛恨圣诞节，因为他是一个孤儿。为了不让人们过圣诞，他把所有圣诞礼物都偷走了。最后还是一个纯真的小女孩融化了他冷漠的心。"
-          },
-          {
-            "rank": 5,
             "title": "Ray Gunn",
             "sourcePath": "/title/ray-gunn/",
             "movement": "",
@@ -87,6 +72,21 @@
             "releaseDate": "2026-12-02",
             "rating": 7.87,
             "description": "1939 年的平行未来世界，在地下乌托邦这座巨型城市，私家侦探雷蒙德·古恩被卷入一起牵涉外星人、谋杀和多媒体明星韦努斯·诺瓦的案件。"
+          },
+          {
+            "rank": 5,
+            "title": "The Grinch",
+            "sourcePath": "/title/the-grinch/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 360920,
+            "tmdbTitle": "绿毛怪格林奇",
+            "posterPath": "/27U5WJd2vqUznevZg0iuqDEm3R3.jpg",
+            "backdropPath": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+            "releaseDate": "2018-11-08",
+            "rating": 6.866,
+            "description": "《圣诞怪杰》根据“苏斯博士”（Dr. Seuss）的著名畅销童书改编，故事主角是一个绿色的怪物格林奇（Grinch），他非常非常痛恨圣诞节，因为他是一个孤儿。为了不让人们过圣诞，他把所有圣诞礼物都偷走了。最后还是一个纯真的小女孩融化了他冷漠的心。"
           },
           {
             "rank": 6,
@@ -105,21 +105,6 @@
           },
           {
             "rank": 7,
-            "title": "Insidious: Out of the Further",
-            "sourcePath": "/title/insidious-out-of-the-further/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1291595,
-            "tmdbTitle": "潜伏6",
-            "posterPath": "/oGFnKv1xZRVDXtAaEJDaaYgnhz.jpg",
-            "backdropPath": "/prGSGD56ihQCaexXldXYpeESBeM.jpg",
-            "releaseDate": "2026-08-19",
-            "rating": 7.7,
-            "description": "一位年轻母亲带着女儿住回儿时的家中，却发现自己能够进入亡魂徘徊的“阴深暗处”。当邪恶力量盯上她，她发现自己不仅能进入其中，还能将其中的存在带回现实世界。"
-          },
-          {
-            "rank": 8,
             "title": "Another Disaster Holiday",
             "sourcePath": "/title/another-disaster-holiday/",
             "movement": "",
@@ -132,6 +117,21 @@
             "releaseDate": "2026-12-11",
             "rating": 7.7,
             "description": "前妻的新欢深得孩子们的喜爱，倒霉老爸约瑟夫坐不住了。他以现任妻子的产前蜜月为完美掩护，一路搅局，硬是闯进了他们的假期。"
+          },
+          {
+            "rank": 8,
+            "title": "Insidious: Out of the Further",
+            "sourcePath": "/title/insidious-out-of-the-further/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1291595,
+            "tmdbTitle": "潜伏6",
+            "posterPath": "/oGFnKv1xZRVDXtAaEJDaaYgnhz.jpg",
+            "backdropPath": "/prGSGD56ihQCaexXldXYpeESBeM.jpg",
+            "releaseDate": "2026-08-19",
+            "rating": 7.7,
+            "description": "一位年轻母亲带着女儿住回儿时的家中，却发现自己能够进入亡魂徘徊的“阴深暗处”。当邪恶力量盯上她，她发现自己不仅能进入其中，还能将其中的存在带回现实世界。"
           },
           {
             "rank": 9,
@@ -212,21 +212,6 @@
           },
           {
             "rank": 4,
-            "title": "Grifters",
-            "sourcePath": "/title/grifters/",
-            "movement": "",
-            "days": "",
-            "mediaType": "tv",
-            "tmdbId": 336108,
-            "tmdbTitle": "骗世同盟",
-            "posterPath": "/p91V64tkmR6vv00Tthgi3F1h0zu.jpg",
-            "backdropPath": "/kVeUBYZquZUIrWyEZkKuyPqLqtH.jpg",
-            "releaseDate": "2026-12-09",
-            "rating": 6.563,
-            "description": "身无分文又深陷家庭债务的加布里埃尔受够了这样的日子，于是忍不住想和一帮薅客朋友同流合污，靠网络诈骗过上奢华的生活。"
-          },
-          {
-            "rank": 5,
             "title": "From",
             "sourcePath": "/title/from/",
             "movement": "",
@@ -241,7 +226,7 @@
             "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。"
           },
           {
-            "rank": 6,
+            "rank": 5,
             "title": "Raising the Cannons",
             "sourcePath": "/title/raising-the-cannons/",
             "movement": "",
@@ -256,7 +241,37 @@
             "description": "尼克·卡农数十年以来一直为全球观众带去欢乐。如今，镜头将聚焦于他心中最重要的身份：父亲。\n\n这部纪录剧集，将带观众近距离窥见他极具颠覆性的非常规生活：他要抚养 12 名孩子，和六位不同的母亲共同育儿。你将见到一个前所未见的尼克・卡农：内心柔软、处境复杂，并且真心实意地陪伴在所爱之人身边 —— 当然，也少不了他标志性的幽默风格。\n\n从百万级商务会议，到半夜起来给孩子换尿布，这位全球知名艺人在独一无二的复合大家庭带来的繁杂琐事里摸索前行，同时还要兼顾蒸蒸日上的事业，以及不断登上新闻头条的各种风波。\n\n三十多年来，卡农一直是娱乐圈辨识度极高的面孔：早年在尼克儿童频道以青少年演员身份出道，之后转型单口喜剧演员，接连主持多档竞赛真人秀，还出版过数本儿童读物。"
           },
           {
+            "rank": 6,
+            "title": "Grifters",
+            "sourcePath": "/title/grifters/",
+            "movement": "",
+            "days": "",
+            "mediaType": "tv",
+            "tmdbId": 336108,
+            "tmdbTitle": "骗世同盟",
+            "posterPath": "/p91V64tkmR6vv00Tthgi3F1h0zu.jpg",
+            "backdropPath": "/kVeUBYZquZUIrWyEZkKuyPqLqtH.jpg",
+            "releaseDate": "2026-12-09",
+            "rating": 6.563,
+            "description": "身无分文又深陷家庭债务的加布里埃尔受够了这样的日子，于是忍不住想和一帮薅客朋友同流合污，靠网络诈骗过上奢华的生活。"
+          },
+          {
             "rank": 7,
+            "title": "Unaccustomed Earth",
+            "sourcePath": "/title/unaccustomed-earth/",
+            "movement": "",
+            "days": "",
+            "mediaType": "tv",
+            "tmdbId": 289729,
+            "tmdbTitle": "反常的世界",
+            "posterPath": "/poK1U52Gv0hxsmdBswoKQCPLbik.jpg",
+            "backdropPath": "/j7nDanVJwMtdXDtTGeIzwEUjGI1.jpg",
+            "releaseDate": "2026-12-17",
+            "rating": 5.8,
+            "description": "一场健康危机迫使这位尽职尽责的母亲及其家人回到美国，面对颠覆其印度裔美国社区的隐藏欲望。"
+          },
+          {
+            "rank": 8,
             "title": "Pride and Prejudice",
             "sourcePath": "/title/pride-and-prejudice-2026/",
             "movement": "",
@@ -269,21 +284,6 @@
             "releaseDate": "2026-12-03",
             "rating": 6.17,
             "description": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。"
-          },
-          {
-            "rank": 8,
-            "title": "WWE SmackDown",
-            "sourcePath": "/title/wwe-smackdown/",
-            "movement": "",
-            "days": "",
-            "mediaType": "tv",
-            "tmdbId": 85260,
-            "tmdbTitle": "WWE Kitchen SmackDown!",
-            "posterPath": "/yAMv9NcKtnSTY6IiWGkRDByENxc.jpg",
-            "backdropPath": "/2pXOcxVMnqkM8rWLo3wtM0fcxpk.jpg",
-            "releaseDate": "2018-12-26",
-            "rating": 0.0,
-            "description": "Dana Brooke, Alicia Fox and Curtis Axel compete in a cookoff for guest judges Enes Kanter, Noelle Foley and Mark Henry, hosted by Bo Dallas."
           },
           {
             "rank": 9,
@@ -302,18 +302,18 @@
           },
           {
             "rank": 10,
-            "title": "Unaccustomed Earth",
-            "sourcePath": "/title/unaccustomed-earth/",
+            "title": "The Cage",
+            "sourcePath": "/title/the-cage-2024/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 289729,
-            "tmdbTitle": "反常的世界",
-            "posterPath": "/poK1U52Gv0hxsmdBswoKQCPLbik.jpg",
-            "backdropPath": "/j7nDanVJwMtdXDtTGeIzwEUjGI1.jpg",
-            "releaseDate": "2026-12-17",
-            "rating": 5.8,
-            "description": "一场健康危机迫使这位尽职尽责的母亲及其家人回到美国，面对颠覆其印度裔美国社区的隐藏欲望。"
+            "tmdbId": 230003,
+            "tmdbTitle": "笼中格斗王",
+            "posterPath": "/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
+            "backdropPath": "/w8Gvsofc6Shl7fmRgBKdr96Ou9a.jpg",
+            "releaseDate": "2024-11-08",
+            "rating": 6.574,
+            "description": "梦想成为职业选手的年轻格斗士难以得到认可，直到一场意想不到的格斗让他有机会参加重量级比赛，并在笼中对战残酷的对手。"
           }
         ]
       }
