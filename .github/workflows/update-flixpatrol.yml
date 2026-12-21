@@ -32,10 +32,27 @@ jobs:
           pip install "scrapling[fetchers]==0.5.1"
           python -m playwright install --with-deps chromium
 
+      - name: Connect Cloudflare WARP
+        run: |
+          curl -fsSL https://pkg.cloudflareclient.com/pubkey.gpg | sudo gpg --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg
+          echo "deb [signed-by=/usr/share/keyrings/cloudflare-warp-archive-keyring.gpg] https://pkg.cloudflareclient.com/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/cloudflare-client.list
+          sudo apt-get update -qq
+          sudo apt-get install -y cloudflare-warp
+          warp-cli --accept-tos registration new
+          warp-cli --accept-tos connect
+          for i in $(seq 1 20); do
+            if warp-cli --accept-tos status | grep -q "Connected"; then break; fi
+            sleep 2
+          done
+          warp-cli --accept-tos status
+          curl -sS -m 15 https://ipinfo.io/json || true
+
       - name: Fetch daily charts
         env:
           FLIXPATROL_DELAY: "1.0"
           FLIXPATROL_DEBUG: "1"
+          FLIXPATROL_PAGE_ATTEMPTS: "1"
+          FLIXPATROL_PAGE_TIMEOUT: "45000"
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: xvfb-run -a -s "-screen 0 1440x900x24" python scripts/update_flixpatrol.py
 

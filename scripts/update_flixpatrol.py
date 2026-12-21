@@ -536,9 +536,11 @@ class FlixBrowserSession:
 
 def fetch_page(session, url):
     last_error = None
-    for attempt in range(3):
+    attempts = max(1, int(os.environ.get("FLIXPATROL_PAGE_ATTEMPTS", "3")))
+    page_timeout = max(30000, int(os.environ.get("FLIXPATROL_PAGE_TIMEOUT", "90000")))
+    for attempt in range(attempts):
         try:
-            page = session.fetch(url, timeout=90000, wait_selector='h2[id^="toc-"]')
+            page = session.fetch(url, timeout=page_timeout, wait_selector='h2[id^="toc-"]')
             if page.css('h2[id^="toc-"]'):
                 return page
             raise RuntimeError("chart headings missing")
