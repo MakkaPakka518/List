@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FlixPatrol",
   "sourceUrl": "https://flixpatrol.com/top10/streaming/singapore/",
-  "updatedAt": "2026-12-21T15:09:28+00:00",
+  "updatedAt": "2026-12-21T15:12:50+00:00",
   "chartDate": "2026-12-21",
   "country": {
     "slug": "singapore",
@@ -463,7 +463,14 @@
             "sourcePath": "/title/confinement/",
             "movement": "n/a",
             "days": "13 d",
-            "mediaType": "movie"
+            "mediaType": "movie",
+            "tmdbId": 1281420,
+            "tmdbTitle": "Confinement",
+            "posterPath": "/ggxhzR3s332PwzYAKwm0xF7QKrC.jpg",
+            "backdropPath": "/U2AlzNBdYCjQ1RMHlSYiqzxvW3.jpg",
+            "releaseDate": "2022-01-01",
+            "rating": 0.0,
+            "description": "Chris Taro is sentenced to twenty five years in prison for aggravated robbery and felony murder. Placed in solitary confinement, he must find a way to cope within the 8 by 10 box he now resides in."
           }
         ],
         "tv": [

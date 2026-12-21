@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FlixPatrol",
   "sourceUrl": "https://flixpatrol.com/top10/",
-  "updatedAt": "2026-12-21T15:09:21+00:00",
+  "updatedAt": "2026-12-21T15:12:44+00:00",
   "chartDate": "2026-12-21",
   "country": {
     "slug": "world",
@@ -2933,7 +2933,14 @@
             "sourcePath": "/title/silent-night/",
             "movement": "",
             "days": "",
-            "mediaType": "movie"
+            "mediaType": "movie",
+            "tmdbId": 478326,
+            "tmdbTitle": "平安夜",
+            "posterPath": "/6yQ2ZVmNFCbAXRbDLiFmZikkYtk.jpg",
+            "backdropPath": "/m1jqHtozru9BioJTrJ1kSZA3JOO.jpg",
+            "releaseDate": "2017-11-24",
+            "rating": 6.984,
+            "description": "亚当在圣诞前夕踏上了从荷兰返乡的旅途。大家看到亚当归来，都意外而欣喜，却不知他早已有所打算。他计划带着怀孕的女友阿西娅移居荷兰，在那里开一家公司，开始新生活。父亲知道后虽不说什么，却也是忧心忡忡。半辈子漂泊在德国打工的他，不但没有挣到大钱，还落了一身的病。多年来，他一直缺席孩子们的成长过程，让妻子承受巨大压力，返乡后又难以找回父亲应有的角色。他怕自己的孩子也一样遭遇失败：既不能被当地人认同，也不被家里人认可。在一场热闹的圣诞晚宴过后，很多不为人知的真相浮出了水面，喧闹的节日气氛背后，隐藏着每个人的不如意与失落感。亚当原以为自己拥有的一切瞬间化为泡影，他也终于懂得，为了实现梦想，要付出远高于预期的代价......"
           }
         ]
       }

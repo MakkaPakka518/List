@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FlixPatrol",
   "sourceUrl": "https://flixpatrol.com/top10/streaming/south-korea/",
-  "updatedAt": "2026-12-21T15:09:30+00:00",
+  "updatedAt": "2026-12-21T15:12:51+00:00",
   "chartDate": "2026-12-21",
   "country": {
     "slug": "south-korea",
@@ -303,7 +303,14 @@
             "sourcePath": "/title/nobody/",
             "movement": "–",
             "days": "11 d",
-            "mediaType": "movie"
+            "mediaType": "movie",
+            "tmdbId": 615457,
+            "tmdbTitle": "小人物",
+            "posterPath": "/wxoXmqbuYQHvxk8qR6ya89EXNBc.jpg",
+            "backdropPath": "/61MrK5U4w4MVL1vfwoG12zYPJ8B.jpg",
+            "releaseDate": "2021-03-18",
+            "rating": 7.842,
+            "description": "作为一家之主的哈奇是个无名之辈。这位郊区的一家之主被大多数人无视，从不引人注目。当两个罪犯深夜闯入他家时，他发现自己无力保护自己和家人，因为他想不惜一切代价避免暴力。因此，他的儿子布雷迪失望地疏远了他，妻子贝卡也与他更加疏离。然而，这次入室盗窃触动了哈奇。他突然怒火中烧，揭示出深藏的黑暗面，驱使他走上了一条充满暴力的道路……"
           }
         ],
         "tv": [
@@ -328,7 +335,14 @@
             "sourcePath": "/title/good-partner/",
             "movement": "–",
             "days": "112 d",
-            "mediaType": "tv"
+            "mediaType": "tv",
+            "tmdbId": 243761,
+            "tmdbTitle": "好搭档",
+            "posterPath": "/jUeYRaRi8ARcHl2bHg4mZt8u2Js.jpg",
+            "backdropPath": "/lmr79Dvaa5efF5rtDqUbLWCUfa8.jpg",
+            "releaseDate": "2024-07-12",
+            "rating": 8.2,
+            "description": "讲述明星律师车恩京和新人律师之间冰冷而炽热的法庭办公室电视剧。描述了面对人生计划中没有的意外离别的人们、在解散家庭的瞬间发生的两难境地。在冷酷的人生平衡游戏中，想要选最好的离婚律师们的故事。"
           },
           {
             "rank": 3,
@@ -1305,7 +1319,15 @@
             "title": "My Sibling's Romance",
             "sourcePath": "/title/my-siblings-romance/",
             "movement": "-2",
-            "days": "23 d"
+            "days": "23 d",
+            "tmdbId": 247085,
+            "tmdbTitle": "恋爱兄妹",
+            "mediaType": "tv",
+            "posterPath": "/cEOEaDC7DyDuEWVZWmGg8Mp6AVM.jpg",
+            "backdropPath": "/ldHcV7o7SoYYA9V1NRLfbbezpCY.jpg",
+            "releaseDate": "2024-03-01",
+            "rating": 7.4,
+            "description": "兄妹们聚在一起互相寻找恋人的家庭干预恋爱真人秀节目。到底家属在场会成为恋爱的障碍，还是帮助呢？"
           },
           {
             "rank": 7,
