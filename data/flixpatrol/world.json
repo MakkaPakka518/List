@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FlixPatrol",
   "sourceUrl": "https://flixpatrol.com/top10/",
-  "updatedAt": "2026-12-21T23:44:31+00:00",
-  "chartDate": "2026-12-21",
+  "updatedAt": "2026-12-22T22:16:44+00:00",
+  "chartDate": "2026-12-22",
   "country": {
     "slug": "world",
     "name": "Worldwide"
@@ -135,21 +135,6 @@
           },
           {
             "rank": 9,
-            "title": "The Chosen: The Three Kings",
-            "sourcePath": "/title/the-chosen-the-three-kings/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1822888,
-            "tmdbTitle": "天选者们：三王来朝",
-            "posterPath": "/68wIJ4lJNkzOyZV2w5HOQmw907R.jpg",
-            "backdropPath": "/irEK1gTqnUwvkM1tSvJVSRY5XIh.jpg",
-            "releaseDate": "2026-12-14",
-            "rating": 7.1,
-            "description": "东方三位君王循着预言之星前去朝拜幼王，并冒着触怒希律王的风险全力保护他。"
-          },
-          {
-            "rank": 10,
             "title": "A Deadly Affair: The Pamela Smart Story",
             "sourcePath": "/title/a-deadly-affair-the-pamela-smart-story/",
             "movement": "",
@@ -162,6 +147,21 @@
             "releaseDate": "2026-12-16",
             "rating": 6.545,
             "description": "1991 年，格雷格·斯马特在新罕布什尔州他与妻子帕梅拉共同居住的家中中枪身亡。数月之内，帕梅拉和她十几岁的情人比利·弗林被指控谋杀了他。被称为\"美国最受憎恨的女人\"的帕梅拉，成了一场令举国屏息关注的审判的焦点人物。"
+          },
+          {
+            "rank": 10,
+            "title": "The Chosen: The Three Kings",
+            "sourcePath": "/title/the-chosen-the-three-kings/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1822888,
+            "tmdbTitle": "天选者们：三王来朝",
+            "posterPath": "/68wIJ4lJNkzOyZV2w5HOQmw907R.jpg",
+            "backdropPath": "/irEK1gTqnUwvkM1tSvJVSRY5XIh.jpg",
+            "releaseDate": "2026-12-14",
+            "rating": 7.1,
+            "description": "东方三位君王循着预言之星前去朝拜幼王，并冒着触怒希律王的风险全力保护他。"
           }
         ],
         "tv": [
@@ -212,18 +212,18 @@
           },
           {
             "rank": 4,
-            "title": "From",
-            "sourcePath": "/title/from/",
+            "title": "Unaccustomed Earth",
+            "sourcePath": "/title/unaccustomed-earth/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 124364,
-            "tmdbTitle": "梦魇绝镇",
-            "posterPath": "/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg",
-            "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-            "releaseDate": "2022-02-20",
-            "rating": 8.491,
-            "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。"
+            "tmdbId": 289729,
+            "tmdbTitle": "反常的世界",
+            "posterPath": "/poK1U52Gv0hxsmdBswoKQCPLbik.jpg",
+            "backdropPath": "/j7nDanVJwMtdXDtTGeIzwEUjGI1.jpg",
+            "releaseDate": "2026-12-17",
+            "rating": 5.8,
+            "description": "一场健康危机迫使这位尽职尽责的母亲及其家人回到美国，面对颠覆其印度裔美国社区的隐藏欲望。"
           },
           {
             "rank": 5,
@@ -242,6 +242,21 @@
           },
           {
             "rank": 6,
+            "title": "From",
+            "sourcePath": "/title/from/",
+            "movement": "",
+            "days": "",
+            "mediaType": "tv",
+            "tmdbId": 124364,
+            "tmdbTitle": "梦魇绝镇",
+            "posterPath": "/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg",
+            "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+            "releaseDate": "2022-02-20",
+            "rating": 8.491,
+            "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。"
+          },
+          {
+            "rank": 7,
             "title": "Grifters",
             "sourcePath": "/title/grifters/",
             "movement": "",
@@ -256,22 +271,22 @@
             "description": "身无分文又深陷家庭债务的加布里埃尔受够了这样的日子，于是忍不住想和一帮薅客朋友同流合污，靠网络诈骗过上奢华的生活。"
           },
           {
-            "rank": 7,
-            "title": "Unaccustomed Earth",
-            "sourcePath": "/title/unaccustomed-earth/",
+            "rank": 8,
+            "title": "The Cage",
+            "sourcePath": "/title/the-cage-2024/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 289729,
-            "tmdbTitle": "反常的世界",
-            "posterPath": "/poK1U52Gv0hxsmdBswoKQCPLbik.jpg",
-            "backdropPath": "/j7nDanVJwMtdXDtTGeIzwEUjGI1.jpg",
-            "releaseDate": "2026-12-17",
-            "rating": 5.8,
-            "description": "一场健康危机迫使这位尽职尽责的母亲及其家人回到美国，面对颠覆其印度裔美国社区的隐藏欲望。"
+            "tmdbId": 230003,
+            "tmdbTitle": "笼中格斗王",
+            "posterPath": "/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
+            "backdropPath": "/w8Gvsofc6Shl7fmRgBKdr96Ou9a.jpg",
+            "releaseDate": "2024-11-08",
+            "rating": 6.574,
+            "description": "梦想成为职业选手的年轻格斗士难以得到认可，直到一场意想不到的格斗让他有机会参加重量级比赛，并在笼中对战残酷的对手。"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "title": "Pride and Prejudice",
             "sourcePath": "/title/pride-and-prejudice-2026/",
             "movement": "",
@@ -286,7 +301,7 @@
             "description": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "title": "Lioness",
             "sourcePath": "/title/lioness/",
             "movement": "",
@@ -299,21 +314,6 @@
             "releaseDate": "2023-07-23",
             "rating": 8.275,
             "description": "本剧基于一个真实的CIA项目，在该项目中，女性被训练来渗透恐怖组织和犯罪网络。故事讲述Cruz Manuelos，一名经验不足但充满热情的海军陆战队士兵，她被CIA招募加入了「母狮」战斗小队，试图从内部瓦解一个恐怖组织。Joe是一位意志坚强、不屈不挠的女性，CIA「母狮」项目的站长。她负责训练、管理和领导手下的女性特工。"
-          },
-          {
-            "rank": 10,
-            "title": "The Cage",
-            "sourcePath": "/title/the-cage-2024/",
-            "movement": "",
-            "days": "",
-            "mediaType": "tv",
-            "tmdbId": 230003,
-            "tmdbTitle": "笼中格斗王",
-            "posterPath": "/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
-            "backdropPath": "/w8Gvsofc6Shl7fmRgBKdr96Ou9a.jpg",
-            "releaseDate": "2024-11-08",
-            "rating": 6.574,
-            "description": "梦想成为职业选手的年轻格斗士难以得到认可，直到一场意想不到的格斗让他有机会参加重量级比赛，并在笼中对战残酷的对手。"
           }
         ]
       }
@@ -459,38 +459,23 @@
           },
           {
             "rank": 10,
-            "title": "90 Day Fiancé: The Other Way",
-            "sourcePath": "/title/90-day-fiance-the-other-way/",
+            "title": "Mother",
+            "sourcePath": "/title/mother-2016/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 90046,
-            "tmdbTitle": "离开美国结婚去",
-            "posterPath": "/jw4KDjNmpBnMd7fEjbz9qTUmKJS.jpg",
-            "backdropPath": "/9jmxvWOt5xTjrJ03FNmViZCuZ5f.jpg",
-            "releaseDate": "2019-06-03",
-            "rating": 7.8,
-            "description": "美国人以爱的名义移居国外。将他们在美国连根拔起的生活会得到回报，还是他们会心碎地收拾行囊搬回美国？"
+            "tmdbId": 68569,
+            "tmdbTitle": "Anne",
+            "posterPath": "/r3yJ5rWvoKPogrgdEDQFzdYsOxG.jpg",
+            "backdropPath": "/mZD8Y1qlVUY7kwExzdUgZXjiyOK.jpg",
+            "releaseDate": "2016-10-25",
+            "rating": 8.4,
+            "description": "7 yaşındaki Melek, pavyonda çalışan annesi Şule ve onun zalim sevgilisi Cengiz'le aynı evde yaşamakta ve sistemli olarak dayak ve işkenceye maruz kalmaktadır. Minik kız ne yaşarsa yaşasın minik tavşanı Pamuk'la ve hayal ettiklerini yazdığı defterle mutlu olmaya çalışmakta ve bir gün hayatının tamamen değişeceğine inanarak hayaller kurmaktan hiç vazgeçmemektedir. Yeterince beslenemediği için çok çelimsiz ve bakımsız görünen minik Melek ile Zeynep arasında çok özel bir bağ kurulur. Zeynep aslında turna kuşlarını fotoğraflayan, soğuk duruşlu, duygularını pek belli etmeyen bir fotoğraf sanatçısıdır. Bir üniversiteye proje sunmuş ve onun onaylanmasını beklerken de geçici olarak okulda ücretli öğretmenlik yapmaya başlamıştır. Kız kardeşleri ve annesi ile 10 yıldır görüşmüyordur. Melek'in son olarak ölüme terk edilmesi Zeynep'in bütün gelecek planlarını değiştirmesine neden olur."
           }
         ],
         "movies": [
           {
             "rank": 1,
-            "title": "Dune",
-            "sourcePath": "/title/dune-2021/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 438631,
-            "tmdbTitle": "沙丘",
-            "posterPath": "/yyrBBEHvwdJEgNgALxuh0EyWmsN.jpg",
-            "backdropPath": "/h61Kc0NC7d90jNwXfBx5js7DnSQ.jpg",
-            "releaseDate": "2021-09-15",
-            "rating": 7.786,
-            "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。"
-          },
-          {
-            "rank": 2,
             "title": "Dune: Part Two",
             "sourcePath": "/title/dune-part-two/",
             "movement": "",
@@ -503,6 +488,21 @@
             "releaseDate": "2024-02-27",
             "rating": 8.1,
             "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪与契妮及弗雷曼人结盟，踏上向摧毁其家族的阴谋者复仇之路。面对挚爱与已知宇宙命运之间的抉择，他必须努力阻止自己预见的可怕未来。"
+          },
+          {
+            "rank": 2,
+            "title": "Dune",
+            "sourcePath": "/title/dune-2021/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 438631,
+            "tmdbTitle": "沙丘",
+            "posterPath": "/yyrBBEHvwdJEgNgALxuh0EyWmsN.jpg",
+            "backdropPath": "/h61Kc0NC7d90jNwXfBx5js7DnSQ.jpg",
+            "releaseDate": "2021-09-15",
+            "rating": 7.786,
+            "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。"
           },
           {
             "rank": 3,
@@ -521,21 +521,6 @@
           },
           {
             "rank": 4,
-            "title": "Harry Potter and the Philosopher's Stone",
-            "sourcePath": "/title/harry-potter-and-the-philosophers-stone/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 671,
-            "tmdbTitle": "哈利·波特与魔法石",
-            "posterPath": "/vq3E1U5WmAIPpqBoUHi77zYVIij.jpg",
-            "backdropPath": "/qrKcg4CbBm3165QNT3kQWQnqlTM.jpg",
-            "releaseDate": "2001-11-16",
-            "rating": 7.906,
-            "description": "从小失去双亲的哈利·波特一直寄住在姨妈一家，直到11岁生日那天，他意外得知自己是一名巫师，并收到了霍格沃茨魔法学校的入学通知。在海格的带领下，哈利第一次走进神奇的魔法世界，也得知父母当年死于黑巫师伏地魔之手，而自己却奇迹般地从袭击中幸存。进入霍格沃茨后，哈利与罗恩·韦斯莱、赫敏·格兰杰成为好友，开始学习魔法并展现出出色的魁地奇天赋。与此同时，三人发现学校里一只三头犬守护着某个秘密，而一块拥有神奇力量的“魔法石”似乎正成为某股黑暗势力的目标……"
-          },
-          {
-            "rank": 5,
             "title": "Michael",
             "sourcePath": "/title/michael-2026/",
             "movement": "",
@@ -550,7 +535,7 @@
             "description": "　　本片将通过一段从未展现过的深度视角，真实记录传奇巨星迈克尔·杰克逊的复杂人生。影片不仅再现了他最具标志性的艺术表演瞬间，更深入挖掘了他的内心世界——从天才神童的成长阵痛到全球偶像背后的争议与坚韧，全面呈现这位伟大艺术家的辉煌与坎坷。"
           },
           {
-            "rank": 6,
+            "rank": 5,
             "title": "Resident Evil",
             "sourcePath": "/title/resident-evil-2026/",
             "movement": "",
@@ -565,7 +550,7 @@
             "description": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？"
           },
           {
-            "rank": 7,
+            "rank": 6,
             "title": "Spider-Man: Brand New Day",
             "sourcePath": "/title/spider-man-brand-new-day/",
             "movement": "",
@@ -580,7 +565,7 @@
             "description": "《蜘蛛侠：英雄无归》事件四年后，世界已经忘记了彼得·帕克的存在。他独自生活在纽约，将全部精力投入打击犯罪，成为一名全职蜘蛛侠。然而，看着昔日好友各自开启新的生活，长期的孤独与日益沉重的责任让彼得承受着巨大的压力，他的身体也开始发生难以控制的异常变化。与此同时，一名行踪难以察觉的强大敌人正悄然威胁着纽约及他所珍视的人。面对身体的异变与不断逼近的危机，彼得不得不独自迎接新的挑战……"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "title": "Tuner",
             "sourcePath": "/title/tuner/",
             "movement": "",
@@ -595,22 +580,22 @@
             "description": "　　一位才华横溢的钢琴调音师，发现自己精湛的钢琴调音技艺可以用于破解保险箱，由此他的生活发生了翻天覆地的变化。"
           },
           {
-            "rank": 9,
-            "title": "Harry Potter and the Chamber of Secrets",
-            "sourcePath": "/title/harry-potter-and-the-chamber-of-secrets/",
+            "rank": 8,
+            "title": "Harry Potter and the Philosopher's Stone",
+            "sourcePath": "/title/harry-potter-and-the-philosophers-stone/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 672,
-            "tmdbTitle": "哈利·波特与密室",
-            "posterPath": "/7qcNYD8yQEbCmdDv7oI2xDJOCid.jpg",
-            "backdropPath": "/7tbeoSTWW2cWPecjQo9fcdf0Hzv.jpg",
-            "releaseDate": "2002-11-13",
-            "rating": 7.711,
-            "description": "暑假期间，家养小精灵多比突然出现在哈利面前，警告他不要返回霍格沃茨，否则将面临巨大的危险。哈利没有听从劝告，仍与罗恩、赫敏开始了第二学年的生活。然而不久后，学校接连发生离奇的石化事件，墙上还出现了“密室已经被打开”的警告，而哈利也开始听见一种只有自己能够听到的神秘声音。传说霍格沃茨创办人之一萨拉查·斯莱特林曾在学校中留下一个密室，只有他的继承人才能开启。由于哈利意外展现出与蛇交流的能力，越来越多的人开始怀疑他与事件有关。为了查明真相，哈利、罗恩和赫敏开始追查密室以及霍格沃茨五十年前的一段往事……"
+            "tmdbId": 671,
+            "tmdbTitle": "哈利·波特与魔法石",
+            "posterPath": "/vq3E1U5WmAIPpqBoUHi77zYVIij.jpg",
+            "backdropPath": "/qrKcg4CbBm3165QNT3kQWQnqlTM.jpg",
+            "releaseDate": "2001-11-16",
+            "rating": 7.906,
+            "description": "从小失去双亲的哈利·波特一直寄住在姨妈一家，直到11岁生日那天，他意外得知自己是一名巫师，并收到了霍格沃茨魔法学校的入学通知。在海格的带领下，哈利第一次走进神奇的魔法世界，也得知父母当年死于黑巫师伏地魔之手，而自己却奇迹般地从袭击中幸存。进入霍格沃茨后，哈利与罗恩·韦斯莱、赫敏·格兰杰成为好友，开始学习魔法并展现出出色的魁地奇天赋。与此同时，三人发现学校里一只三头犬守护着某个秘密，而一块拥有神奇力量的“魔法石”似乎正成为某股黑暗势力的目标……"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "title": "Breeder",
             "sourcePath": "/title/breeder-2026/",
             "movement": "",
@@ -623,6 +608,21 @@
             "releaseDate": "2026-10-28",
             "rating": 7.043,
             "description": "大学研究员罗素致力于研发拯救濒危蜜蜂的技术，却苦于资金短缺。贵宾犬饲养员帕蒂主动提出资助，并邀请他前往偏僻农场。罗素很快发现，这笔资助背后隐藏着一项骇人的人类繁殖计划。"
+          },
+          {
+            "rank": 10,
+            "title": "Top Gun: Maverick",
+            "sourcePath": "/title/top-gun-maverick/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 361743,
+            "tmdbTitle": "壯志凌雲：獨行俠",
+            "posterPath": "/uLDbbS5ohRFD2yDfA9o4sYX5OcQ.jpg",
+            "backdropPath": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+            "releaseDate": "2022-05-21",
+            "rating": 8.158,
+            "description": "海军顶尖飞行员皮特·“独行侠”·米切尔继续担任试飞员，拒绝晋升。在奉命训练一批顶尖毕业生执行特殊任务时，他遇到了已故战友“笨鹅”的儿子。面对过去的心结与未知的挑战，他必须带领队员完成一项生死任务。"
           }
         ]
       }
@@ -678,21 +678,6 @@
           },
           {
             "rank": 4,
-            "title": "The Fantastic 4: First Steps",
-            "sourcePath": "/title/the-fantastic-4-first-steps/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 617126,
-            "tmdbTitle": "神奇四侠：初露锋芒",
-            "posterPath": "/63ZbwVdLPG8zjyMCqvhzVtDdL0W.jpg",
-            "backdropPath": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-            "releaseDate": "2025-07-23",
-            "rating": 6.916,
-            "description": "在一个充满1960年代复古未来主义色彩的世界中，神奇四侠必须在英雄使命与家庭羁绊之间取得平衡，共同抵御企图吞噬地球的宇宙神明行星吞噬者及其使者银影侠。改编自漫威漫画旗下《神奇四侠》系列漫画及相关角色。"
-          },
-          {
-            "rank": 5,
             "title": "Avengers: Infinity War",
             "sourcePath": "/title/avengers-infinity-war/",
             "movement": "",
@@ -705,6 +690,21 @@
             "releaseDate": "2018-04-25",
             "rating": 8.2,
             "description": "随着强大的灭霸即将给宇宙带来毁灭，复仇者联盟及其超级英雄盟友将赌上一切，迎接一场史无前例的终极对决。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。"
+          },
+          {
+            "rank": 5,
+            "title": "The Fantastic 4: First Steps",
+            "sourcePath": "/title/the-fantastic-4-first-steps/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 617126,
+            "tmdbTitle": "神奇四侠：初露锋芒",
+            "posterPath": "/63ZbwVdLPG8zjyMCqvhzVtDdL0W.jpg",
+            "backdropPath": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+            "releaseDate": "2025-07-23",
+            "rating": 6.916,
+            "description": "在一个充满1960年代复古未来主义色彩的世界中，神奇四侠必须在英雄使命与家庭羁绊之间取得平衡，共同抵御企图吞噬地球的宇宙神明行星吞噬者及其使者银影侠。改编自漫威漫画旗下《神奇四侠》系列漫画及相关角色。"
           },
           {
             "rank": 6,
@@ -723,6 +723,21 @@
           },
           {
             "rank": 7,
+            "title": "The Dog Stars",
+            "sourcePath": "/title/the-dog-stars/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1384216,
+            "tmdbTitle": "末世行者",
+            "posterPath": "/o3TY0dc236CM7eMwAsyghcXIzBL.jpg",
+            "backdropPath": "/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
+            "releaseDate": "2026-08-26",
+            "rating": 7.226,
+            "description": "改编自彼得·海勒的同名小说。在残酷的末世中，年轻飞行员希格与军事生存专家班格利建立了一个与世隔绝的居所。当一段神秘的无线电信号传来，希格决定踏入未知世界，寻找他仍然相信存在的希望与人性。"
+          },
+          {
+            "rank": 8,
             "title": "Thunderbolts*",
             "sourcePath": "/title/thunderbolts/",
             "movement": "",
@@ -737,7 +752,7 @@
             "description": "娜塔莎牺牲后，叶莲娜·贝洛娃始终无法释怀，也逐渐厌倦替瓦伦蒂娜执行秘密任务。一次行动中，她与约翰·沃克、幽灵和模仿大师相遇，发现彼此竟被安排互相灭口。随着巴基·巴恩斯、红色守卫者阿列克谢和神秘男子鲍勃卷入，一群各怀心事的反英雄被迫联手，共同面对一场危机。改编自漫威漫画旗下《雷霆特攻队》系列漫画及相关角色。"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "title": "Home Alone 4",
             "sourcePath": "/title/home-alone-4/",
             "movement": "",
@@ -752,34 +767,19 @@
             "description": "凯文的父母即将离婚，他决定前往父亲女友娜塔莉的豪宅共度圣诞节。与此同时，老对手马夫和同伙企图闯入豪宅行窃。凯文再次施展各种机关陷阱，阻止他们的阴谋，并努力让父母重归于好。"
           },
           {
-            "rank": 9,
-            "title": "How the Grinch Stole Christmas",
-            "sourcePath": "/title/how-the-grinch-stole-christmas-2000/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 8871,
-            "tmdbTitle": "圣诞怪杰",
-            "posterPath": "/qpMXpWzpT8d7P0RD5j0vLo7LcNo.jpg",
-            "backdropPath": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-            "releaseDate": "2000-11-17",
-            "rating": 6.783,
-            "description": "　　在遥远的松饼山上，有一个胡谷镇，镇民们最爱的圣诞节眼看就要到了，镇上张灯结彩，喜气洋洋，每个人都沉浸在筹备圣诞节的快乐中。然而，在胡谷镇以北的一个垃圾山上，住着一个人人都害怕的“怪物”——格林奇（金·凯瑞 Jim Carrey 饰）。他深居简出，只跟一条狗过活；他心胸狭窄，心脏只有正常人的四分之一大；他讨厌胡谷镇，更讨厌圣诞节。经常捉弄镇民的他，在一次大闹胡谷镇中，认识了小女孩辛蒂（泰勒·摩森 Taylor Momsen 饰）。\r 　　今年的圣诞节正好是胡谷镇建镇一千年纪念，家家户户都在准备迎接这场圣诞盛宴。辛蒂邀请格林奇到镇上参加派对，但是一个误会使格林奇愤怒离开。他决定要报复镇民，在圣诞节那天，他带上他的狗麦克斯，乔装成圣诞老人和驯鹿的样子，悄悄地潜入胡谷镇……"
-          },
-          {
             "rank": 10,
-            "title": "The Dog Stars",
-            "sourcePath": "/title/the-dog-stars/",
+            "title": "Deadpool & Wolverine",
+            "sourcePath": "/title/deadpool-wolverine/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 1384216,
-            "tmdbTitle": "末世行者",
-            "posterPath": "/o3TY0dc236CM7eMwAsyghcXIzBL.jpg",
-            "backdropPath": "/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
-            "releaseDate": "2026-08-26",
-            "rating": 7.226,
-            "description": "改编自彼得·海勒的同名小说。在残酷的末世中，年轻飞行员希格与军事生存专家班格利建立了一个与世隔绝的居所。当一段神秘的无线电信号传来，希格决定踏入未知世界，寻找他仍然相信存在的希望与人性。"
+            "tmdbId": 533535,
+            "tmdbTitle": "死侍与金刚狼",
+            "posterPath": "/kHYkLHSkI5h5mrkUZJul4qVMoKv.jpg",
+            "backdropPath": "/wNa8cZp4fjF5Fa1oE5HhF6Km7kK.jpg",
+            "releaseDate": "2024-07-24",
+            "rating": 7.579,
+            "description": "韦德·威尔逊告别了雇佣兵死侍的身份，过着平凡的生活。当自己的宇宙面临生存危机，他不得不重新穿上战衣，并说服不情愿的金刚狼与自己并肩作战。改编自漫威漫画旗下角色死侍与金刚狼及相关漫画。"
           }
         ],
         "tv": [
@@ -875,18 +875,18 @@
           },
           {
             "rank": 7,
-            "title": "Tokyo Revengers",
-            "sourcePath": "/title/tokyo-revengers-2021/",
+            "title": "Bluey Compilations",
+            "sourcePath": "/title/bluey-compilations/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 105009,
-            "tmdbTitle": "东京复仇者",
-            "posterPath": "/1I8o9D2qApYeSlEjquBnsXT0LWV.jpg",
-            "backdropPath": "/a4MW4DzvP2eRizrx4OzOoIHu7Eg.jpg",
-            "releaseDate": "2021-04-11",
-            "rating": 8.4,
-            "description": "东京卍复仇者动画全集改编自同名漫画，2021年4月播出。 主角‧武道做什么事情都不顺，又住在破旧老公寓里，从电视上得知国中时期的前女友‧日向无端卷入帮派火拼而身亡。某天他在月台等车，居然跌落铁轨，正他以为自己死定了，回神之后却发现自己回到12年前的国中时期。后来又遇上了日向的弟弟‧直人，告诉他12年后发生的事实，要求他要保护姐姐，双方握手之后他又再次回到现代。"
+            "tmdbId": 328337,
+            "tmdbTitle": "Bluey Compilations",
+            "posterPath": "/z8zjrJmRg85M0so5VqOhrFBbFfO.jpg",
+            "backdropPath": "/gCXOGe2gv1iBkG6SkHs11ViSkRS.jpg",
+            "releaseDate": "2026-07-02",
+            "rating": 8.6,
+            "description": "In this series of compilations, Bluey uses her limitless energy to play games that unfold in hilarious ways, bringing her family and the whole neighborhood into her world of fun."
           },
           {
             "rank": 8,
@@ -905,33 +905,33 @@
           },
           {
             "rank": 9,
-            "title": "Bluey Compilations",
-            "sourcePath": "/title/bluey-compilations/",
+            "title": "The Simpsons",
+            "sourcePath": "/title/the-simpsons/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 328337,
-            "tmdbTitle": "Bluey Compilations",
-            "posterPath": "/z8zjrJmRg85M0so5VqOhrFBbFfO.jpg",
-            "backdropPath": "/gCXOGe2gv1iBkG6SkHs11ViSkRS.jpg",
-            "releaseDate": "2026-07-02",
-            "rating": 8.6,
-            "description": "In this series of compilations, Bluey uses her limitless energy to play games that unfold in hilarious ways, bringing her family and the whole neighborhood into her world of fun."
+            "tmdbId": 456,
+            "tmdbTitle": "辛普森一家",
+            "posterPath": "/5NW6rUmsJSxtcdL3FgF6vq9Aanr.jpg",
+            "backdropPath": "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+            "releaseDate": "1989-12-17",
+            "rating": 8.027,
+            "description": "辛普森一家是来自美国普通的五口之家，荷马是春田镇核能工厂的安全检查员，母亲马芝曾经是一个很有思想的女性，自从嫁给荷马后渐渐地适应了主妇生活的定式。巴特是家中的长子，天性顽皮的巴特经常爱玩一些恶作剧，以至于经常惹麻烦。妹妹丽莎是一个很聪明的孩子，同时还是素食主义者，佛教徒，爵士乐。小女马姬是一个永远长不大的孩子。故事设定于虚构小镇春田镇，从许多角度对美国的文化与社会、人的条件和电视本身进行了幽默的嘲讽，经久不衰。"
           },
           {
             "rank": 10,
-            "title": "The Kardashians",
-            "sourcePath": "/title/the-kardashians/",
+            "title": "Tokyo Revengers",
+            "sourcePath": "/title/tokyo-revengers-2021/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 154521,
-            "tmdbTitle": "卡戴珊家族",
-            "posterPath": "/v8D56NOVuoYoGLurqgpnXD9Og3r.jpg",
-            "backdropPath": "/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
-            "releaseDate": "2022-04-14",
-            "rating": 8.472,
-            "description": "你所认识和爱的家庭在这里推出了一个全新的系列，为他们的生活提供了一个全方位的通道。克里斯、考特尼、金、科洛埃、肯德尔和凯莉把摄像机带回来，揭露头条新闻背后的真相。从经营数十亿美元企业的巨大压力，到季后赛和辍学带来的欢闹乐趣，这部电视剧以一个引人入胜的诚实爱情和生活故事吸引观众。"
+            "tmdbId": 105009,
+            "tmdbTitle": "东京复仇者",
+            "posterPath": "/1I8o9D2qApYeSlEjquBnsXT0LWV.jpg",
+            "backdropPath": "/a4MW4DzvP2eRizrx4OzOoIHu7Eg.jpg",
+            "releaseDate": "2021-04-11",
+            "rating": 8.4,
+            "description": "东京卍复仇者动画全集改编自同名漫画，2021年4月播出。 主角‧武道做什么事情都不顺，又住在破旧老公寓里，从电视上得知国中时期的前女友‧日向无端卷入帮派火拼而身亡。某天他在月台等车，居然跌落铁轨，正他以为自己死定了，回神之后却发现自己回到12年前的国中时期。后来又遇上了日向的弟弟‧直人，告诉他12年后发生的事实，要求他要保护姐姐，双方握手之后他又再次回到现代。"
           }
         ]
       }
@@ -1017,21 +1017,6 @@
           },
           {
             "rank": 6,
-            "title": "The Beast",
-            "sourcePath": "/title/the-beast-2026/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1185344,
-            "tmdbTitle": "野兽座驾",
-            "posterPath": "/lirxoB1mUudUCTGW3oCLqNilCh6.jpg",
-            "backdropPath": "/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
-            "releaseDate": "2026-10-08",
-            "rating": 5.051,
-            "description": "不明身份武装势力在美国发动政变，全国陷入紧急状态。美国总统与受伤的特勤局探员被困在号称“野兽”的总统装甲座驾里，前有堵截后有追兵，身边就是绝境。总统不得不亲自驾驶这辆顶级防弹车，解锁它全部的机密攻击性能，一路杀出重围，既要救下受伤的探员、与妻子汇合，还要阻止这场颠覆国家的致命阴谋。"
-          },
-          {
-            "rank": 7,
             "title": "57 Seconds",
             "sourcePath": "/title/57-seconds/",
             "movement": "",
@@ -1044,6 +1029,21 @@
             "releaseDate": "2023-09-29",
             "rating": 6.151,
             "description": "当一位科技博主接受了一位科技大师的采访并停止了对他的攻击时，他发现了一枚神秘的戒指，可以将他带回到 57 秒的过去。"
+          },
+          {
+            "rank": 7,
+            "title": "The Beast",
+            "sourcePath": "/title/the-beast-2026/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1185344,
+            "tmdbTitle": "野兽座驾",
+            "posterPath": "/lirxoB1mUudUCTGW3oCLqNilCh6.jpg",
+            "backdropPath": "/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
+            "releaseDate": "2026-10-08",
+            "rating": 5.051,
+            "description": "不明身份武装势力在美国发动政变，全国陷入紧急状态。美国总统与受伤的特勤局探员被困在号称“野兽”的总统装甲座驾里，前有堵截后有追兵，身边就是绝境。总统不得不亲自驾驶这辆顶级防弹车，解锁它全部的机密攻击性能，一路杀出重围，既要救下受伤的探员、与妻子汇合，还要阻止这场颠覆国家的致命阴谋。"
           },
           {
             "rank": 8,
@@ -1094,21 +1094,6 @@
         "tv": [
           {
             "rank": 1,
-            "title": "Beast Games",
-            "sourcePath": "/title/beast-games/",
-            "movement": "",
-            "days": "",
-            "mediaType": "tv",
-            "tmdbId": 249522,
-            "tmdbTitle": "野兽游戏",
-            "posterPath": "/9qO5kxTZ9vM6WUrslrTcYkw9Ddg.jpg",
-            "backdropPath": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-            "releaseDate": "2024-12-19",
-            "rating": 7.3,
-            "description": "1000名参赛者将展开紧张刺激的身心较量，角逐高达500万美元的现金大奖。参赛者将发挥他们的体能优势和聪明才智，在每周的比赛中存活下来，争取成为数百万美元的赢家！"
-          },
-          {
-            "rank": 2,
             "title": "Maxton Hall - The World Between Us",
             "sourcePath": "/title/maxton-hall-the-world-between-us/",
             "movement": "",
@@ -1121,6 +1106,21 @@
             "releaseDate": "2024-05-09",
             "rating": 8.269,
             "description": "改编自德国作家莫娜·卡斯滕的《拯救你》三部曲。出身普通家庭的奖学金生鲁比·贝尔进入贵族私立学校马克斯顿霍尔就读，一心希望考入牛津大学。一次意外让她撞破豪门继承人詹姆斯·博福特的秘密，两人因此产生交集。尽管身份悬殊，他们却逐渐陷入爱情。"
+          },
+          {
+            "rank": 2,
+            "title": "Beast Games",
+            "sourcePath": "/title/beast-games/",
+            "movement": "",
+            "days": "",
+            "mediaType": "tv",
+            "tmdbId": 249522,
+            "tmdbTitle": "野兽游戏",
+            "posterPath": "/9qO5kxTZ9vM6WUrslrTcYkw9Ddg.jpg",
+            "backdropPath": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+            "releaseDate": "2024-12-19",
+            "rating": 7.3,
+            "description": "1000名参赛者将展开紧张刺激的身心较量，角逐高达500万美元的现金大奖。参赛者将发挥他们的体能优势和聪明才智，在每周的比赛中存活下来，争取成为数百万美元的赢家！"
           },
           {
             "rank": 3,
@@ -1177,21 +1177,6 @@
           },
           {
             "rank": 7,
-            "title": "Nine to Six",
-            "sourcePath": "/title/nine-to-six/",
-            "movement": "",
-            "days": "",
-            "mediaType": "tv",
-            "tmdbId": 310209,
-            "tmdbTitle": "朝九晚六",
-            "posterPath": "/sbTWI3BOkEsGeSzLjEBmkKIAwTp.jpg",
-            "backdropPath": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-            "releaseDate": "2026-11-25",
-            "rating": 4.9,
-            "description": "因车辆火灾意外遭到诬陷的克罗尼克汽车次长姜以志面临降职危机，温柔年下的实习生韩善宇与赏识她能力的本部长朴贤泰出现在她的面前，只知道工作的她能否在职场政治的漩涡中找到爱情与幸福？本剧翻拍自中国大陆电视剧《理智派生活》。"
-          },
-          {
-            "rank": 8,
             "title": "Yo soy Betty, la fea",
             "sourcePath": "/title/yo-soy-betty-la-fea/",
             "movement": "",
@@ -1204,6 +1189,21 @@
             "releaseDate": "1999-10-25",
             "rating": 8.37,
             "description": "这个故事是关于比阿特丽斯平松索拉诺的。 她是一位才华横溢的程序员，但可惜，她一点也不漂亮。 贝蒂意识到她对男人没有兴趣。 她的第一次也是唯一一次浪漫来不及开始，因为它立即结束了。 久而久之，她不得不习惯这样一个事实：她注定永远是一个人。"
+          },
+          {
+            "rank": 8,
+            "title": "Nine to Six",
+            "sourcePath": "/title/nine-to-six/",
+            "movement": "",
+            "days": "",
+            "mediaType": "tv",
+            "tmdbId": 310209,
+            "tmdbTitle": "朝九晚六",
+            "posterPath": "/sbTWI3BOkEsGeSzLjEBmkKIAwTp.jpg",
+            "backdropPath": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+            "releaseDate": "2026-11-25",
+            "rating": 4.9,
+            "description": "因车辆火灾意外遭到诬陷的克罗尼克汽车次长姜以志面临降职危机，温柔年下的实习生韩善宇与赏识她能力的本部长朴贤泰出现在她的面前，只知道工作的她能否在职场政治的漩涡中找到爱情与幸福？本剧翻拍自中国大陆电视剧《理智派生活》。"
           },
           {
             "rank": 9,
@@ -1222,18 +1222,18 @@
           },
           {
             "rank": 10,
-            "title": "Call Me Bae",
-            "sourcePath": "/title/call-me-bae/",
+            "title": "Reacher",
+            "sourcePath": "/title/reacher/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 238108,
-            "tmdbTitle": "叫我宝贝",
-            "posterPath": "/4G4R3nnn4WA7rDYK2kyewxuMoPl.jpg",
-            "backdropPath": "/yN0bpU1fHXUyxIXg2FsIbeqSusx.jpg",
-            "releaseDate": "2024-09-06",
-            "rating": 6.8,
-            "description": "Bae原是一位拥有一切的公主，然而一朝生变，家族破产，她失去了所有的特权。她只能自力更生，最后进入新闻行业成为一名记者，在报道新闻中展现了更好的自己。"
+            "tmdbId": 108978,
+            "tmdbTitle": "侠探杰克",
+            "posterPath": "/1Gm9vxf6D5szIMzEY96DrDQPrMr.jpg",
+            "backdropPath": "/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
+            "releaseDate": "2022-02-03",
+            "rating": 8.131,
+            "description": "退役宪兵杰克·雷彻独自游走各地，凭借敏锐头脑与强悍身手追查案件，在一次次危机中揭开隐藏于罪案背后的阴谋。"
           }
         ]
       }
@@ -1364,6 +1364,21 @@
           },
           {
             "rank": 9,
+            "title": "Sheriff Country",
+            "sourcePath": "/title/sheriff-country/",
+            "movement": "",
+            "days": "",
+            "mediaType": "tv",
+            "tmdbId": 253391,
+            "tmdbTitle": "治安官之乡",
+            "posterPath": "/jxaaEWjQNVQPMdl9FXic3h4VZFN.jpg",
+            "backdropPath": "/ikWJFLBkmw8VodSFSJphUFbZYZY.jpg",
+            "releaseDate": "2025-10-17",
+            "rating": 7.352,
+            "description": "《烈焰国度》衍生剧。直率的治安官米奇・福克斯驻守埃奇沃特小镇，巡逻侦办罪案，同时兼顾家庭难题。她既要面对有前科、私种大麻的父亲韦斯，也要守护宣誓捍卫的社区，应对持续升级的犯罪危机。"
+          },
+          {
+            "rank": 10,
             "title": "From",
             "sourcePath": "/title/from/",
             "movement": "",
@@ -1376,21 +1391,6 @@
             "releaseDate": "2022-02-20",
             "rating": 8.491,
             "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。"
-          },
-          {
-            "rank": 10,
-            "title": "Lioness",
-            "sourcePath": "/title/lioness/",
-            "movement": "",
-            "days": "",
-            "mediaType": "tv",
-            "tmdbId": 113962,
-            "tmdbTitle": "母狮",
-            "posterPath": "/o1a87xmigWwHB7DUwnmJEFkRM6p.jpg",
-            "backdropPath": "/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg",
-            "releaseDate": "2023-07-23",
-            "rating": 8.275,
-            "description": "本剧基于一个真实的CIA项目，在该项目中，女性被训练来渗透恐怖组织和犯罪网络。故事讲述Cruz Manuelos，一名经验不足但充满热情的海军陆战队士兵，她被CIA招募加入了「母狮」战斗小队，试图从内部瓦解一个恐怖组织。Joe是一位意志坚强、不屈不挠的女性，CIA「母狮」项目的站长。她负责训练、管理和领导手下的女性特工。"
           }
         ],
         "movies": [
@@ -1411,18 +1411,18 @@
           },
           {
             "rank": 2,
-            "title": "Scary Movie",
-            "sourcePath": "/title/scary-movie-2026/",
+            "title": "Oscar Shaw",
+            "sourcePath": "/title/oscar-shaw/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 1273221,
-            "tmdbTitle": "惊声尖笑6",
-            "posterPath": "/rYJ9QzEmTqi56FBpdm0uaNps3Mi.jpg",
-            "backdropPath": "/lj6AaDqDUbzm2XJltFNHeAm2uXN.jpg",
-            "releaseDate": "2026-06-03",
-            "rating": 6.302,
-            "description": "在逃离那个似曾相识的面具杀手二十六年后，核心四人组再度成为猎杀目标，而这一次，所有恐怖电影IP都将无一幸免。"
+            "tmdbId": 1601243,
+            "tmdbTitle": "孤警追凶",
+            "posterPath": "/gojqqBnc8wnx9xa3xBgJAUfbXz8.jpg",
+            "backdropPath": "/diKBJ2kJHHfm4nmHTHhprBgfHIF.jpg",
+            "releaseDate": "2026-01-09",
+            "rating": 6.593,
+            "description": "一名退休警察为他最好的朋友的死报仇，在警察生涯中未能实现正义后，他将正义掌握在自己手中。"
           },
           {
             "rank": 3,
@@ -1441,21 +1441,6 @@
           },
           {
             "rank": 4,
-            "title": "Thieves Highway",
-            "sourcePath": "/title/thieves-highway/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1293162,
-            "tmdbTitle": "高速截击",
-            "posterPath": "/78B66xBCgmnh88d10B85uFjC88V.jpg",
-            "backdropPath": "/dhobZMNu99x2INdVA2hS9DZDKB1.jpg",
-            "releaseDate": "2025-11-07",
-            "rating": 7.5,
-            "description": "After discovering a plot to haul stolen cattle in the middle of nowhere, a desperate and isolated lawman becomes the only thing standing between a group of dangerous rustlers and a clear run to the border."
-          },
-          {
-            "rank": 5,
             "title": "Drive Through Fire",
             "sourcePath": "/title/drive-through-fire/",
             "movement": "",
@@ -1468,6 +1453,21 @@
             "releaseDate": "2026-09-11",
             "rating": 8.1,
             "description": "上过战场的老兵汤米・普尔深陷战后成瘾折磨，靠夜间代驾苟活。一晚接到惊恐女乘客，接单瞬间便遭到杀手围堵追杀。他意外撞破服务富豪的人口贩卖黑网，沦为集团灭口目标。为护女孩逃生，他在深夜城市里亡命狂飙，一边对抗训练有素的黑帮追兵，一边对抗随时爆发的战争创伤，这场深夜逃亡，既是救人，也是他的自我救赎之战。"
+          },
+          {
+            "rank": 5,
+            "title": "Scary Movie",
+            "sourcePath": "/title/scary-movie-2026/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1273221,
+            "tmdbTitle": "惊声尖笑6",
+            "posterPath": "/rYJ9QzEmTqi56FBpdm0uaNps3Mi.jpg",
+            "backdropPath": "/lj6AaDqDUbzm2XJltFNHeAm2uXN.jpg",
+            "releaseDate": "2026-06-03",
+            "rating": 6.302,
+            "description": "在逃离那个似曾相识的面具杀手二十六年后，核心四人组再度成为猎杀目标，而这一次，所有恐怖电影IP都将无一幸免。"
           },
           {
             "rank": 6,
@@ -1486,21 +1486,29 @@
           },
           {
             "rank": 7,
-            "title": "Oscar Shaw",
-            "sourcePath": "/title/oscar-shaw/",
+            "title": "Aftermath",
+            "sourcePath": "/title/aftermath-2024-2/",
             "movement": "",
             "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1601243,
-            "tmdbTitle": "孤警追凶",
-            "posterPath": "/gojqqBnc8wnx9xa3xBgJAUfbXz8.jpg",
-            "backdropPath": "/diKBJ2kJHHfm4nmHTHhprBgfHIF.jpg",
-            "releaseDate": "2026-01-09",
-            "rating": 6.593,
-            "description": "一名退休警察为他最好的朋友的死报仇，在警察生涯中未能实现正义后，他将正义掌握在自己手中。"
+            "mediaType": "movie"
           },
           {
             "rank": 8,
+            "title": "Thieves Highway",
+            "sourcePath": "/title/thieves-highway/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1293162,
+            "tmdbTitle": "高速截击",
+            "posterPath": "/78B66xBCgmnh88d10B85uFjC88V.jpg",
+            "backdropPath": "/dhobZMNu99x2INdVA2hS9DZDKB1.jpg",
+            "releaseDate": "2025-11-07",
+            "rating": 7.5,
+            "description": "After discovering a plot to haul stolen cattle in the middle of nowhere, a desperate and isolated lawman becomes the only thing standing between a group of dangerous rustlers and a clear run to the border."
+          },
+          {
+            "rank": 9,
             "title": "Coyote vs. Acme",
             "sourcePath": "/title/coyote-vs-acme/",
             "movement": "",
@@ -1515,34 +1523,12 @@
             "description": "改编自1990年《纽约客》的一篇同名文章。饱受ACME产品故障之苦的歪心狼决定反击，与律师凯文·艾弗里联手，将这家唯利是图的跨国企业告上法庭。"
           },
           {
-            "rank": 9,
-            "title": "The Courier",
-            "sourcePath": "/title/the-courier-2019/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 611914,
-            "tmdbTitle": "失控快递",
-            "posterPath": "/lmok856Wmj8MeUjuVMIln4S4SZ6.jpg",
-            "backdropPath": "/gvAX4VUnAo42vjhVQ8dcXpdWJf0.jpg",
-            "releaseDate": "2019-11-22",
-            "rating": 5.972,
-            "description": "本片由扎卡里·阿德勒执导，讲述一名快递员(柯瑞兰寇饰)发现自己运送的最新包裹是一枚炸弹，目标是一名犯罪集团老大谋杀案的目击者(奥德曼饰)后，从腐败的CIA特工和俄罗斯雇佣兵手中拯救目标。"
-          },
-          {
             "rank": 10,
-            "title": "One Mile: Chapter Two",
-            "sourcePath": "/title/one-mile-chapter-two/",
+            "title": "The Unholy Trinity",
+            "sourcePath": "/title/the-unholy-trinity/",
             "movement": "",
             "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1327690,
-            "tmdbTitle": "一英里：第二章",
-            "posterPath": "/yVw6idOG1f1kuvZ68RWhI6QmkOJ.jpg",
-            "backdropPath": "/r9dnaxt0CO7E9pAYDnaiRa8YaF3.jpg",
-            "releaseDate": "2026-02-27",
-            "rating": 6.622,
-            "description": "　　前特种部队队员丹尼被迫重返一座偏远孤岛。一个残暴又隐秘的组织为了报复，绑架了他的女儿亚历克斯，并布下天罗地网，对他展开一场步步紧逼、针对他所有行动都早有准备的残酷猎杀。"
+            "mediaType": "movie"
           }
         ]
       }
@@ -1628,18 +1614,18 @@
           },
           {
             "rank": 6,
-            "title": "Stick",
-            "sourcePath": "/title/stick-2025/",
+            "title": "Slow Horses",
+            "sourcePath": "/title/slow-horses/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 248830,
-            "tmdbTitle": "一桿入魂",
-            "posterPath": "/qGNdgWQdRzAWigtoWANIFrDLmV9.jpg",
-            "backdropPath": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-            "releaseDate": "2025-06-03",
-            "rating": 7.3,
-            "description": "普莱斯卡希尔曾经是高尔夫球界的冉冉新星，却因一次球场上的崩溃而断送了自己的职业生涯。如今的他过着浑浑噩噩的日子，直至他决定孤注一掷指导桑提—一位潜能巨大的少年天才，也许在此过程中实现自我救赎。"
+            "tmdbId": 95480,
+            "tmdbTitle": "外放特務組",
+            "posterPath": "/A3LSzbNOitRlzmRlcEnpe0tAfBm.jpg",
+            "backdropPath": "/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
+            "releaseDate": "2022-04-01",
+            "rating": 8.073,
+            "description": "该剧根据米克·赫伦的同名系列小说改编，故事围绕着军情五处内一个不正常的特务组，以及他们讨人厌的老板：臭名满天下的杰克逊·兰姆。他们在真假难辨的间谍世界中努力着，以保卫英国免受邪恶势力的侵害。"
           },
           {
             "rank": 7,
@@ -1658,18 +1644,18 @@
           },
           {
             "rank": 8,
-            "title": "Slow Horses",
-            "sourcePath": "/title/slow-horses/",
+            "title": "Stick",
+            "sourcePath": "/title/stick-2025/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 95480,
-            "tmdbTitle": "外放特務組",
-            "posterPath": "/A3LSzbNOitRlzmRlcEnpe0tAfBm.jpg",
-            "backdropPath": "/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
-            "releaseDate": "2022-04-01",
-            "rating": 8.073,
-            "description": "该剧根据米克·赫伦的同名系列小说改编，故事围绕着军情五处内一个不正常的特务组，以及他们讨人厌的老板：臭名满天下的杰克逊·兰姆。他们在真假难辨的间谍世界中努力着，以保卫英国免受邪恶势力的侵害。"
+            "tmdbId": 248830,
+            "tmdbTitle": "一桿入魂",
+            "posterPath": "/qGNdgWQdRzAWigtoWANIFrDLmV9.jpg",
+            "backdropPath": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+            "releaseDate": "2025-06-03",
+            "rating": 7.3,
+            "description": "普莱斯卡希尔曾经是高尔夫球界的冉冉新星，却因一次球场上的崩溃而断送了自己的职业生涯。如今的他过着浑浑噩噩的日子，直至他决定孤注一掷指导桑提—一位潜能巨大的少年天才，也许在此过程中实现自我救赎。"
           },
           {
             "rank": 9,
@@ -1750,36 +1736,6 @@
           },
           {
             "rank": 4,
-            "title": "A Charlie Brown Christmas",
-            "sourcePath": "/title/a-charlie-brown-christmas/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 13187,
-            "tmdbTitle": "查理布朗的圣诞节",
-            "posterPath": "/yw0c9ocBIh0741yv09Nztc5STuQ.jpg",
-            "backdropPath": "/4JZi6Ttu4Q9XmyEGRlODhOIGfuK.jpg",
-            "releaseDate": "1965-12-09",
-            "rating": 7.697,
-            "description": "圣诞节就要到了，查理·布朗觉得很沮丧，因为他不知道什么是圣诞节。露茜让查理·布朗亲自参加一些圣诞活动，并让他做圣诞演出的表演，为了把戏演好，查理·布朗很认真地排演圣诞剧，最后大家一起祝查理·布朗圣诞快乐。"
-          },
-          {
-            "rank": 5,
-            "title": "Snoopy Presents: 12 Days of Snoopy",
-            "sourcePath": "/title/snoopy-presents-12-days-of-snoopy/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1780407,
-            "tmdbTitle": "史諾比開心呈獻：聖誕倒數大作戰",
-            "posterPath": "/ycv8iJMqZgVIZR6RnpL65imDKEB.jpg",
-            "backdropPath": "/dPkORDs20pUpAWyBweeIkQmkd7b.jpg",
-            "releaseDate": "2026-11-12",
-            "rating": 7.902,
-            "description": "为了赶紧从圣诞老人的坏孩子名单上除名，Snoopy使出浑身解数，努力成为全镇最乖的小猎犬。"
-          },
-          {
-            "rank": 6,
             "title": "The Gorge",
             "sourcePath": "/title/the-gorge/",
             "movement": "",
@@ -1794,22 +1750,7 @@
             "description": "两名训练有素的特工被派去看守一个神秘峡谷，期间相隔两侧的两人反而越走越近。峡谷中的邪恶力量浮现后，他们必须携手合作，才能与之抗衡，生存下去。"
           },
           {
-            "rank": 7,
-            "title": "Matchbox the Movie",
-            "sourcePath": "/title/matchbox-the-movie/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1148365,
-            "tmdbTitle": "Matchbox 大電影",
-            "posterPath": "/bZ3C0B0O7lMrR1AgQFcybyGtl2u.jpg",
-            "backdropPath": "/a6xhB0qRkb961MNJYHlYwdfIXRo.jpg",
-            "releaseDate": "2026-10-05",
-            "rating": 7.405,
-            "description": "几个童年好友重新联系，但多年后的重聚却意外让他们卷入一场危险的国际阴谋，他们必须挺身而出，拯救世界。"
-          },
-          {
-            "rank": 8,
+            "rank": 5,
             "title": "Spirited",
             "sourcePath": "/title/spirited/",
             "movement": "",
@@ -1822,6 +1763,51 @@
             "releaseDate": "2022-11-10",
             "rating": 6.823,
             "description": "　　一个音乐剧版本的查尔斯·狄更斯的《圣诞颂歌》，一个吝啬的厌世者被带上了一个神奇的旅程。"
+          },
+          {
+            "rank": 6,
+            "title": "Snoopy Presents: 12 Days of Snoopy",
+            "sourcePath": "/title/snoopy-presents-12-days-of-snoopy/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1780407,
+            "tmdbTitle": "史諾比開心呈獻：聖誕倒數大作戰",
+            "posterPath": "/ycv8iJMqZgVIZR6RnpL65imDKEB.jpg",
+            "backdropPath": "/dPkORDs20pUpAWyBweeIkQmkd7b.jpg",
+            "releaseDate": "2026-11-12",
+            "rating": 7.902,
+            "description": "为了赶紧从圣诞老人的坏孩子名单上除名，Snoopy使出浑身解数，努力成为全镇最乖的小猎犬。"
+          },
+          {
+            "rank": 7,
+            "title": "A Charlie Brown Christmas",
+            "sourcePath": "/title/a-charlie-brown-christmas/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 13187,
+            "tmdbTitle": "查理布朗的圣诞节",
+            "posterPath": "/yw0c9ocBIh0741yv09Nztc5STuQ.jpg",
+            "backdropPath": "/4JZi6Ttu4Q9XmyEGRlODhOIGfuK.jpg",
+            "releaseDate": "1965-12-09",
+            "rating": 7.697,
+            "description": "圣诞节就要到了，查理·布朗觉得很沮丧，因为他不知道什么是圣诞节。露茜让查理·布朗亲自参加一些圣诞活动，并让他做圣诞演出的表演，为了把戏演好，查理·布朗很认真地排演圣诞剧，最后大家一起祝查理·布朗圣诞快乐。"
+          },
+          {
+            "rank": 8,
+            "title": "Matchbox the Movie",
+            "sourcePath": "/title/matchbox-the-movie/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1148365,
+            "tmdbTitle": "Matchbox 大電影",
+            "posterPath": "/bZ3C0B0O7lMrR1AgQFcybyGtl2u.jpg",
+            "backdropPath": "/a6xhB0qRkb961MNJYHlYwdfIXRo.jpg",
+            "releaseDate": "2026-10-05",
+            "rating": 7.405,
+            "description": "几个童年好友重新联系，但多年后的重聚却意外让他们卷入一场危险的国际阴谋，他们必须挺身而出，拯救世界。"
           },
           {
             "rank": 9,
@@ -1952,18 +1938,18 @@
           },
           {
             "rank": 7,
-            "title": "Resident Evil",
-            "sourcePath": "/title/resident-evil-2026/",
+            "title": "Dune",
+            "sourcePath": "/title/dune-2021/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 1423191,
-            "tmdbTitle": "生化危机：爆发夜",
-            "posterPath": "/9YzsMLLSpCbAiDiEXlwkZr3m5Ri.jpg",
-            "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-            "releaseDate": "2026-09-16",
-            "rating": 7.5,
-            "description": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？"
+            "tmdbId": 438631,
+            "tmdbTitle": "沙丘",
+            "posterPath": "/yyrBBEHvwdJEgNgALxuh0EyWmsN.jpg",
+            "backdropPath": "/h61Kc0NC7d90jNwXfBx5js7DnSQ.jpg",
+            "releaseDate": "2021-09-15",
+            "rating": 7.786,
+            "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。"
           },
           {
             "rank": 8,
@@ -1982,18 +1968,18 @@
           },
           {
             "rank": 9,
-            "title": "Dune",
-            "sourcePath": "/title/dune-2021/",
+            "title": "Resident Evil",
+            "sourcePath": "/title/resident-evil-2026/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 438631,
-            "tmdbTitle": "沙丘",
-            "posterPath": "/yyrBBEHvwdJEgNgALxuh0EyWmsN.jpg",
-            "backdropPath": "/h61Kc0NC7d90jNwXfBx5js7DnSQ.jpg",
-            "releaseDate": "2021-09-15",
-            "rating": 7.786,
-            "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。"
+            "tmdbId": 1423191,
+            "tmdbTitle": "生化危机：爆发夜",
+            "posterPath": "/9YzsMLLSpCbAiDiEXlwkZr3m5Ri.jpg",
+            "backdropPath": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+            "releaseDate": "2026-09-16",
+            "rating": 7.5,
+            "description": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？"
           },
           {
             "rank": 10,
@@ -2119,36 +2105,14 @@
           },
           {
             "rank": 8,
-            "title": "Full Circle",
-            "sourcePath": "/title/full-circle-2023/",
+            "title": "Bluey",
+            "sourcePath": "/title/bluey/",
             "movement": "",
             "days": "",
-            "mediaType": "tv",
-            "tmdbId": 132016,
-            "tmdbTitle": "环环相扣",
-            "posterPath": "/mk67b8UszNjMJgtNR7MzE75BQQw.jpg",
-            "backdropPath": "/llFxXeCS1iqU4MPTpY3spBijIRr.jpg",
-            "releaseDate": "2023-07-13",
-            "rating": 6.364,
-            "description": "纽约市发生了一桩拙劣的绑架案，在案件的调查过程中，被掩盖已久且牵连许多人的秘密也逐渐浮上台面。"
+            "mediaType": "tv"
           },
           {
             "rank": 9,
-            "title": "Survivor",
-            "sourcePath": "/title/survivor-2000/",
-            "movement": "",
-            "days": "",
-            "mediaType": "tv",
-            "tmdbId": 14658,
-            "tmdbTitle": "幸存者 真人秀",
-            "posterPath": "/rlIuUR6RFnKooQ65t5UYkCtpxnU.jpg",
-            "backdropPath": "/5tgxUQXBH8ambV5ky77oKtGqvWy.jpg",
-            "releaseDate": "2000-05-31",
-            "rating": 7.274,
-            "description": "《幸存者》（英文：Survivor）是一个在遍布世界许多国家进行的电视真人实境秀节目。这个节目中，参与者被限定在一个特定的环境下依靠有限的工具维持生存，并参与竞赛，最终胜出者将赢得100万美元的奖金。"
-          },
-          {
-            "rank": 10,
             "title": "Tyler Perry's Sistas",
             "sourcePath": "/title/tyler-perrys-sistas/",
             "movement": "",
@@ -2161,6 +2125,21 @@
             "releaseDate": "2019-10-23",
             "rating": 8.4,
             "description": "There's nothing that bonds a group of single black women together more than sidestepping the land mines of living, working and dating in Atlanta. In a sea of swipe-lefts, social media drama and unrealistic #relationshipgoals, these friends try to find their Mr. Right."
+          },
+          {
+            "rank": 10,
+            "title": "Gilmore Girls: A Year in the Life",
+            "sourcePath": "/title/gilmore-girls-a-year-in-the-life/",
+            "movement": "",
+            "days": "",
+            "mediaType": "tv",
+            "tmdbId": 68799,
+            "tmdbTitle": "吉尔莫女孩：生命中的一年",
+            "posterPath": "/dKlihZvRAAcnJuNLKmiH7nYkqfk.jpg",
+            "backdropPath": "/knjULBItjSimvRqgvSi23qcXiq1.jpg",
+            "releaseDate": "2016-11-25",
+            "rating": 7.3,
+            "description": "　　Netflix近日正式宣布重启经典美剧《吉尔莫女孩》，卡司劳伦·格拉汉姆、阿丽克西斯·布莱德尔、斯科特·帕特森、凯利·毕晓普、肖恩·冈和安庆名惠子以及主创都将回归。"
           }
         ]
       }
@@ -2261,6 +2240,21 @@
           },
           {
             "rank": 7,
+            "title": "Back to the Future",
+            "sourcePath": "/title/back-to-the-future/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 105,
+            "tmdbTitle": "回到未来",
+            "posterPath": "/2aFbFXuzqaBOwiG33S3bqZIn5mn.jpg",
+            "backdropPath": "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+            "releaseDate": "1985-07-03",
+            "rating": 8.332,
+            "description": "马蒂·麦克弗莱，一位典型的八十年代美国青少年，意外被一台由钚动力驱动的德罗宁“时间机器”送回到1955年——这台机器由一位略带疯狂的科学家发明。在这段时常癫狂、总是惊人的穿越之旅中，马蒂必须确保他那正值青春期的未来父母相遇并坠入爱河，他才能顺利返回未来。[官方简介]"
+          },
+          {
+            "rank": 8,
             "title": "Indiana Jones and the Temple of Doom",
             "sourcePath": "/title/indiana-jones-and-the-temple-of-doom/",
             "movement": "",
@@ -2275,22 +2269,22 @@
             "description": "中国，印第安纳琼斯博士（Harrison Ford 饰）与上海黑帮老大交易，对方在换得努尔哈赤的骨灰后便背信弃义，欲灭琼斯之口。关键时刻，机灵小鬼豆丁（Jonathan Ke Quan 饰）救下琼斯博士和无故卷进的一位歌女威莉（Kate Capshaw 饰）。由于三人乘坐的飞机失事，跳机后，乘着橡皮艇，他们竟漂流到了印度的一个村子。这里河水干涸，庄稼尽毁，饥荒横行，民不聊生。当地人将之归咎为彭高皇宫的妖孽作怪，并将“从天而降”的琼斯一行视为神灵的化身，他们请求琼斯帮他们拿回被掳走的圣石和所有的小孩子。魔宫果然充满古怪，统治者是个小屁孩，贵族们吃水蛭、巨蟒、甲虫、猴脑，皇宫内部更是机关重重，误打误撞间，他们目睹到血腥的邪教献祭仪式……这一仗注定艰苦异常！"
           },
           {
-            "rank": 8,
-            "title": "Verity",
-            "sourcePath": "/title/verity/",
+            "rank": 9,
+            "title": "Obsession",
+            "sourcePath": "/title/obsession-2026/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 1283515,
-            "tmdbTitle": "不存在的罪人",
-            "posterPath": "/iT72Y5FgZxU8hEiwGP9Wb2xLtm9.jpg",
-            "backdropPath": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
-            "releaseDate": "2026-09-30",
-            "rating": 6.976,
-            "description": "改编自科琳·胡佛的同名小说。知名作家维莉蒂·克劳福德因意外受伤后，洛温·阿什利受聘代笔完成她的系列小说，并搬进克劳福德家中。洛温意外发现维莉蒂令人不安的自传手稿，逐渐陷入真假难辨的秘密、操纵与执念之中。"
+            "tmdbId": 1339713,
+            "tmdbTitle": "痴迷",
+            "posterPath": "/tTX4xnZKoPJnNQT8vYYkNgRt6hr.jpg",
+            "backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+            "releaseDate": "2026-05-13",
+            "rating": 8.17,
+            "description": "一个渴望爱情的浪漫主义者打破神秘的“许愿柳”，希望赢得心仪之人的芳心。当愿望如愿实现，他却发现，有些欲望背后隐藏着黑暗而可怕的代价。"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "title": "Resident Evil",
             "sourcePath": "/title/resident-evil-2026/",
             "movement": "",
@@ -2303,21 +2297,6 @@
             "releaseDate": "2026-09-16",
             "rating": 7.5,
             "description": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？"
-          },
-          {
-            "rank": 10,
-            "title": "Home Alone 2: Lost in New York",
-            "sourcePath": "/title/home-alone-2-lost-in-new-york/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 772,
-            "tmdbTitle": "小鬼当家2",
-            "posterPath": "/fmnjO68z9uS68nZJ21FmbW8hZ2a.jpg",
-            "backdropPath": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-            "releaseDate": "1992-11-15",
-            "rating": 6.796,
-            "description": "又一年圣诞节来临，上集因被遗忘在家而没有去成圣诞旅游的凯文（麦考利·卡尔金 Macaulay Culkin 饰）今年和家人准备到佛罗里达去享受他们的圣诞假期。粗心的爸爸妈妈这次当然不会再忘记带上凯文，但他们丢三落四的性格没有改变。眼看飞机准备起飞了，一家子才急冲冲的赶到机场。这次凯文没被忘在家里，却在登记时被忘在了机场，阴差阳错的登上了飞往纽约的航班！第一次来到这个完全陌生的大城市，聪明捣蛋的凯文也不禁暗暗害怕。更糟糕的是，他竟然遇上了上一集在他家里被他修理得很惨的那两个笨贼。两人刚刚越狱出来，碰上了凯文，这次自然要一雪前耻。于是，凯文的战场从上一集的家里搬到了纽约的中央公园酒店和玩具反斗城！"
           }
         ],
         "tv": [
@@ -2353,18 +2332,18 @@
           },
           {
             "rank": 3,
-            "title": "Poker Face",
-            "sourcePath": "/title/poker-face-2023/",
+            "title": "Friends",
+            "sourcePath": "/title/friends/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 120998,
-            "tmdbTitle": "扑克脸",
-            "posterPath": "/aI1ZhT9kxnZHLRvgKMestinIv9n.jpg",
-            "backdropPath": "/ccOzCmrglAjRGtqv5ClTaBEsWt8.jpg",
-            "releaseDate": "2023-01-26",
-            "rating": 7.435,
-            "description": "查莉是一名业余侦探，她总能分辨出有人在撒谎。从一个城镇漫游到另一个城镇，她利用她的特殊天赋破案，看穿每个人表面之下的真面目，以致于她遭受生命危险，成了不少人想解决的头号目标。"
+            "tmdbId": 1668,
+            "tmdbTitle": "老友记",
+            "posterPath": "/h2nvuo60bvjisIDt3FJTdjhL3jb.jpg",
+            "backdropPath": "/ykDYy50mHU52PqYEu4xiFFOw5mw.jpg",
+            "releaseDate": "1994-09-22",
+            "rating": 8.4,
+            "description": "六位好友生活在纽约，共同经历爱情、事业、家庭与友情中的种种变化，在相互陪伴中度过人生的重要阶段。"
           },
           {
             "rank": 4,
@@ -2398,18 +2377,18 @@
           },
           {
             "rank": 6,
-            "title": "Night Gallery",
-            "sourcePath": "/title/night-gallery/",
+            "title": "The Big Bang Theory",
+            "sourcePath": "/title/the-big-bang-theory/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 4318,
-            "tmdbTitle": "夜间画廊",
-            "posterPath": "/7v2uyeZvMcD9wrjpy0LXRrxYoNb.jpg",
-            "backdropPath": "/bC6p6I0PUqf1DMihOw2Y61gvzeb.jpg",
-            "releaseDate": "1970-12-16",
-            "rating": 7.871,
-            "description": "　　1969-1973年，美国NBC电视台继续另一个节目\"夜间画廊(Night Gallery)\"，每周介绍一些令人毛股耸然的肖像、超自然的现象与故事。在《阴阳魔界》之后，主角罗德·赛林(Rod Serling)在一家小博物馆里开了个小店，给游客介绍里面的艺术品。但其实即使你不好这口也可以欣赏里面的艺术品：这画廊对于艺术没什么见地，到是对制造一周最恐怖的故事比较擅长。"
+            "tmdbId": 1418,
+            "tmdbTitle": "生活大爆炸",
+            "posterPath": "/vq2Ipo0F8wH9ymcJm3FPFJTBYqi.jpg",
+            "backdropPath": "/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
+            "releaseDate": "2007-09-24",
+            "rating": 7.929,
+            "description": "物理学家莱纳德和谢尔顿与同事霍华德、拉杰一起生活、工作。邻居佩妮的出现，让这群天才科学家原本封闭的生活逐渐发生改变。"
           },
           {
             "rank": 7,
@@ -2458,18 +2437,18 @@
           },
           {
             "rank": 10,
-            "title": "Friends",
-            "sourcePath": "/title/friends/",
+            "title": "Dune: Prophecy",
+            "sourcePath": "/title/dune-prophecy/",
             "movement": "",
             "days": "",
             "mediaType": "tv",
-            "tmdbId": 1668,
-            "tmdbTitle": "老友记",
-            "posterPath": "/h2nvuo60bvjisIDt3FJTdjhL3jb.jpg",
-            "backdropPath": "/ykDYy50mHU52PqYEu4xiFFOw5mw.jpg",
-            "releaseDate": "1994-09-22",
-            "rating": 8.4,
-            "description": "六位好友生活在纽约，共同经历爱情、事业、家庭与友情中的种种变化，在相互陪伴中度过人生的重要阶段。"
+            "tmdbId": 90228,
+            "tmdbTitle": "沙丘：预言",
+            "posterPath": "/m09e70YAX8tYhpUiaJ15MSz8T2.jpg",
+            "backdropPath": "/lBoHzOgft2QfpjkVVvZCqeM4ttT.jpg",
+            "releaseDate": "2024-11-17",
+            "rating": 7.2,
+            "description": "秘密女性组织姐妹会的成员经过身体和心灵的严苛训练，有极强大的能量，是有力的政治和社会力量。"
           }
         ]
       }
@@ -2510,21 +2489,6 @@
           },
           {
             "rank": 3,
-            "title": "Heart of the Beast",
-            "sourcePath": "/title/heart-of-the-beast/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1263337,
-            "tmdbTitle": "野兽之心",
-            "posterPath": "/4RLhArdnymkf2WpQ5R2RxbUC21e.jpg",
-            "backdropPath": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-            "releaseDate": "2026-09-23",
-            "rating": 7.908,
-            "description": "在一场惨烈的坠机事故后，前特种部队军官詹姆斯·贝尔蒙特与他的军犬奥丁绝处逢生，被困于极寒险恶的阿拉斯加荒野。面对严酷极端的自然天险，一人一犬陷入了一场生死一线的极限求生战。"
-          },
-          {
-            "rank": 4,
             "title": "Dune: Part Two",
             "sourcePath": "/title/dune-part-two/",
             "movement": "",
@@ -2537,6 +2501,21 @@
             "releaseDate": "2024-02-27",
             "rating": 8.1,
             "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪与契妮及弗雷曼人结盟，踏上向摧毁其家族的阴谋者复仇之路。面对挚爱与已知宇宙命运之间的抉择，他必须努力阻止自己预见的可怕未来。"
+          },
+          {
+            "rank": 4,
+            "title": "Heart of the Beast",
+            "sourcePath": "/title/heart-of-the-beast/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1263337,
+            "tmdbTitle": "野兽之心",
+            "posterPath": "/4RLhArdnymkf2WpQ5R2RxbUC21e.jpg",
+            "backdropPath": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+            "releaseDate": "2026-09-23",
+            "rating": 7.908,
+            "description": "在一场惨烈的坠机事故后，前特种部队军官詹姆斯·贝尔蒙特与他的军犬奥丁绝处逢生，被困于极寒险恶的阿拉斯加荒野。面对严酷极端的自然天险，一人一犬陷入了一场生死一线的极限求生战。"
           },
           {
             "rank": 5,
@@ -2615,18 +2594,18 @@
           },
           {
             "rank": 10,
-            "title": "Other Mommy",
-            "sourcePath": "/title/other-mommy/",
+            "title": "Obsession",
+            "sourcePath": "/title/obsession-2026/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 1400837,
-            "tmdbTitle": "另一个妈妈",
-            "posterPath": "/lA8kKIWLouCn4OHjeIOtP46F3aZ.jpg",
-            "backdropPath": "/ncm7djsVTHQQMX2HEbEVxMUFchG.jpg",
-            "releaseDate": "2026-10-07",
-            "rating": 6.6,
-            "description": "改编自乔什·马勒曼的小说《屋中异闻》。贝拉与父母生活在关系日渐紧张的家庭中。一天，一个与母亲长相相同的邪恶实体出现，并逐渐威胁到贝拉及其家人的安全。"
+            "tmdbId": 1339713,
+            "tmdbTitle": "痴迷",
+            "posterPath": "/tTX4xnZKoPJnNQT8vYYkNgRt6hr.jpg",
+            "backdropPath": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+            "releaseDate": "2026-05-13",
+            "rating": 8.17,
+            "description": "一个渴望爱情的浪漫主义者打破神秘的“许愿柳”，希望赢得心仪之人的芳心。当愿望如愿实现，他却发现，有些欲望背后隐藏着黑暗而可怕的代价。"
           }
         ]
       }
@@ -2682,21 +2661,6 @@
           },
           {
             "rank": 4,
-            "title": "Clayface",
-            "sourcePath": "/title/clayface/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1400940,
-            "tmdbTitle": "泥面人",
-            "posterPath": "/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg",
-            "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-            "releaseDate": "2026-10-19",
-            "rating": 7.7,
-            "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。"
-          },
-          {
-            "rank": 5,
             "title": "Spider-Man: Brand New Day",
             "sourcePath": "/title/spider-man-brand-new-day/",
             "movement": "",
@@ -2709,6 +2673,21 @@
             "releaseDate": "2026-07-29",
             "rating": 8.5,
             "description": "《蜘蛛侠：英雄无归》事件四年后，世界已经忘记了彼得·帕克的存在。他独自生活在纽约，将全部精力投入打击犯罪，成为一名全职蜘蛛侠。然而，看着昔日好友各自开启新的生活，长期的孤独与日益沉重的责任让彼得承受着巨大的压力，他的身体也开始发生难以控制的异常变化。与此同时，一名行踪难以察觉的强大敌人正悄然威胁着纽约及他所珍视的人。面对身体的异变与不断逼近的危机，彼得不得不独自迎接新的挑战……"
+          },
+          {
+            "rank": 5,
+            "title": "Street Fighter",
+            "sourcePath": "/title/street-fighter-2026/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1153576,
+            "tmdbTitle": "街头霸王",
+            "posterPath": "/LqIboqIkbEJ0LXcfrY9Tk5uawL.jpg",
+            "backdropPath": "/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
+            "releaseDate": "2026-10-13",
+            "rating": 6.556,
+            "description": "1993年，昔日形同兄弟的街头格斗家隆与肯因春丽的邀请重返赛场，参加世界格斗王大赛。然而，一场致命阴谋潜伏其中，迫使两人再次面对彼此与各自的过去。改编自卡普空同名系列格斗游戏。"
           },
           {
             "rank": 6,
@@ -2727,21 +2706,36 @@
           },
           {
             "rank": 7,
-            "title": "Street Fighter",
-            "sourcePath": "/title/street-fighter-2026/",
+            "title": "Clayface",
+            "sourcePath": "/title/clayface/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 1153576,
-            "tmdbTitle": "街头霸王",
-            "posterPath": "/LqIboqIkbEJ0LXcfrY9Tk5uawL.jpg",
-            "backdropPath": "/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
-            "releaseDate": "2026-10-13",
-            "rating": 6.556,
-            "description": "1993年，昔日形同兄弟的街头格斗家隆与肯因春丽的邀请重返赛场，参加世界格斗王大赛。然而，一场致命阴谋潜伏其中，迫使两人再次面对彼此与各自的过去。改编自卡普空同名系列格斗游戏。"
+            "tmdbId": 1400940,
+            "tmdbTitle": "泥面人",
+            "posterPath": "/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg",
+            "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+            "releaseDate": "2026-10-19",
+            "rating": 7.7,
+            "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。"
           },
           {
             "rank": 8,
+            "title": "Runner",
+            "sourcePath": "/title/runner-2026/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1377237,
+            "tmdbTitle": "护肝人",
+            "posterPath": "/qnljRFaateP78qdmgLvtNPOGOYM.jpg",
+            "backdropPath": "/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+            "releaseDate": "2026-09-07",
+            "rating": 8.286,
+            "description": "高端特种押运员汉克·马龙必须在三小时内，将一颗肝脏从洛杉矶国际机场运往圣巴巴拉的一家医院，用于一台紧急移植手术。受赠者是一名濒危的七岁女孩，她拥有全球极为罕见的血型。偏偏南加州最危险犯罪集团的头目，也急需这颗器官。"
+          },
+          {
+            "rank": 9,
             "title": "Verity",
             "sourcePath": "/title/verity/",
             "movement": "",
@@ -2754,21 +2748,6 @@
             "releaseDate": "2026-09-30",
             "rating": 6.976,
             "description": "改编自科琳·胡佛的同名小说。知名作家维莉蒂·克劳福德因意外受伤后，洛温·阿什利受聘代笔完成她的系列小说，并搬进克劳福德家中。洛温意外发现维莉蒂令人不安的自传手稿，逐渐陷入真假难辨的秘密、操纵与执念之中。"
-          },
-          {
-            "rank": 9,
-            "title": "Steckerlfischfiasko",
-            "sourcePath": "/title/steckerlfischfiasko/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1328335,
-            "tmdbTitle": "烤鱼灾祸",
-            "posterPath": "/uOYnVDF8tfLBmGURJg0j17kgbaI.jpg",
-            "backdropPath": "/8OgsI53oyJvIrYSa38ebQ3SyT1A.jpg",
-            "releaseDate": "2026-08-13",
-            "rating": 7.65,
-            "description": "故事发生在下卡尔滕基兴新建高尔夫球场，乡村警长弗朗茨·埃伯霍费尔和搭档鲁迪，深陷两大节庆家族的激烈家族恩怨，上演一出下巴伐利亚本土版罗密欧与朱丽叶的故事。"
           },
           {
             "rank": 10,
@@ -2809,36 +2788,6 @@
           },
           {
             "rank": 2,
-            "title": "Dune",
-            "sourcePath": "/title/dune-2021/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 438631,
-            "tmdbTitle": "沙丘",
-            "posterPath": "/yyrBBEHvwdJEgNgALxuh0EyWmsN.jpg",
-            "backdropPath": "/h61Kc0NC7d90jNwXfBx5js7DnSQ.jpg",
-            "releaseDate": "2021-09-15",
-            "rating": 7.786,
-            "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。"
-          },
-          {
-            "rank": 3,
-            "title": "No Time to Die",
-            "sourcePath": "/title/no-time-to-die/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 370172,
-            "tmdbTitle": "007：无暇赴死",
-            "posterPath": "/vPkzJTolwKwXnjGvFn1Oci064m4.jpg",
-            "backdropPath": "/x9td0NQha0t44K2qgcMipLOGjVi.jpg",
-            "releaseDate": "2021-09-29",
-            "rating": 7.3,
-            "description": "世界局势波诡云谲，再度出山的邦德（丹尼尔·克雷格 饰）面临有史以来空前的危机，传奇特工007的故事在本片中达到高潮。新老角色集结亮相，蕾雅·赛杜回归，二度饰演邦女郎玛德琳。系列最恐怖反派萨芬（拉米·马雷克 饰）重磅登场，毫不留情地展示了自己狠辣的一面，不仅揭开了玛德琳身上隐藏的秘密，还酝酿着危及数百万人性命的阴谋，幽灵党的身影也似乎再次浮出水面。半路杀出的新00号特工（拉什纳·林奇 饰）与神秘女子（安娜·德·阿玛斯 饰）看似与邦德同阵作战，但其真实目的依然成谜。关乎邦德生死的新仇旧怨接踵而至，暗潮汹涌之下他能否拯救世界？"
-          },
-          {
-            "rank": 4,
             "title": "The Odyssey",
             "sourcePath": "/title/the-odyssey-2026/",
             "movement": "",
@@ -2853,67 +2802,52 @@
             "description": "改编自荷马史诗《奥德赛》。特洛伊战争结束后，伊萨卡国王奥德修斯历经艰险、踏上漫长归乡之旅。"
           },
           {
-            "rank": 5,
-            "title": "Street Fighter",
-            "sourcePath": "/title/street-fighter-2026/",
+            "rank": 3,
+            "title": "Harry Potter and the Philosopher's Stone",
+            "sourcePath": "/title/harry-potter-and-the-philosophers-stone/",
             "movement": "",
             "days": "",
             "mediaType": "movie",
-            "tmdbId": 1153576,
-            "tmdbTitle": "街头霸王",
-            "posterPath": "/LqIboqIkbEJ0LXcfrY9Tk5uawL.jpg",
-            "backdropPath": "/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
-            "releaseDate": "2026-10-13",
-            "rating": 6.556,
-            "description": "1993年，昔日形同兄弟的街头格斗家隆与肯因春丽的邀请重返赛场，参加世界格斗王大赛。然而，一场致命阴谋潜伏其中，迫使两人再次面对彼此与各自的过去。改编自卡普空同名系列格斗游戏。"
+            "tmdbId": 671,
+            "tmdbTitle": "哈利·波特与魔法石",
+            "posterPath": "/vq3E1U5WmAIPpqBoUHi77zYVIij.jpg",
+            "backdropPath": "/qrKcg4CbBm3165QNT3kQWQnqlTM.jpg",
+            "releaseDate": "2001-11-16",
+            "rating": 7.906,
+            "description": "从小失去双亲的哈利·波特一直寄住在姨妈一家，直到11岁生日那天，他意外得知自己是一名巫师，并收到了霍格沃茨魔法学校的入学通知。在海格的带领下，哈利第一次走进神奇的魔法世界，也得知父母当年死于黑巫师伏地魔之手，而自己却奇迹般地从袭击中幸存。进入霍格沃茨后，哈利与罗恩·韦斯莱、赫敏·格兰杰成为好友，开始学习魔法并展现出出色的魁地奇天赋。与此同时，三人发现学校里一只三头犬守护着某个秘密，而一块拥有神奇力量的“魔法石”似乎正成为某股黑暗势力的目标……"
+          },
+          {
+            "rank": 4,
+            "title": "Dune",
+            "sourcePath": "/title/dune-2021/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 438631,
+            "tmdbTitle": "沙丘",
+            "posterPath": "/yyrBBEHvwdJEgNgALxuh0EyWmsN.jpg",
+            "backdropPath": "/h61Kc0NC7d90jNwXfBx5js7DnSQ.jpg",
+            "releaseDate": "2021-09-15",
+            "rating": 7.786,
+            "description": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。"
+          },
+          {
+            "rank": 5,
+            "title": "Verity",
+            "sourcePath": "/title/verity/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1283515,
+            "tmdbTitle": "不存在的罪人",
+            "posterPath": "/iT72Y5FgZxU8hEiwGP9Wb2xLtm9.jpg",
+            "backdropPath": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+            "releaseDate": "2026-09-30",
+            "rating": 6.976,
+            "description": "改编自科琳·胡佛的同名小说。知名作家维莉蒂·克劳福德因意外受伤后，洛温·阿什利受聘代笔完成她的系列小说，并搬进克劳福德家中。洛温意外发现维莉蒂令人不安的自传手稿，逐渐陷入真假难辨的秘密、操纵与执念之中。"
           },
           {
             "rank": 6,
-            "title": "Tuner",
-            "sourcePath": "/title/tuner/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1340206,
-            "tmdbTitle": "调音师",
-            "posterPath": "/sB1jmJWgFvh1P2l43gd4WqJi4hu.jpg",
-            "backdropPath": "/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
-            "releaseDate": "2026-05-21",
-            "rating": 7.533,
-            "description": "　　一位才华横溢的钢琴调音师，发现自己精湛的钢琴调音技艺可以用于破解保险箱，由此他的生活发生了翻天覆地的变化。"
-          },
-          {
-            "rank": 7,
-            "title": "Heart of the Beast",
-            "sourcePath": "/title/heart-of-the-beast/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1263337,
-            "tmdbTitle": "野兽之心",
-            "posterPath": "/4RLhArdnymkf2WpQ5R2RxbUC21e.jpg",
-            "backdropPath": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-            "releaseDate": "2026-09-23",
-            "rating": 7.908,
-            "description": "在一场惨烈的坠机事故后，前特种部队军官詹姆斯·贝尔蒙特与他的军犬奥丁绝处逢生，被困于极寒险恶的阿拉斯加荒野。面对严酷极端的自然天险，一人一犬陷入了一场生死一线的极限求生战。"
-          },
-          {
-            "rank": 8,
-            "title": "Disclosure Day",
-            "sourcePath": "/title/disclosure-day/",
-            "movement": "",
-            "days": "",
-            "mediaType": "movie",
-            "tmdbId": 1275779,
-            "tmdbTitle": "揭秘日",
-            "posterPath": "/701aTHRSfEm2IHchyMXoZt4T1yV.jpg",
-            "backdropPath": "/flxau5Iu7bChQHsESqvGZ3FQRaI.jpg",
-            "releaseDate": "2026-06-10",
-            "rating": 7.427,
-            "description": "如果有人告诉你，我们并非宇宙中唯一的智慧生命，并且向你展示、证明了这一点，你会感到恐惧吗？今年夏天，真相将属于七十亿人。我们正一步步接近……揭秘日。"
-          },
-          {
-            "rank": 9,
             "title": "Better Watch Out",
             "sourcePath": "/title/better-watch-out/",
             "movement": "",
@@ -2928,7 +2862,7 @@
             "description": "血腥版《小鬼当家》，口碑还不错的儿童恐怖新片，“小飞侠”莱维·米勒扮演的男主角，父母假期出门，家中留下他、好友和父母找来看管他的保姆。这晚闯入者来找小保姆麻烦，却被逮到还被残酷的折磨..."
           },
           {
-            "rank": 10,
+            "rank": 7,
             "title": "Silent Night",
             "sourcePath": "/title/silent-night/",
             "movement": "",
@@ -2941,6 +2875,51 @@
             "releaseDate": "2017-11-24",
             "rating": 6.984,
             "description": "亚当在圣诞前夕踏上了从荷兰返乡的旅途。大家看到亚当归来，都意外而欣喜，却不知他早已有所打算。他计划带着怀孕的女友阿西娅移居荷兰，在那里开一家公司，开始新生活。父亲知道后虽不说什么，却也是忧心忡忡。半辈子漂泊在德国打工的他，不但没有挣到大钱，还落了一身的病。多年来，他一直缺席孩子们的成长过程，让妻子承受巨大压力，返乡后又难以找回父亲应有的角色。他怕自己的孩子也一样遭遇失败：既不能被当地人认同，也不被家里人认可。在一场热闹的圣诞晚宴过后，很多不为人知的真相浮出了水面，喧闹的节日气氛背后，隐藏着每个人的不如意与失落感。亚当原以为自己拥有的一切瞬间化为泡影，他也终于懂得，为了实现梦想，要付出远高于预期的代价......"
+          },
+          {
+            "rank": 8,
+            "title": "Elf",
+            "sourcePath": "/title/elf/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 10719,
+            "tmdbTitle": "圣诞精灵",
+            "posterPath": "/zsKO3CblaLtJumWLsjEBPX8dP5P.jpg",
+            "backdropPath": "/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+            "releaseDate": "2003-11-07",
+            "rating": 6.667,
+            "description": "平安夜，圣诞老人（爱德华·阿斯纳 Edward Asner 饰）来到一家孤儿院给无家可归的孩子们送圣诞礼物。然而一个淘气的小婴孩不小心爬进了圣诞老人的玩具袋子里，居然被圣诞老人带回了北极。仁慈的圣诞老人收留了这个意外的小访客，并在小精灵们的帮助下，一同抚养他长大成人。可随着年龄的增长，渐渐成年的他（威尔·法瑞尔 Will Ferrell 饰）长得却比其他精灵们大出三倍之多，大家由此给他取了个绰号“大个巴迪”。偶然间，巴迪得知自己并非精灵种族而是人类。于是巴迪踏上了前赴纽约寻找家人的旅程。终于，巴迪找到了失散已久的生父沃尔特（詹姆斯·凯恩 James Caan 饰）和素未蒙面的新家人。可正在筹划圣诞图书而忙得不可开交的沃尔特，并不知道儿子巴迪的存在。面对陌生的现实世界以及冷漠的人情世故，巴迪显得有些举足无措。马上又是圣诞节了，巴迪决定用自己的方式，给他的新家人以及整个世界一份最惊奇的圣诞礼物。"
+          },
+          {
+            "rank": 9,
+            "title": "The Polar Express",
+            "sourcePath": "/title/the-polar-express/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 5255,
+            "tmdbTitle": "极地特快",
+            "posterPath": "/mdkTuVfBe9elq1Ph4Sq5738Xe8t.jpg",
+            "backdropPath": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+            "releaseDate": "2004-11-10",
+            "rating": 6.728,
+            "description": "信则灵。小男孩始终坚信圣诞老人的存在，但周围的大人和玩伴都认为这只是他天真的一厢情愿。圣诞前夕，小男孩终于因为他的坚持而得到了回报，睡梦中的他忽然感到屋子颤抖起来了，一列长长的火车停在了他的家门口。当他战战兢兢打开房门时，和蔼的列车长邀请他参加北极的圣诞派对。惴惴不安的克 劳斯踏上了火车，发现很多和他一样的小伙伴们。于是，兴奋不已的小男孩开始了他的北极狂欢之旅。"
+          },
+          {
+            "rank": 10,
+            "title": "Mutiny",
+            "sourcePath": "/title/mutiny-2026/",
+            "movement": "",
+            "days": "",
+            "mediaType": "movie",
+            "tmdbId": 1288445,
+            "tmdbTitle": "怒之杀",
+            "posterPath": "/6MKDpbJg0fn9T56iITTY9DD6ocy.jpg",
+            "backdropPath": "/e2QAGrEmbpmZpMymDRkDisJkvg9.jpg",
+            "releaseDate": "2026-08-19",
+            "rating": 7.636,
+            "description": "　　在目睹亿万富豪蒂布遇害，自己被诬陷为凶手后，科尔·里德只身闯入一艘远洋货轮，决心为老板复仇，却由此意外揭开了一个骇人听闻的惊天阴谋。"
           }
         ]
       }
