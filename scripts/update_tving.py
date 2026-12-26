@@ -249,16 +249,27 @@ def tmdb_metadata(candidate, media_type):
 
 
 def search_candidates(title, media_type, year=""):
-    params = {"query": title, "language": "ko-KR", "include_adult": "false"}
-    if year and media_type == "movie":
-        params["year"] = year
-    elif year:
-        params["first_air_date_year"] = year
-    results = tmdb_get(f"search/{media_type}", params).get("results", [])
-    if not results and year:
-        params.pop("year", None)
-        params.pop("first_air_date_year", None)
-        results = tmdb_get(f"search/{media_type}", params).get("results", [])
+    queries = [title]
+    stem = re.split(r"\s+[-:–]\s+|:\s*", title)[0].strip()
+    if stem and title_key(stem) != title_key(title):
+        queries.append(stem)
+    results = []
+    seen = set()
+    for query in queries:
+        variants = [{"query": query, "language": "ko-KR", "include_adult": "false"}]
+        if year:
+            dated = dict(variants[0])
+            if media_type == "movie":
+                dated["year"] = year
+            else:
+                dated["first_air_date_year"] = year
+            variants.insert(0, dated)
+        for params in variants:
+            for candidate in tmdb_get(f"search/{media_type}", params).get("results", []):
+                candidate_id = candidate.get("id")
+                if candidate_id and candidate_id not in seen:
+                    seen.add(candidate_id)
+                    results.append(candidate)
     return results
 
 
@@ -267,7 +278,8 @@ def match_tmdb(item, hint):
     target = title_key(title)
     year = hint.get("year", "")
     media_hint = hint.get("mediaHint", "")
-    media_types = [media_hint] if media_hint in ("movie", "tv") else ["tv", "movie"]
+    media_types = [media_hint, "movie", "tv"] if media_hint in ("movie", "tv") else ["tv", "movie"]
+    media_types = list(dict.fromkeys(media_types))
     matches = []
     for media_type in media_types:
         for search_rank, candidate in enumerate(search_candidates(title, media_type, year)):
@@ -275,15 +287,16 @@ def match_tmdb(item, hint):
             normalized = [title_key(name) for name in names if name]
             similarity = max((SequenceMatcher(None, target, name).ratio() for name in normalized), default=0)
             exact = target in normalized
+            stem_target = title_key(re.split(r"\s+[-:–]\s+|:\s*", title)[0])
+            stem_exact = bool(stem_target and stem_target != target and stem_target in normalized)
             release_date = candidate.get("release_date") or candidate.get("first_air_date") or ""
             candidate_year = int(release_date[:4]) if release_date[:4].isdigit() else 0
             year_diff = abs(candidate_year - int(year)) if year and candidate_year else 99
-            if not exact and similarity < 0.72:
-                continue
-            if year and candidate_year and year_diff > 1:
+            if not (exact or stem_exact) and similarity < 0.7:
                 continue
             matches.append((
                 not exact,
+                not stem_exact if not exact else False,
                 media_type != media_hint if media_hint else False,
                 year_diff,
                 search_rank,
@@ -295,8 +308,8 @@ def match_tmdb(item, hint):
             ))
     if not matches:
         return None
-    matches.sort(key=lambda value: value[:7])
-    return tmdb_metadata(matches[0][7], matches[0][8])
+    matches.sort(key=lambda value: value[:8])
+    return tmdb_metadata(matches[0][8], matches[0][9])
 
 
 def enrich(items, hints):
