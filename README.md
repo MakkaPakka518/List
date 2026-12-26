@@ -32,7 +32,7 @@ FlixPatrol 数据按国家拆分，`data/flixpatrol/index.json` 提供国家与�
 动画疯任务只在 `update-anigamer.yml` 中注入 `ANIGAMER_PROXY_URL`，代理不会写入代码或数据。失败时 Workflow 标红，并把脱敏原因写入 `data/anigamer-status.json`；成功后发布 `data/anigamer-hot.json`，Rex 模块只读取 TMDB 身份。
 
 
-Kinolights 韩剧库由 `scripts/update_kinolights_kr_dramas.py` 维护：全量抓到 5,671 部韩国韩剧，按韩文原名匹配 TMDB 后只保留命中的 3,804 部写入 `data/kinolights-kr-dramas.json`，TMDB 查不到的条目直接丢弃，不写入主数据。每条包含 `title`（TMDB 中文名，缺失时回退原名）、`originalTitle`、`type`（如「剧集」「真人秀」）、`types`、`contentTypes`、`tmdbId`、`mediaType`、`providers`、评分与简介。之后 `update-kinolights-kr-dramas.yml` 每天只做增量：先比对源站韩剧总数，数量没变直接退出；发现新增时只对新条目请求 TMDB，已有条目直接复用。被丢弃条目的 Kinolights ID 仅记录在 `data/kinolights-kr-dramas-ignored.json`，用于避免每天重复查询，不属于主数据。
+Kinolights 韩剧库由 `scripts/update_kinolights_kr_dramas.py` 维护：全量抓到 5,671 部韩国韩剧，按韩文原名匹配 TMDB 后只保留命中且至少有竖版或横版海报的 3,715 部写入 `data/kinolights-kr-dramas.json`，TMDB 查不到或横竖版海报都没有的条目直接丢弃，不写入主数据。每条包含 `title`（TMDB 中文名，缺失时回退原名）、`originalTitle`、`type`（如「剧集」「真人秀」）、`types`、`contentTypes`、`tmdbId`、`mediaType`、`providers`、评分与简介。之后 `update-kinolights-kr-dramas.yml` 每天只做增量：先比对源站韩剧总数，数量没变直接退出；发现新增时只对新条目请求 TMDB，已有条目直接复用。被丢弃条目的 Kinolights ID 仅记录在 `data/kinolights-kr-dramas-ignored.json`，用于避免每天重复查询，不属于主数据。
 
 Kinolights 条目按 `contentTypes` 映射类型：`드라마`→剧集、`영화`→电影、`예능`→真人秀、`애니메이션`→动画、`시사/교양`→纪录片、`공연`→演出；混合类型在 `types` 中全部保留，`type` 取主类型。
 

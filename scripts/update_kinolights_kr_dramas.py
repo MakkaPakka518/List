@@ -497,7 +497,7 @@ def enrich_new(raw_items, existing, state_path, workers):
     for raw in pending:
         key = str(raw.get("id"))
         tmdb = results.get(key)
-        if not (tmdb or {}).get("tmdbId"):
+        if not (tmdb or {}).get("tmdbId") or (not tmdb.get("posterPath") and not tmdb.get("backdropPath")):
             ignored.add(key)
             continue
         items.append(build_item(raw, tmdb))
