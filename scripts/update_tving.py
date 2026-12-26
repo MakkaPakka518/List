@@ -107,10 +107,10 @@ def parse_rankings(html):
     ]
 
 
-def fetch_kinolights_hints():
-    """Optional: one GraphQL call gives type/year hints, while rank order stays from HTML."""
+def fetch_kinolights_ranking():
+    """Fetch the complete TVING ranking plus type/year hints in one GraphQL call."""
     query = (
-        "query RankingDetail($rankingLimit: Int = 100, $rankingProviderIds: [Int!]) {"
+        "query RankingDetail($rankingLimit: Int = 50, $rankingProviderIds: [Int!]) {"
         " contentRankingsV2(limit: $rankingLimit, providerIds: $rankingProviderIds) {"
         " content { id titleKr contentTypes openYear isInTheaters }"
         " }"
@@ -121,16 +121,19 @@ def fetch_kinolights_hints():
         data={
             "operationName": "RankingDetail",
             "query": query,
-            "variables": {"rankingLimit": 100, "rankingProviderIds": [10]},
+            "variables": {"rankingLimit": 50, "rankingProviderIds": [10]},
         },
         headers={"Origin": "https://kinolights.com", "Referer": SOURCE_URL},
     )
+    items = []
     hints = {}
-    for row in payload.get("data", {}).get("contentRankingsV2") or []:
+    for index, row in enumerate(payload.get("data", {}).get("contentRankingsV2") or [], 1):
         content = row.get("content") or {}
         content_id = str(content.get("id") or "")
-        if not content_id:
+        title = clean_text(content.get("titleKr"))
+        if not content_id or not title:
             continue
+        items.append({"rank": len(items) + 1, "kinolightsId": content_id, "titleKr": title})
         types = set(content.get("contentTypes") or [])
         if "영화" in types and not ({"드라마", "예능"} & types):
             media_hint = "movie"
@@ -145,7 +148,7 @@ def fetch_kinolights_hints():
             "year": str(content.get("openYear") or ""),
             "contentTypes": sorted(types),
         }
-    return hints
+    return items, hints
 
 
 def tmdb_get(path, params):
@@ -379,14 +382,17 @@ def enrich(items, hints):
 
 def main():
     html = fetch_page()
-    items = parse_rankings(html)
-    if not items:
-        raise RuntimeError("No TVING ranking items found in Kinolights HTML")
+    html_items = parse_rankings(html)
+    items = html_items
+    hints = {}
     try:
-        hints = fetch_kinolights_hints()
+        api_items, hints = fetch_kinolights_ranking()
+        if api_items and len(api_items) >= len(html_items):
+            items = api_items
     except Exception as error:
-        print(f"Kinolights type hints unavailable: {error}", file=sys.stderr)
-        hints = {}
+        print(f"Kinolights full ranking unavailable, using HTML fallback: {error}", file=sys.stderr)
+    if not items:
+        raise RuntimeError("No TVING ranking items found in Kinolights HTML or API")
     enriched = enrich(items, hints)
     payload = {
         "schemaVersion": 1,
