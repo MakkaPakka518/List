@@ -13,7 +13,6 @@
 | 各平台剧场 | 迷雾/白夜/X/恋恋… 15 个剧场（已开播/即将） | `data/theater-data.json` |
 | 热门番剧 | bgm.tv 排名 + TMDB 匹配 | `data/bangumi-hot.json` |
 | FlixPatrol | 全球、美国、台湾、香港、新加坡、韩国、日本的流媒体每日 TOP 10 | `data/flixpatrol/*.json` |
-| TVING 人气榜 | 韩国 TVING 榜单（Kinolights 服务端渲染数据），用韩文标题搜索 TMDB 并写入中文名 | `data/tving-hot.json` |
 | 爱优腾芒哔看点 | 爱奇艺、腾讯、优酷看点与哔哩哔哩国创榜，每天北京时间 11:30 抓取；B站只合入动漫，芒果由模块现场抓取 | `data/qq-teaser.json` |
 | 动画疯 | 通过仓库 Secret 中的台湾 SOCKS5 抓取月人气与年份榜，并匹配 TMDB ID | `data/anigamer-hot.json` |
 
@@ -31,7 +30,6 @@ FlixPatrol 数据按国家拆分，`data/flixpatrol/index.json` 提供国家与�
 
 动画疯任务只在 `update-anigamer.yml` 中注入 `ANIGAMER_PROXY_URL`，代理不会写入代码或数据。失败时 Workflow 标红，并把脱敏原因写入 `data/anigamer-status.json`；成功后发布 `data/anigamer-hot.json`，Rex 模块只读取 TMDB 身份。
 
-TVING 人气榜由 `update-tving.yml` 每日抓取 `https://kinolights.com/ranking/tving` 的完整榜单（接口 44 条，HTML 兜底 30 条），用韩文 `titleKr` 搜索 TMDB（`language=ko-KR`），拿到 `tmdbId` 后读取 `zh-CN` 翻译并写入 `data/tving-hot.json`；同时缓存 TMDB 匹配结果到 `data/tving-tmdb-cache.json`。
 
 ## 数据更新
 `.github/workflows/` 下 5 个工作流，各自按 cron 定时运行对应 `scripts/update_*.py`，抓取后**提交更新**到 `data/*.json`。
