@@ -20,6 +20,10 @@ USER_AGENT = (
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 CACHE_VERSION = "v1"
+FALLBACK_TMDB = {
+    "두 번째 시그널": {"id": 64840, "mediaType": "tv", "title": "信号 第二季"},
+    "황금빛 내인생": {"id": 72707, "mediaType": "tv"},
+}
 KST = timezone(timedelta(hours=9))
 
 
@@ -307,7 +311,13 @@ def match_tmdb(item, hint):
                 media_type,
             ))
     if not matches:
-        return None
+        fallback = FALLBACK_TMDB.get(title)
+        if not fallback:
+            return None
+        metadata = tmdb_metadata({"id": fallback["id"], "original_language": "ko"}, fallback["mediaType"])
+        if fallback.get("title"):
+            metadata["title"] = metadata["tmdbTitle"] = fallback["title"]
+        return metadata
     matches.sort(key=lambda value: value[:8])
     return tmdb_metadata(matches[0][8], matches[0][9])
 
