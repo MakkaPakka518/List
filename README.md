@@ -15,7 +15,7 @@
 | FlixPatrol | 全球、美国、台湾、香港、新加坡、韩国、日本的流媒体每日 TOP 10 | `data/flixpatrol/*.json` |
 | 爱优腾芒哔看点 | 爱奇艺、腾讯、优酷看点与哔哩哔哩国创榜，每天北京时间 11:30 抓取；B站只合入动漫，芒果由模块现场抓取 | `data/qq-teaser.json` |
 | 动画疯 | 通过仓库 Secret 中的台湾 SOCKS5 抓取月人气与年份榜，并匹配 TMDB ID | `data/anigamer-hot.json` |
-| Kinolights 韩剧库 | 韩国韩剧目录（类型、平台、评分），只保留匹配到 TMDB 的条目 | `data/kinolights-kr-dramas.json` |
+| Kinolights 韩剧库 | 韩国韩剧目录（类型、平台、评分、最新已播季/集时间），只保留匹配到韩国 TMDB 条目并按 TMDB ID 去重 | `data/kinolights-kr-dramas.json` |
 
 每个条目都经过 TMDB 匹配，自带 `title / rating / posterPath / mediaType / releaseDate` 等完整字段。
 
@@ -32,7 +32,7 @@ FlixPatrol 数据按国家拆分，`data/flixpatrol/index.json` 提供国家与�
 动画疯任务只在 `update-anigamer.yml` 中注入 `ANIGAMER_PROXY_URL`，代理不会写入代码或数据。失败时 Workflow 标红，并把脱敏原因写入 `data/anigamer-status.json`；成功后发布 `data/anigamer-hot.json`，Rex 模块只读取 TMDB 身份。
 
 
-Kinolights 韩剧库由 `scripts/update_kinolights_kr_dramas.py` 维护：全量抓到 5,671 部韩国韩剧，按韩文原名匹配 TMDB 后只保留命中且至少有竖版或横版海报的 3,715 部写入 `data/kinolights-kr-dramas.json`，TMDB 查不到或横竖版海报都没有的条目直接丢弃，不写入主数据。每条包含 `title`（TMDB 中文名，缺失时回退原名）、`originalTitle`、`type`（如「剧集」「真人秀」）、`types`、`contentTypes`、`tmdbId`、`mediaType`、`providers`、评分与简介。之后 `update-kinolights-kr-dramas.yml` 每天只做增量：先比对源站韩剧总数，数量没变直接退出；发现新增时只对新条目请求 TMDB，已有条目直接复用。被丢弃条目的 Kinolights ID 仅记录在 `data/kinolights-kr-dramas-ignored.json`，用于避免每天重复查询，不属于主数据。
+Kinolights 韩剧库由 `scripts/update_kinolights_kr_dramas.py` 维护：全量抓到 5,671 部韩国韩剧，按韩文原名匹配 TMDB，并严格校验 TMDB 的 `original_language` 为韩语或电视剧 `origin_country` 含 `KR`，同名国外作品直接丢弃；同时要求至少有竖版或横版海报，并按 `mediaType:tmdbId` 去重，最终保留 3,272 部写入 `data/kinolights-kr-dramas.json`。每条包含 `title`（TMDB 中文名，缺失时回退原名）、`originalTitle`、`type`（如「剧集」「真人秀」）、`types`、`contentTypes`、`tmdbId`、`mediaType`、`providers`、评分、简介以及 `latestAiredSeasonAirDate`（最新已开播一季的首播日，未开播的新一季不计）、`lastEpisodeAirDate`（最新已播集的播出日）；电影这两项为空，由模块回退到上映日期。之后 `update-kinolights-kr-dramas.yml` 每天只做增量：先比对源站韩剧总数，数量没变直接退出；发现新增时只对新条目请求 TMDB，已有条目直接复用，新增条目同样执行国家校验、海报校验和 TMDB ID 去重。被丢弃条目的 Kinolights ID 仅记录在 `data/kinolights-kr-dramas-ignored.json`，用于避免每天重复查询，不属于主数据。
 
 Kinolights 条目按 `contentTypes` 映射类型：`드라마`→剧集、`영화`→电影、`예능`→真人秀、`애니메이션`→动画、`시사/교양`→纪录片、`공연`→演出；混合类型在 `types` 中全部保留，`type` 取主类型。
 

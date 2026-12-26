@@ -245,6 +245,37 @@ def search_candidates(title, media_type):
             break
     return results
 
+def is_korean_detail(detail, media_type):
+    if not detail:
+        return False
+    if detail.get("original_language") == "ko":
+        return True
+    return media_type == "tv" and "KR" in (detail.get("origin_country") or [])
+
+
+def tv_air_dates(detail, today=None):
+    today = today or datetime.now(KST).strftime("%Y-%m-%d")
+    seasons = [
+        season for season in (detail.get("seasons") or [])
+        if (season.get("season_number") or 0) > 0
+        and season.get("air_date")
+        and season["air_date"] <= today
+    ]
+    last_episode = detail.get("last_episode_to_air") or {}
+    episode_date = last_episode.get("air_date") or ""
+    if episode_date and episode_date > today:
+        episode_date = ""
+    season_date = ""
+    season_number = last_episode.get("season_number")
+    if season_number and season_number > 0:
+        matched = [season for season in seasons if season.get("season_number") == season_number]
+        if matched:
+            season_date = matched[0]["air_date"]
+    if not season_date and seasons:
+        season_date = max(seasons, key=lambda season: season.get("season_number") or 0).get("air_date") or ""
+    return season_date, episode_date
+
+
 def tmdb_metadata(candidate, media_type):
     localized = tmdb_get(f"{media_type}/{candidate['id']}", {
         "language": "zh-CN",
@@ -311,6 +342,9 @@ def tmdb_metadata(candidate, media_type):
         "releaseDate": release_date,
         "rating": rating,
         "description": overview,
+        "isKorean": is_korean_detail(localized, media_type),
+        "latestAiredSeasonAirDate": tv_air_dates(localized)[0] if media_type == "tv" else "",
+        "lastEpisodeAirDate": tv_air_dates(localized)[1] if media_type == "tv" else "",
     }
 
 
@@ -352,16 +386,18 @@ def match_tmdb(item):
                 candidate,
                 media_type,
             ))
-        if len(matches) > before and media_type == "tv":
-            break
     if not matches:
         return None
     matches.sort(key=lambda value: value[:7])
-    try:
-        return tmdb_metadata(matches[0][7], matches[0][8])
-    except Exception as error:
-        print(f"TMDB detail failed for {title}: {error}", file=sys.stderr)
-        return None
+    for value in matches:
+        try:
+            tmdb = tmdb_metadata(value[7], value[8])
+        except Exception as error:
+            print(f"TMDB detail failed for {title}: {error}", file=sys.stderr)
+            continue
+        if tmdb.get("isKorean"):
+            return tmdb
+    return None
 
 
 def mapped_types(content_types):
@@ -412,6 +448,8 @@ def build_item(raw, tmdb):
         "posterPath": (tmdb or {}).get("posterPath"),
         "backdropPath": (tmdb or {}).get("backdropPath"),
         "rating": (tmdb or {}).get("rating"),
+        "latestAiredSeasonAirDate": (tmdb or {}).get("latestAiredSeasonAirDate") or "",
+        "lastEpisodeAirDate": (tmdb or {}).get("lastEpisodeAirDate") or "",
         "description": (tmdb or {}).get("description") or "",
         "posterUrl": poster.get("pathUrl") or "",
         "mainStillCutUrl": still.get("pathUrl") or "",
@@ -451,6 +489,31 @@ def to_raw_shape(item):
         "certifiedAt": item.get("certifiedAt"),
         "isInTheaters": item.get("isInTheaters"),
     }
+
+
+def item_dedupe_rank(item):
+    return (
+        bool(item.get("posterPath")),
+        bool(item.get("backdropPath")),
+        bool(item.get("latestAiredSeasonAirDate") if item.get("mediaType") == "tv" else item.get("releaseDate")),
+        float(item.get("indexRatingScore") or 0),
+        float(item.get("rating") or 0),
+        str(item.get("releaseDate") or ""),
+        bool(item.get("description")),
+        str(item.get("kinolightsId") or ""),
+    )
+
+
+def dedupe_items(items, ignored):
+    best = {}
+    for item in sorted(items, key=item_dedupe_rank, reverse=True):
+        key = f"{item.get('mediaType')}:{item.get('tmdbId')}"
+        if key in best:
+            if item.get("kinolightsId"):
+                ignored.add(str(item["kinolightsId"]))
+            continue
+        best[key] = item
+    return list(best.values())
 
 
 def enrich_new(raw_items, existing, state_path, workers):
@@ -497,10 +560,15 @@ def enrich_new(raw_items, existing, state_path, workers):
     for raw in pending:
         key = str(raw.get("id"))
         tmdb = results.get(key)
-        if not (tmdb or {}).get("tmdbId") or (not tmdb.get("posterPath") and not tmdb.get("backdropPath")):
+        if (
+            not (tmdb or {}).get("tmdbId")
+            or not tmdb.get("isKorean")
+            or (not tmdb.get("posterPath") and not tmdb.get("backdropPath"))
+        ):
             ignored.add(key)
             continue
         items.append(build_item(raw, tmdb))
+    items = dedupe_items(items, ignored)
     items.sort(key=lambda item: (
         -(int(item["openYear"]) if str(item.get("openYear") or "").isdigit() else 0),
         -float(item.get("indexRatingScore") or 0),
@@ -509,7 +577,7 @@ def enrich_new(raw_items, existing, state_path, workers):
     ignored_doc = {
         "schemaVersion": 1,
         "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "note": "Kinolights IDs without a TMDB match; only used to avoid repeated lookups",
+        "note": "Kinolights IDs discarded for no valid Korean TMDB match, missing posters, or duplicate TMDB title",
         "ids": sorted(ignored),
     }
     IGNORED_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -559,7 +627,7 @@ def main():
     }
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Saved {OUTPUT_FILE}: {len(items)} items, {len(ignored)} discarded without TMDB", flush=True)
+    print(f"Saved {OUTPUT_FILE}: {len(items)} items, {len(ignored)} discarded", flush=True)
 
 
 if __name__ == "__main__":
