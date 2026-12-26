@@ -31,7 +31,7 @@ FlixPatrol 数据按国家拆分，`data/flixpatrol/index.json` 提供国家与�
 
 动画疯任务只在 `update-anigamer.yml` 中注入 `ANIGAMER_PROXY_URL`，代理不会写入代码或数据。失败时 Workflow 标红，并把脱敏原因写入 `data/anigamer-status.json`；成功后发布 `data/anigamer-hot.json`，Rex 模块只读取 TMDB 身份。
 
-TVING 人气榜由 `update-tving.yml` 每日抓取 `https://kinolights.com/ranking/tving` 的 30 条服务端渲染榜单，用韩文 `titleKr` 搜索 TMDB（`language=ko-KR`），拿到 `tmdbId` 后读取 `zh-CN` 翻译并写入 `data/tving-hot.json`；同时缓存 TMDB 匹配结果到 `data/tving-tmdb-cache.json`。
+TVING 人气榜由 `update-tving.yml` 每日抓取 `https://kinolights.com/ranking/tving` 的完整榜单（接口 44 条，HTML 兜底 30 条），用韩文 `titleKr` 搜索 TMDB（`language=ko-KR`），拿到 `tmdbId` 后读取 `zh-CN` 翻译并写入 `data/tving-hot.json`；同时缓存 TMDB 匹配结果到 `data/tving-tmdb-cache.json`。
 
 ## 数据更新
 `.github/workflows/` 下 5 个工作流，各自按 cron 定时运行对应 `scripts/update_*.py`，抓取后**提交更新**到 `data/*.json`。
