@@ -47,6 +47,7 @@ PROVIDER_NAMES = {
     20: "Vigloo",
     9999: "Box Office",
 }
+CONTENT_TYPES = [101, 103]
 KST = timezone(timedelta(hours=9))
 COUNT_QUERY = (
     "query Count($contentTypes: [Int!], $nations: [Int!]) {"
@@ -56,7 +57,7 @@ LIST_QUERY = (
     "query Explore($limit: Int = 100, $offset: Int = 0, $openYearRange: IntRangeInput,"
     " $orderBy: ExploreMoviesOrderType = YESTERDAY_VIEW_COUNT, $orderOption: OrderOptionType = DESC) {"
     " exploreContentsV2(limit: $limit, offset: $offset, openYearRange: $openYearRange,"
-    "  orderBy: $orderBy, orderOption: $orderOption, contentTypes: [101], nations: [67897]) {"
+    "  orderBy: $orderBy, orderOption: $orderOption, contentTypes: [101, 103], nations: [67897]) {"
     "  id titleKr contentTypes genres openYear certifiedAt indexRatingScore indexRatingType"
     "  starRatingScore isInTheaters posterImage { id pathUrl } mainStillCutImage { id pathUrl }"
     "  titleLogoImage { id pathUrl }"
@@ -114,7 +115,7 @@ def graphql(query, variables=None):
 
 
 def fetch_count():
-    data = graphql(COUNT_QUERY, {"contentTypes": [101], "nations": [67897]})
+    data = graphql(COUNT_QUERY, {"contentTypes": CONTENT_TYPES, "nations": [67897]})
     return int(data.get("exploreContentCountV2") or 0)
 
 
@@ -126,7 +127,7 @@ def fetch_page(offset, year_range=None, order_by="YESTERDAY_VIEW_COUNT", order_o
         "orderOption": order_option,
     }
     if year_range is not None:
-        variables["yearRange"] = year_range
+        variables["openYearRange"] = year_range
     return graphql(LIST_QUERY, variables).get("exploreContentsV2") or []
 
 
@@ -186,7 +187,7 @@ def fetch_all_items():
 def fetch_count_year(year):
     query = (
         "query Count($yearRange: IntRangeInput) {"
-        " exploreContentCountV2(contentTypes: [101], nations: [67897], openYearRange: $yearRange) }"
+        " exploreContentCountV2(contentTypes: [101, 103], nations: [67897], openYearRange: $yearRange) }"
     )
     data = graphql(query, {"yearRange": {"start": year, "end": year}})
     return int(data.get("exploreContentCountV2") or 0)
@@ -356,14 +357,15 @@ def match_tmdb(item):
     stem = re.sub(r"\s*시즌\s*\d+.*$", "", re.split(r"\s+[-:–]\s+|:\s*", title)[0]).strip()
     stem_target = title_key(stem)
     year = int(item["openYear"]) if str(item.get("openYear") or "").isdigit() else 0
-    matches = []
-    for media_type in ("tv", "movie"):
+    raw_types = item.get("contentTypes") or []
+    media_types = ("tv",) if "예능" in raw_types else ("tv", "movie")
+    for media_type in media_types:
         try:
             candidates = search_candidates(title, media_type)
         except Exception as error:
             print(f"TMDB search failed for {title}: {error}", file=sys.stderr)
             continue
-        before = len(matches)
+        matches = []
         for search_rank, candidate in enumerate(candidates):
             names = [candidate.get(key) for key in ("title", "name", "original_title", "original_name")]
             normalized = [title_key(name) for name in names if name]
@@ -386,19 +388,16 @@ def match_tmdb(item):
                 candidate,
                 media_type,
             ))
-    if not matches:
-        return None
-    matches.sort(key=lambda value: value[:7])
-    for value in matches:
-        try:
-            tmdb = tmdb_metadata(value[7], value[8])
-        except Exception as error:
-            print(f"TMDB detail failed for {title}: {error}", file=sys.stderr)
-            continue
-        if tmdb.get("isKorean"):
-            return tmdb
+        matches.sort(key=lambda value: value[:7])
+        for value in matches:
+            try:
+                tmdb = tmdb_metadata(value[7], value[8])
+            except Exception as error:
+                print(f"TMDB detail failed for {title}: {error}", file=sys.stderr)
+                continue
+            if tmdb.get("isKorean"):
+                return tmdb
     return None
-
 
 def mapped_types(content_types):
     values = []
@@ -657,14 +656,14 @@ def main():
     payload = {
         "schemaVersion": 1,
         "source": "Kinolights",
-        "sourceName": "Kinolights 韩国剧集库",
+        "sourceName": "Kinolights 韩国剧集与综艺库",
         "sourceUrl": SOURCE_URL,
         "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "chartDate": datetime.now(KST).strftime("%Y-%m-%d"),
         "filters": {
-            "contentTypes": [101],
+            "contentTypes": CONTENT_TYPES,
             "nations": [67897],
-            "contentType": "드라마",
+            "contentTypesName": "드라마 + 예능",
             "nation": "한국",
         },
         "typeMap": TYPE_MAP,
