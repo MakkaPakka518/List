@@ -18,6 +18,7 @@ SOURCE_URL = "https://kinolights.com/explore"
 GRAPHQL_URL = "https://api.kinolights.com/graphql"
 OUTPUT_FILE = Path("data/kinolights-kr-dramas.json")
 RAW_FILE = Path("data/kinolights-kr-dramas-raw.json")
+IGNORED_FILE = Path("data/kinolights-kr-dramas-ignored.json")
 TMDB_BASE = os.environ.get("TMDB_API_BASE", "https://api.themoviedb.org/3").rstrip("/")
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -405,7 +406,6 @@ def build_item(raw, tmdb):
         "contentTypes": raw.get("contentTypes") or [],
         "mediaType": (tmdb or {}).get("mediaType") or ("tv" if "剧集" in types else ""),
         "tmdbId": (tmdb or {}).get("tmdbId"),
-        "tmdbMatched": bool((tmdb or {}).get("tmdbId")),
         "openYear": raw.get("openYear"),
         "releaseDate": (tmdb or {}).get("releaseDate") or "",
         "genres": raw.get("genres") or [],
@@ -455,9 +455,14 @@ def to_raw_shape(item):
 
 def enrich_new(raw_items, existing, state_path, workers):
     existing_by_id = {str(item.get("kinolightsId")): item for item in existing if item.get("kinolightsId")}
+    ignored_doc = load_json(IGNORED_FILE, {})
+    ignored = {str(value) for value in ignored_doc.get("ids", []) if value}
     state = load_json(state_path, {}) if state_path else {}
-    pending = [item for item in raw_items if str(item.get("id")) not in existing_by_id]
-    print(f"Kinolights Korean dramas: {len(raw_items)} total, {len(pending)} new", flush=True)
+    pending = [
+        item for item in raw_items
+        if str(item.get("id")) not in existing_by_id and str(item.get("id")) not in ignored
+    ]
+    print(f"Kinolights Korean dramas: {len(raw_items)} source, {len(existing_by_id)} kept, {len(pending)} new to check", flush=True)
     results = {}
     if pending:
         with ThreadPoolExecutor(max_workers=workers) as executor:
@@ -479,9 +484,8 @@ def enrich_new(raw_items, existing, state_path, workers):
                     results[key] = None
                 processed += 1
                 if processed % 200 == 0:
-                    print(f"  matched {processed}/{len(pending)}", flush=True)
+                    print(f"  checked {processed}/{len(pending)}", flush=True)
                     if state_path:
-                        Path(state_path).parent.mkdir(parents=True, exist_ok=True)
                         state.update({k: v for k, v in results.items() if k not in state})
                         Path(state_path).write_text(json.dumps(state, ensure_ascii=False), encoding="utf-8")
     if state_path:
@@ -492,14 +496,25 @@ def enrich_new(raw_items, existing, state_path, workers):
     items = list(existing)
     for raw in pending:
         key = str(raw.get("id"))
-        items.append(build_item(raw, results.get(key)))
+        tmdb = results.get(key)
+        if not (tmdb or {}).get("tmdbId"):
+            ignored.add(key)
+            continue
+        items.append(build_item(raw, tmdb))
     items.sort(key=lambda item: (
         -(int(item["openYear"]) if str(item.get("openYear") or "").isdigit() else 0),
         -float(item.get("indexRatingScore") or 0),
         item.get("originalTitle") or "",
     ))
-    return items
-
+    ignored_doc = {
+        "schemaVersion": 1,
+        "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "note": "Kinolights IDs without a TMDB match; only used to avoid repeated lookups",
+        "ids": sorted(ignored),
+    }
+    IGNORED_FILE.parent.mkdir(parents=True, exist_ok=True)
+    IGNORED_FILE.write_text(json.dumps(ignored_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return items, ignored
 
 def main():
     parser = argparse.ArgumentParser()
@@ -518,17 +533,12 @@ def main():
         source_total = len(raw_items)
     else:
         source_total = fetch_count()
-        if existing and not args.force and int(existing_doc.get("total") or 0) == source_total:
+        if existing and not args.force and int(existing_doc.get("sourceTotal") or 0) == source_total:
             print(f"Kinolights Korean dramas unchanged: {source_total}", flush=True)
             return
         raw_items = fetch_all_items()
-        known_ids = {str(item.get("kinolightsId")) for item in existing if item.get("kinolightsId")}
-        if existing and all(str(raw.get("id")) in known_ids for raw in raw_items):
-            print("Kinolights Korean dramas: no new entries", flush=True)
-            return
 
-    items = enrich_new(raw_items, existing, args.state, args.workers)
-    matched = sum(1 for item in items if item.get("tmdbId"))
+    items, ignored = enrich_new(raw_items, existing, args.state, args.workers)
     payload = {
         "schemaVersion": 1,
         "source": "Kinolights",
@@ -543,13 +553,13 @@ def main():
             "nation": "한국",
         },
         "typeMap": TYPE_MAP,
+        "sourceTotal": source_total,
         "total": len(items),
-        "matched": matched,
         "items": items,
     }
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Saved {OUTPUT_FILE}: {len(items)} items, {matched} matched", flush=True)
+    print(f"Saved {OUTPUT_FILE}: {len(items)} items, {len(ignored)} discarded without TMDB", flush=True)
 
 
 if __name__ == "__main__":

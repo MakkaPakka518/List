@@ -35,7 +35,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action Bot"
-          git add data/kinolights-kr-dramas.json
+          git add data/kinolights-kr-dramas.json data/kinolights-kr-dramas-ignored.json
           git diff --staged --quiet && exit 0
           git commit -m "chore: update Kinolights Korean dramas"
           git pull --rebase origin main
