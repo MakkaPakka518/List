@@ -1,0 +1,42 @@
+name: Update Kinolights Korean Dramas
+
+on:
+  schedule:
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-kinolights-kr-dramas
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Incrementally update Korean dramas
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python scripts/update_kinolights_kr_dramas.py --workers 6
+
+      - name: Commit updated data
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action Bot"
+          git add data/kinolights-kr-dramas.json
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: update Kinolights Korean dramas"
+          git pull --rebase origin main
+          git push
