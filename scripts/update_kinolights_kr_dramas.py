@@ -516,6 +516,42 @@ def dedupe_items(items, ignored):
     return list(best.values())
 
 
+def refresh_tv_air_dates(items, workers):
+    """Refresh latest aired season/episode dates even when no new titles were added."""
+    tv_items = [item for item in items if item.get("mediaType") == "tv" and item.get("tmdbId")]
+    if not tv_items:
+        return 0
+    details = {}
+
+    def fetch_detail(tmdb_id):
+        try:
+            return tmdb_id, tmdb_get(f"tv/{tmdb_id}", {"language": "zh-CN"})
+        except Exception as error:
+            print(f"TMDB air-date refresh failed for tv/{tmdb_id}: {error}", file=sys.stderr)
+            return tmdb_id, None
+
+    with ThreadPoolExecutor(max_workers=workers) as executor:
+        futures = {executor.submit(fetch_detail, item["tmdbId"]): item for item in tv_items}
+        for future in as_completed(futures):
+            tmdb_id, detail = future.result()
+            if detail:
+                details[tmdb_id] = detail
+
+    changed = 0
+    for item in tv_items:
+        detail = details.get(item["tmdbId"])
+        if not detail:
+            continue
+        season_date, episode_date = tv_air_dates(detail)
+        if item.get("latestAiredSeasonAirDate") != season_date:
+            item["latestAiredSeasonAirDate"] = season_date
+            changed += 1
+        if item.get("lastEpisodeAirDate") != episode_date:
+            item["lastEpisodeAirDate"] = episode_date
+            changed += 1
+    return changed
+
+
 def enrich_new(raw_items, existing, state_path, workers):
     existing_by_id = {str(item.get("kinolightsId")): item for item in existing if item.get("kinolightsId")}
     ignored_doc = load_json(IGNORED_FILE, {})
@@ -602,11 +638,22 @@ def main():
     else:
         source_total = fetch_count()
         if existing and not args.force and int(existing_doc.get("sourceTotal") or 0) == source_total:
-            print(f"Kinolights Korean dramas unchanged: {source_total}", flush=True)
+            changed = refresh_tv_air_dates(existing, args.workers)
+            if not changed:
+                print(f"Kinolights Korean dramas unchanged: {source_total}", flush=True)
+                return
+            existing_doc["updatedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            existing_doc["chartDate"] = datetime.now(KST).strftime("%Y-%m-%d")
+            OUTPUT_FILE.write_text(json.dumps(existing_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print(f"Kinolights Korean dramas unchanged ({source_total}); refreshed {changed} air-date fields", flush=True)
             return
         raw_items = fetch_all_items()
 
     items, ignored = enrich_new(raw_items, existing, args.state, args.workers)
+    if existing:
+        refreshed = refresh_tv_air_dates(items, args.workers)
+        if refreshed:
+            print(f"Refreshed {refreshed} air-date fields", flush=True)
     payload = {
         "schemaVersion": 1,
         "source": "Kinolights",
