@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "AniGamer",
   "sourceUrl": "https://ani.gamer.com.tw/animeList.php",
-  "updatedAt": "2027-01-01T04:47:29+00:00",
+  "updatedAt": "2027-01-02T04:13:46+00:00",
   "lists": {
     "monthly": {
       "1": [
@@ -1063,6 +1063,14 @@
     "yearly": {
       "1": [
         {
+          "sn": "114294",
+          "sourceTitle": "末世孤雄",
+          "year": "2027",
+          "mediaHint": "",
+          "tmdbId": 245198,
+          "mediaType": "tv"
+        },
+        {
           "sn": "114286",
           "sourceTitle": "啟程的魔王城",
           "year": "2026",
@@ -1271,7 +1279,9 @@
           "mediaHint": "",
           "tmdbId": 316694,
           "mediaType": "tv"
-        },
+        }
+      ],
+      "2": [
         {
           "sn": "114207",
           "sourceTitle": "至高之力",
@@ -1279,9 +1289,7 @@
           "mediaHint": "",
           "tmdbId": 317259,
           "mediaType": "tv"
-        }
-      ],
-      "2": [
+        },
         {
           "sn": "114214",
           "sourceTitle": "極致軟弱千金小姐，不小心答應了精明未婚夫的賭局",
@@ -1339,14 +1347,6 @@
           "mediaType": "tv"
         },
         {
-          "sn": "114206",
-          "sourceTitle": "黑色五葉草 Season 2",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 73223,
-          "mediaType": "tv"
-        },
-        {
           "sn": "114201",
           "sourceTitle": "KERORO 軍曹☆",
           "year": "2026",
@@ -1360,6 +1360,14 @@
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 285899,
+          "mediaType": "tv"
+        },
+        {
+          "sn": "114206",
+          "sourceTitle": "黑色五葉草 Season 2",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 73223,
           "mediaType": "tv"
         },
         {
@@ -1485,15 +1493,15 @@
           "mediaHint": "",
           "tmdbId": 69346,
           "mediaType": "tv"
-        },
+        }
+      ],
+      "3": [
         {
           "sn": "114104",
           "sourceTitle": "拯救替身千金的是冷酷無情冰之王子的愛",
           "year": "2026",
           "mediaHint": ""
-        }
-      ],
-      "3": [
+        },
         {
           "sn": "114236",
           "sourceTitle": "赤河戀影",
@@ -1701,7 +1709,9 @@
           "mediaHint": "",
           "tmdbId": 287028,
           "mediaType": "tv"
-        },
+        }
+      ],
+      "4": [
         {
           "sn": "114120",
           "sourceTitle": "少女怪獸焦糖戀心",
@@ -1709,9 +1719,7 @@
           "mediaHint": "",
           "tmdbId": 308874,
           "mediaType": "tv"
-        }
-      ],
-      "4": [
+        },
         {
           "sn": "114121",
           "sourceTitle": "BanG Dream！YUME∞MITA",
@@ -1771,6 +1779,14 @@
           "mediaHint": "",
           "tmdbId": 319728,
           "mediaType": "tv"
+        },
+        {
+          "sn": "114267",
+          "sourceTitle": "劇場版 Love Live! 蓮之空女學院學園偶像俱樂部 Bloom Garden Party​​​​",
+          "year": "2026",
+          "mediaHint": "",
+          "tmdbId": 1675042,
+          "mediaType": "movie"
         },
         {
           "sn": "114158",
@@ -1911,7 +1927,9 @@
           "sourceTitle": "出租女友 第五季",
           "year": "2026",
           "mediaHint": ""
-        },
+        }
+      ],
+      "5": [
         {
           "sn": "114033",
           "sourceTitle": "女神「異世界轉生想成為什麼」我「勇者的肋骨」",
@@ -1925,9 +1943,7 @@
           "sourceTitle": "Re：從零開始的異世界生活 第四季",
           "year": "2026",
           "mediaHint": ""
-        }
-      ],
-      "5": [
+        },
         {
           "sn": "114034",
           "sourceTitle": "我回來了，他又來打擾了！",
@@ -2128,20 +2144,6 @@
           "year": "2026",
           "mediaHint": "",
           "tmdbId": 310921,
-          "mediaType": "tv"
-        },
-        {
-          "sn": "114040",
-          "sourceTitle": "關於我轉生變成史萊姆這檔事 第四季",
-          "year": "2026",
-          "mediaHint": ""
-        },
-        {
-          "sn": "114051",
-          "sourceTitle": "凍結地球",
-          "year": "2026",
-          "mediaHint": "",
-          "tmdbId": 296232,
           "mediaType": "tv"
         }
       ]
@@ -11231,6 +11233,14 @@
               "year": "2025",
               "mediaHint": "",
               "tmdbId": 291759,
+              "mediaType": "tv"
+            },
+            {
+              "sn": "114294",
+              "sourceTitle": "末世孤雄",
+              "year": "2027",
+              "mediaHint": "",
+              "tmdbId": 245198,
               "mediaType": "tv"
             }
           ],
